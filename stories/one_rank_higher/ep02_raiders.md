@@ -15,7 +15,7 @@ pop-up: her voice carries them.
 **01** `[image: night ocean, a raider raft lit by burning torches exploding upward as {monster} bursts up from below, its huge head and open jaws breaking the surface, the rest of its body still under the dark water, a wall of spray and flying planks, dramatic]`
 Three rafts came to rob our MC tonight. Only two of them are going home.
 
-**02** `[image: {yunjae} kneeling in the dark on {raft2_covered}, watching a tall white column of seawater erupting far away on the horizon with a calm, cold face, {aeliss} beside him with her staff raised]`
+**02** `[image: at night, very dark scene, {yunjae} kneeling on {raft2_covered} with its short mast and patched cream sail and a dark brown cloth spread over the deck, the sea around the raft dark navy-black, far away on the horizon a tall white column of seawater erupting into the night sky, he watches it with a calm, cold face, {aeliss} beside him with her staff raised]`
 He never threw a punch. He never even raised his voice. He just remembered what he learned on night one.
 
 **03** `[image: an empty pure black background with three tiny orange torch flames in a row far away, minimal, nothing else in the picture, no people, no face]`
@@ -29,13 +29,13 @@ The torches come in slow and steady. Someone on those rafts has been paddling fo
 **05** `[image: {taegu} standing at the front of a plain raft like {raft} at night, holding a torch high, grinning, his muscles glowing faintly like polished metal]`
 On the lead raft stands Bang Tae-gu. The gym guy from zone chat. Iron Body.
 
-**06** `[image: {pyo} at night, a thin wiry man with a shaved head and a thin mustache in a torn black tank top, much smaller and skinnier than a bodybuilder, holding a kitchen knife and a torch on a plain raft, grinning nastily]`
+**06** `[image: {pyo} crouching alone on a plain raft like {raft} at night, a thin wiry man with a shaved head and a thin mustache in a torn black tank top, holding a kitchen knife and a torch, grinning nastily, wide shot of one man on one raft]`
 On the second raft, a wiry man with a shaved head and a kitchen knife. His name is Pyo.
 
-**07** `[image: {gil} on a plain raft at night with a coil of rope and a metal hook over his shoulder, a torch in his other hand, nervous grin]`
+**07** `[image: {gil} sitting on a small flat square raft of lashed gray planks like {raft} at night, a coil of rope and a metal hook over his shoulder, a torch in his other hand, nervous grin, wide shot showing the whole flat raft, no boat, no hull]`
 And on the third, a lanky kid in a yellow raincoat, swinging a rope with a hook on the end. Gil.
 
-**08** `[image: {yunjae} and {aeliss} on {raft2} at night, watching the torches approach, the sail dark above them, tense]`
+**08** `[image: {yunjae} and {aeliss} on {raft2} at night, watching the torches approach, the sail dark above them, tense, both of them clearly visible standing together on the raft]`
 Yun-jae doesn't move. He counts. Three rafts. Three men. Three torches. And one Refine left before midnight.
 
 **09** `[image: {taegu} cupping one hand to his mouth and shouting across the water at night, the torch lighting his grinning face]`
@@ -93,7 +93,7 @@ That's when Yun-jae finally speaks. Calm. Friendly, even. "You want what made th
 **25** `[image: {yunjae} at night tying a leather bait pouch and a few fish to a loose plank, working fast, determined]`
 He ties his bait pouch and the rest of today's fish to a spare plank. The same trick as last night. Except this time, the decoy isn't for the monster.
 
-**26** `[image: {yunjae} and {aeliss} kneeling together at the edge of {raft2_covered} in the dark, his hand over the bait plank, her staff touching the water]`
+**26** `[image: at night, very dark scene, black night sky, dark navy-black water, {yunjae} and {aeliss} kneeling together at the edge of {raft2_covered} in the dark, his hand over the bait plank, her staff touching the water]`
 He puts his hand on the plank. One Refine left. He spends it. Not on a weapon. On bait.
 
 **27** `[image: close-up of a plain bait pouch on a plank glowing with soft green light, its leather turning rich and sleek, a strong glittering scent cloud rising into the water, magical]`
@@ -110,7 +110,7 @@ Aeliss touches her staff to the water, and a quiet current carries the plank awa
 **30** `[image: the bait plank bumping gently against the side of a torch-lit raft at night, {pyo} kneeling and looking down at it, puzzled, his smooth bald head shining in the torchlight]`
 The plank bumps against Pyo's raft. He looks down at it. Fish. A pouch. "That's it? That's what made the light?"
 
-**31** `[image: the dark water beneath the torch-lit rafts at night, a huge shadow rising from the deep toward the light, a ring of bubbles]`
+**31** `[image: the dark water beneath the torch-lit rafts at night, a huge shadow rising from the deep toward the light, a ring of bubbles, the shadow has the long torpedo shape of a giant shark with a tall dorsal fin, not a person]`
 Under the water, something enormous turns toward the brightest light on the ocean. And now it smells dinner, too.
 
 **32** `[image: {taegu} at night suddenly looking down at the water, his grin fading, the torch shaking in his hand]`
@@ -122,13 +122,13 @@ Then Pyo's raft explodes upward.
 **34** `[image: {monster} crashing back down into the black water at night, half of its body already under the surface in a huge explosion of white spray, broken planks raining down, a torch spinning through the air, dramatic, no clear people]`
 The monster comes down on it with its whole weight. Planks, rope and a burning torch go flying. And then the water closes, and there's nothing left but splinters.
 
-**35** `[image: {gil} at night screaming and paddling his raft away as fast as he can with both hands, his torch thrown into the sea behind him]`
+**35** `[image: at night, very dark scene, black night sky, dark navy-black water, {gil} at night screaming and paddling his raft away as fast as he can with both hands, his torch thrown into the sea behind him, on a small flat plain raft like {raft}, not a boat, paddling with his bare hands]`
 Gil throws his torch as far as he can and paddles for his life. Smart kid.
 
 **36** `[image: {taegu} at night knocked off his feet as {monster} rams his raft from below, only the monster's head and back visible above the churning water, Tae-gu clinging to the planks with both hands, water crashing over him]`
 The monster rams Tae-gu's raft next. It tips him into the sea.
 
-**37** `[image: underwater at night, {taegu} sinking like a stone, his metal-shining body pulling him down, bubbles streaming up, panicked eyes]`
+**37** `[image: underwater at night, {taegu} sinking like a stone, his metal-shining body pulling him down, bubbles streaming up, panicked eyes, fully underwater view deep below the surface, only dark water around him]`
 And here's the thing nobody tells you about having a body made of iron. Iron doesn't float.
 
 **38** `[image: {taegu} at night half out of the black water, his chest and arms sprawled over the edge of {gil}'s plain raft and his legs still underwater, soaking wet, coughing up seawater with his mouth wide open and his face twisted in pain, eyes squeezed shut, a rope with a metal hook wrapped around his arm, {gil} leaning back hard and hauling on the rope with both hands, terrified, no smiling]`
@@ -145,7 +145,7 @@ And then it's quiet. The monster sinks back into the deep. The last torch floats
 
 ## The loot rule
 
-**42** `[image: close-up of {panel} glowing in the dark over the water, abstract symbols, no readable text]`
+**42** `[image: a single floating glowing blue holographic System window hanging in the air above the empty dark sea at night, abstract glowing symbols, no people, no face anywhere in the picture]`
 Then a window opens in front of Yun-jae.
 
 **43** `[image: same]`
@@ -172,7 +172,7 @@ He keeps seeing Pyo's face in the torchlight. Grinning. Holding a kitchen knife.
 **50** `[image: {aeliss} sitting down beside {yunjae} on {raft2} at night, close, looking at him with quiet steady eyes, her pearl glowing softly]`
 Aeliss sits down beside him. For a long time she doesn't say anything. Then, without being asked, she does.
 
-**51** `[image: close-up of {aeliss} at night, calm and serious, moonlight on her silver hair]`
+**51** `[image: close-up of {aeliss} at night, calm and serious, moonlight on her silver hair, alone, no other people]`
 "He came to take everything from you, master. In my world, the ones who hesitated didn't see the twenty-eighth day."
 
 **52** `[image: {yunjae} nodding slowly at night, jaw tight, looking out at the dark water, {aeliss} beside him]`
@@ -236,7 +236,7 @@ On day one, he couldn't afford another mouth. Now Aeliss calls more fish every m
 **70** `[image: {yunjae} holding the white cook card with blue light gathering under his palm, focused, morning sun]`
 Three fresh Refines. He spends the first one on the card.
 
-**71** `[image: the white cook card glowing and its frame turning green, sparkles, the morning sea behind]`
+**71** `[image: the white cook card glowing and its frame turning green, sparkles, the morning sea behind, the card shows only a simple dark silhouette of a plump cook holding a ladle, no face, no person]`
 "Refine." The white frame turns green. Uncommon. No luck this time. He'll take it.
 
 **72** `[image: a soft pillar of green light rising from {raft2} in the morning, {aeliss} watching it]`
@@ -263,7 +263,7 @@ And it's not just good. Hobb's food glows. Eat it, and for a few hours, you're a
 **79** `[image: {aeliss} eating from a bowl on {raft2} with a tiny surprised look, {hobb} watching her proudly, {yunjae} smiling]`
 Even Aeliss stops after the first bite, and looks down at the bowl like it surprised her. Hobb takes that as the highest compliment of his life.
 
-**80** `[image: {hobb} pointing his ladle at {aeliss} and chatting cheerfully while she sits silently, {yunjae} trying not to laugh]`
+**80** `[image: {hobb} sitting on the deck of {raft2} in the middle of the open sea pointing his ladle at {aeliss} and chatting cheerfully while she sits silently, {yunjae} trying not to laugh, only water all around them]`
 Hobb talks to Aeliss all afternoon. Aeliss says four words back, total. Hobb decides they're best friends.
 
 **81** `[image: {hobb} sitting at the edge of {raft2} at sunset with his ladle across his knees, looking at the sea, his cheerful face gone quiet]`
@@ -335,7 +335,7 @@ Hobb gets a real stove. Mostly so he'll stop asking.
 **101** `[image: {hobb} on {raft2} proudly presenting a steaming bowl to {aeliss}, {aeliss} taking it with a perfectly blank face, {yunjae} laughing in the background, bright day, open sea all around]`
 He celebrates by cooking Aeliss a special fish stew, and asking her opinion. She eats all of it, hands back the bowl, and says, "Acceptable." Hobb tells that story for the rest of the week.
 
-**102** `[image: close-up of a rope fishing net glowing with soft green light under the raft, fish sparkling inside it, the water clear and turquoise]`
+**102** `[image: underwater view looking up at the bottom of a small flat wooden raft, a rope fishing net hanging below it glowing with soft green light, fish sparkling inside the net, clear turquoise water]`
 The last Refine of day four goes on the net. White to green. Tide Net. It fills itself while they sail.
 
 **103** `[image: {hobb} cooking at his stove on {raft2} with a pile of fresh fish beside him, {yunjae} counting supplies, bright day]`
@@ -372,7 +372,7 @@ Aeliss doesn't say anything. But for a second, the corner of her mouth moves. It
 
 ## Day five
 
-**113** `[image: close-up of {panel} glowing in bright daylight over the ocean, abstract symbols, no readable text]`
+**113** `[image: a single floating glowing blue holographic System window hanging in the air above the bright empty ocean in daylight, abstract glowing symbols, no people, no face anywhere in the picture]`
 Day five. Around noon, the System sends a message to everyone in the Drift at once.
 
 **114** `[image: same]`
@@ -393,7 +393,7 @@ And on a raft in zone three thousand one hundred and eighteen, Kaiser is reading
 **119** `[image: close-up of {kaiser}'s face lit blue by soft hologram light, a thin interested smile, cold hazel eyes, dark sea behind him, no other people]`
 The zone number is two hundred and seventy-one thousand and ninety-four. The same zone as the name at the top of the World Ranking.
 
-**120** `[image: {kaiser} turning slightly to speak to {knight} behind him at night, {knight} standing silent with his sword point-down, ominous]`
+**120** `[image: {kaiser} turning slightly to speak to {knight} behind him at night on the same raft, exactly one knight, {knight} standing silent with his sword point-down, ominous]`
 Kaiser doesn't post about it. He just says one thing to the silent knight behind him. "Find out what's on that raft. Everything."
 
 **121** `[image: {knight} lowering his helmeted head in a slow bow at night, the blue visor slit glowing faintly]`
@@ -411,7 +411,7 @@ Some time after two, Aeliss falls asleep. And without meaning to, she ends up le
 **125** `[image: close-up of {yunjae} at night sitting stiffly, carefully not moving, a faint embarrassed flush, stars reflected in his eyes]`
 Yun-jae doesn't move for three hours. He tells himself it's so she can rest.
 
-**126** `[image: close-up of a glowing pink status bar ticking up slightly in a blue window at dawn, abstract, no readable text]`
+**126** `[image: close-up of a glowing pink status bar ticking up slightly in a blue window at dawn, abstract, no readable text, no face, no person, no character in the window]`
 At dawn she wakes up, sees where she is, and moves away without a word. But later, he notices the little pink bar in her status window has moved again.
 
 ## The riddle
@@ -428,7 +428,7 @@ SYSTEM: Tomorrow I will not stop to breathe. And all that lies low will drink un
 **130** `[image: survivors on plain rafts at night staring up in fear at a huge glowing blue window across the starry sky, some pointing, some hugging their knees, abstract symbols, no readable text]`
 Zone chat goes into a frenzy. Within minutes, there's a winning theory. "Fill every path." "Drink until it drowns." It's a tsunami. A giant wave is coming.
 
-**131** `[image: comic montage of survivors on rafts at night arguing in glowing chat windows, one pointing at the sky, one holding up a bucket, one hiding under a plank, abstract symbols, no readable text]`
+**131** `[image: several ordinary tired adult survivors in plain gray and brown clothes on separate small plain rafts like {raft} at night, arguing and waving at each other, one pointing at the sky, one holding up a bucket, one hiding under a plank, small floating blue hologram panels with abstract glyphs, no letters]`
 The other theories are less popular. One man is sure it's a giant hand that will knock on everyone's raft. Someone else thinks it's ghosts. One survivor just posts, "Whatever it is, I'm not ready," and everybody agrees.
 
 **132** `[image: survivors on plain rafts at night tying themselves to their rafts with rope, frightened, a few stacking supplies in the middle, dim moonlight]`
@@ -437,7 +437,7 @@ People start tying themselves to their rafts. Stacking everything in the middle.
 **133** `[image: {yunjae} sitting on {raft2} at night with the sky glowing blue above him, mouthing the words of the riddle to himself, thoughtful]`
 Yun-jae reads the riddle again. Slowly. Like a broken machine that's trying to tell him what's wrong with it.
 
-**134** `[image: close-up of {yunjae}'s face at night, eyes sharp, piecing it together]`
+**134** `[image: close-up of {yunjae}'s face at night, eyes sharp, piecing it together, normal realistic head and body proportions]`
 Knock on every roof. A wave doesn't knock on roofs. Something that falls does. Fill every path, not all at once, but slowly. And it won't stop to breathe.
 
 **135** `[image: rain drops falling on a calm ocean at night in close-up, each drop making a ring, moody]`
@@ -502,7 +502,7 @@ Some people laugh at her. Some don't. Here and there across the dark, survivors 
 **154** `[image: close-up of {yunjae} at night watching the chat with a quiet, satisfied look, the blue sky glow on his face]`
 Yun-jae will never know exactly how many of them she saved. But he knows nobody will come looking for him because of it. Being careful and being kind, at the same time.
 
-**155** `[image: close-up of the green carpenter card glowing in {yunjae}'s hand at night, his eyes reflecting the green light]`
+**155** `[image: close-up of the green carpenter card glowing in {yunjae}'s hand at night, his eyes reflecting the green light, the card shows only a dark silhouette of a man holding a hammer, no fish, no text, no name]`
 He takes the Carpenter card out of his pocket. He knew he was saving it for something big.
 
 **156** `[image: the giant glowing leaderboard across the night sky over the ocean, its top row blazing gold, abstract glowing rows, no readable text]` `[ui: ranking | World Ranking · Day 6 · Top 10 | 1 Seo Yun-jae (Zone 271,094) | 2 Kaiser (Zone 3,118) | 3 Mateus Oliveira (Zone 207,465) | 4 Amira Haddad (Zone 118,903) | 5 Lena Hartmann (Zone 88,402) | 6 Yuki Tanabe (Zone 44,286) | 7 Putri Wulandari (Zone 152,770) | 8 Arjun Mehta (Zone 61,837) | 9 Kwame Mensah (Zone 340,216) | 10 Dilnoza Karimova (Zone 9,551)]`

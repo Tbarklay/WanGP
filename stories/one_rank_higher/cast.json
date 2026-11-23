@@ -35,7 +35,7 @@
       "prop": true
     },
     "panel": {
-      "desc": "a floating translucent glowing blue holographic System window with glowing borders and abstract symbols, no readable text",
+      "desc": "a floating translucent glowing blue holographic System window with glowing borders and abstract symbols, no readable text, completely empty of any face, person or character",
       "prop": true
     },
     "knight": {
@@ -161,6 +161,6 @@
   "style_v2_glow": "High-detail anime key visual, painterly cel shading with soft gradients, dramatic cinematic lighting with glowing rim light and magical light effects, rich saturated colors, sharp expressive eyes, finely detailed hair strands, detailed backgrounds with atmospheric depth, dynamic composition, 16:9 widescreen",
   "style_v3_plain": "Detailed modern anime illustration, like a key frame from a high-budget anime series, clean precise line art, detailed cel shading with soft gradients, natural cinematic lighting, realistic ocean and sky colors, detailed expressive faces and eyes, finely rendered hair, detailed clothing folds and fabric textures, detailed backgrounds, 16:9 widescreen",
   "style_scene": "Premium shonen anime key art background, like a top manhwa cover illustration: bold confident ink linework with fine hatching in the shadows, high-contrast dramatic cel shading, vivid saturated colors, painterly detailed environment, natural cinematic lighting, 16:9 widescreen",
-  "setting": "Setting: the whole world is one endless open ocean with no land anywhere: no shore, no islands, no trees, no buildings, no ships or boats; people live alone on small flat wooden rafts on the sea. Each named character appears only once",
+  "setting": "Setting: the whole world is one endless open ocean with no land anywhere: no shore, no islands, no trees, no buildings, no ships or boats; the horizon is always a perfectly flat empty line of open water with nothing on it; people live alone on small flat wooden rafts on the sea. Each named character appears only once",
   "setting_land": "Setting: a world of endless open ocean; this place is one of the very few pieces of land in it, small and surrounded by sea on every side, with no other land, no ships or boats on the horizon. Each named character appears only once"
 }
