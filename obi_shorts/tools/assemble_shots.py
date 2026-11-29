@@ -11,9 +11,11 @@ video ends with the song; plain --music is faded out at the end of the clips ins
 Writes obi_shorts/final/<shot list name>.mp4 (16:9) and <name>_short.mp4 (9:16, center crop for Shorts).
 
 Intro and goodbye cards: obi_shorts/cards/obi_intro.mp4 and obi_outro.mp4 (made in Flow, kept in the repo; a newer
-version saved in obi_shorts/final/ takes their place), every video automatically opens with the "Sing, sing, sing with Obi!" jingle and ends with Obi's
-goodbye card, where YouTube's end screen (Subscribe button, next video) goes. The Short gets neither (viewers
-decide in the first second whether to swipe). Add --no-intro to leave them out.
+version saved in obi_shorts/final/ takes their place). Every video ends with Obi's goodbye card, where YouTube's end
+screen (Subscribe button, next video) goes. The intro jingle is NOT put in front any more: the channel's retention graphs
+(Nov 2026) show 55-65% of viewers gone by 0:30, so the song has to start in the first second. Add --intro to put the
+jingle back in front, --no-intro to leave out both cards. The Short gets neither (viewers decide in the first second
+whether to swipe).
 A `[title: Sing with Obi]` line under a shot shows those words as big colorful letters over that shot.
 A `[spell: BINGO drop=2 icon=stomp x3 @0.4-6.2]` line spells BINGO across the top in giant colored letters, 3 times
 between 0.4 and 6.2 s into the shot, the sung letter drawn bigger; the first 2 letters are shown as the action's
@@ -194,7 +196,8 @@ def main():
     parser.add_argument("--music", help="music file, faded out at the end")
     parser.add_argument("--song", help="song take (a, b or c) rendered by build_shots.py song; the clips follow its length")
     parser.add_argument("--length", type=float, help="cut the video to this many seconds (for the short intro card)")
-    parser.add_argument("--no-intro", action="store_true", help="don't put the Obi intro card in front")
+    parser.add_argument("--no-intro", action="store_true", help="leave out both Obi cards")
+    parser.add_argument("--intro", action="store_true", help="also put the intro jingle card in front (off by default)")
     args = parser.parse_args()
 
     name = os.path.splitext(os.path.basename(args.script))[0]
@@ -333,6 +336,8 @@ def main():
     # the cards in final/ win (a new local version); otherwise the ones kept in the repo in obi_shorts/cards/
     cards = [next((c for c in (os.path.join(final, f"obi_{part}.mp4"), os.path.join(ROOT, "cards", f"obi_{part}.mp4"))
                    if os.path.isfile(c)), None) for part in ("intro", "outro")]
+    if not args.intro:
+        cards[0] = None
     if name not in ("obi_intro", "obi_outro") and not args.no_intro and args.music and any(cards):
         body = os.path.join(work, f"{name}_body.mp4")
         shutil.move(out, body)
@@ -345,7 +350,7 @@ def main():
         run(cmd + ["-filter_complex", chain, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium",
                    "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", out])
         print("Added the Obi " + " and ".join(k for k, c in zip(("intro", "goodbye card"), cards) if c)
-              + " (use --no-intro to leave them out)")
+              + " (--intro puts the jingle in front, --no-intro leaves out both)")
     print(f"Wrote {out} and {short} from {len(clips)} clips")
     frozen = subprocess.run([tool("ffmpeg"), "-i", out, "-vf", "freezedetect=n=0.003:d=0.5", "-map", "0:v", "-f", "null", "-"],
                             capture_output=True, text=True).stderr

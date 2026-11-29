@@ -38,8 +38,12 @@ that can be spotted in the text.
   to the next shot early or add a shot. assemble_shots.py runs a frozen-frame check on every video it writes and
   prints the times to fix.
 - Lip-synced shots play at normal speed, starting exactly on their line.
-- The intro jingle (cards/obi_intro.mp4) and the goodbye card (cards/obi_outro.mp4) are added automatically to
-  every long video, never to Shorts. cards/obi_intro_alt_own_sound.mp4 is the same intro with the other jingle take.
+- The goodbye card (cards/obi_outro.mp4) is added automatically to the end of every long video, never to Shorts.
+  **No intro card in front** (since Nov 2026): every video's retention graph lost 55-65% of viewers by 0:30, and the
+  5-second branding card is the first thing they saw. `--intro` puts it back if a test ever calls for it.
+- **The first 3 seconds are the hook**: open on the most exciting or funny shot of the video (a splash, a crash, a
+  surprise, animals running at the camera), with the song already playing. Farm Parade (busy, bouncy from the first
+  second) kept 47% at 0:30; Snow Day (slow wake-up) kept 20%.
 - Before uploading, make a per-second contact sheet and check every shot: no extra characters, no text in the
   picture, no strangers, ears floppy, nothing frozen.
 - Upload each video as a GitHub release on Tbarklay/kids-videos, with notes on what was fixed.
