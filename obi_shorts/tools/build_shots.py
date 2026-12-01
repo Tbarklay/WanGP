@@ -154,16 +154,24 @@ def sfx_tasks(path, name):
     return tasks
 
 
-def song_tasks(path, name, seconds, takes=3, first=0):
+# The XL 4B music model with the 4B lyric LM: clearly more natural vocals than the 2B turbo + 1.7B LM used before
+# (those sounded slightly robotic), slower but fine on a 12 GB card thanks to WanGP's offloading.
+SONG_MODEL = "ace_step_v1_5_xl_turbo_lm_4b"
+# added to every song's style text, so the singing sounds like a real person in a room
+VOCAL_STYLE = ("natural human vocals, warm expressive real singer, clear diction, gentle vibrato, breaths between "
+               "phrases, acoustic instruments, live studio recording, no autotune, no vocoder")
+
+
+def song_tasks(path, name, seconds, takes=3, first=0, model=SONG_MODEL):
     text = open(path, encoding="utf-8").read()
     music = re.search(r"^## Music\n(.+?)(?=\n## )", text, re.M | re.S)
     lyrics = re.search(r"^## Lyrics\n(.+?)(?=\n## )", text, re.M | re.S)
     if not (music and lyrics):
         sys.exit(f"{path} has no '## Music' and '## Lyrics' sections")
     return [{
-        "model_type": "ace_step_v1_5_turbo_lm_1_7b",
+        "model_type": model,
         "prompt": lyrics.group(1).strip(),
-        "alt_prompt": " ".join(music.group(1).split()),
+        "alt_prompt": " ".join(music.group(1).split()) + ", " + VOCAL_STYLE,
         "duration_seconds": seconds,
         "seed": SEED + take,
         "output_filename": f"{name}_song_{'abcdefghijklmnopqrstuvwxyz'[take]}",
@@ -265,6 +273,9 @@ def main():
     parser.add_argument("mode", choices=["refs", "keyframes", "animate", "song", "sfx", "check"])
     parser.add_argument("script", nargs="?", help="shot list (.md), for keyframes and animate")
     parser.add_argument("--takes", type=int, default=3, help="song mode: how many takes (default 3)")
+    parser.add_argument("--song-model", default=SONG_MODEL,
+                        help=f"song mode: WanGP music model (default {SONG_MODEL}; the old one was "
+                             "ace_step_v1_5_turbo_lm_1_7b)")
     parser.add_argument("--first-take", default="a", help="song mode: letter of the first new take, e.g. d to add d, e, f")
     parser.add_argument("--refs-only", help="refs mode: only this reference, for example little_monkey_bare")
     parser.add_argument("--shots", help="only these shots, for example 2,3 (rendered with new seeds)")
@@ -301,7 +312,7 @@ def main():
     if args.mode == "song":
         # Long enough to cover every clip; the assembler fits the clips to the song it picks.
         write(name + "_song", song_tasks(args.script, name, round(len(shots) * CLIP_FRAMES / 16) + 5,
-                                                   args.takes, ord(args.first_take) - ord("a")), name)
+                                                   args.takes, ord(args.first_take) - ord("a"), args.song_model), name)
         return
 
     if args.mode == "sfx":

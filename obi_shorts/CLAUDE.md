@@ -47,6 +47,11 @@ Run `python obi_shorts/tools/build_shots.py check <shot list>` after writing: it
 that can be spotted in the text.
 
 ## Rendering and assembling
+- **Songs must sound like real singers, not robotic.** build_shots.py song now uses the XL 4B model with the 4B lyric
+  LM and adds natural-vocal style words. Lyrics: short lines, one syllable per beat, close to the classic melody
+  (crowded lines make the singer rush and sound synthetic). Render at least 8 takes and listen to every one: reject
+  takes with metallic, warbly or buzzy vowels, swallowed words or a flat, auto-tuned sound. Put the best 2-3 takes
+  (with their timestamps of any weak spots) in the release notes so the owner can pick by ear.
 - Never hold or freeze a frame to fill time. If a clip is shorter than its slot (lip-synced lines often are), cut
   to the next shot early or add a shot. assemble_shots.py runs a frozen-frame check on every video it writes and
   prints the times to fix.
