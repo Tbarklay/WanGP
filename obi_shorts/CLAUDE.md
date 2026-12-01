@@ -30,6 +30,19 @@ compilation (59%). Follow these rules when writing or rendering any Obi video.
 8. Classic public-domain songs parents search for, or originals with the same pull. Titles: "Song Name! 🐶 hook |
    ... | Sing with Obi".
 
+9. **A toddler must be able to follow the story with the sound off.** Every verse's problem and payoff has to be
+   visible in the picture, not only in the lyrics: if the joke is "the wrong gift", first show whose gift it is (a
+   picture tag, the animal pointing at it). One simple problem per video that a 3-year-old gets (stuck, lost, broken,
+   missing), not a chain of mix-ups. White gags on white animals (bubbles on lambs) don't read: pick a contrasting color.
+10. **Keep every character on model in every shot.** Obi's face, Lily's age and hair, Grandpa's beard and every animal's
+   colors must match their reference picture. A horse that changes color or an Obi with a different face is a reject,
+   even if the shot is otherwise good.
+11. **Vary the look.** Not every shot in the same setting and framing (all red barn wall, or all blue night with the
+   moon top right): each verse gets its own spot (inside the barn, the snowy yard, the pond, the hill) and the color
+   palette changes with the story (warm barn, cold blue night, golden ending).
+12. **Nothing scary or wrong-sized.** No screaming open-mouthed faces, no yeti-like snow monsters, no faces on objects,
+   no giant chicks; a sleigh is horse-drawn and big enough for the farmer, Lily and Obi.
+
 Run `python obi_shorts/tools/build_shots.py check <shot list>` after writing: it warns about the mistakes above
 that can be spotted in the text.
 
@@ -45,5 +58,7 @@ that can be spotted in the text.
   surprise, animals running at the camera), with the song already playing. Farm Parade (busy, bouncy from the first
   second) kept 47% at 0:30; Snow Day (slow wake-up) kept 20%.
 - Before uploading, make a per-second contact sheet and check every shot: no extra characters, no text in the
-  picture, no strangers, ears floppy, nothing frozen.
+  picture, no strangers, ears floppy, nothing frozen, every character on model (rule 10). Then watch the whole video
+  with the sound off and write one line per verse saying what a toddler would think is happening; if it doesn't match
+  the story, fix the shots before uploading.
 - Upload each video as a GitHub release on Tbarklay/kids-videos, with notes on what was fixed.
