@@ -5,6 +5,17 @@ after 35-55 seconds (21-32% average viewed). Retention is what makes YouTube kee
 retention so far is the rain-rescue video (61%, a real story with a problem to solve each verse) and the 20-minute
 compilation (59%). Follow these rules when writing or rendering any Obi video.
 
+## Audio first: the song is what hooks a kid
+The music and the singing decide whether a child stays, more than the pictures. So every video is made in this order:
+1. Write the lyrics (short lines, one syllable per beat, close to the classic melody) and the music style.
+2. Render the song: at least 8 takes with the channel's chosen music model and reference singer (see the song
+   bake-off notes in the README once it has run). Listen to every take; keep only natural, warm, clearly sung ones.
+3. Send the owner the best 2-3 takes as short MP3s in a release and **wait for the owner's pick** before making any
+   picture. The pictures are timed to the chosen song.
+4. Only then keyframes and clips. Sound effects are few and soft; the song is never buried.
+One recognisable singer for the whole channel: once a take is chosen as the channel voice, pass it as the Reference
+Timbre (ACE-Step audio_prompt_type "B", audio_guide2) on every new song, so every video sounds like the same singer.
+
 ## Writing a shot list
 1. **The song starts within 3 seconds.** No slow scenery or empty establishing shots, no long instrumental intro.
    Shot 01 already shows characters doing something fun (the intro card plays before it).
