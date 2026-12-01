@@ -36,7 +36,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_shots import parse_extras, parse_shots
 
 LOUDNESS = "loudnorm=I=-14:TP=-1.5:LRA=11"
-SFX_VOLUME = 1.6        # sound effects sit clearly above the song
+SFX_VOLUME = 0.3        # sound effects sit softly UNDER the song (the owner found loud animal noises obnoxious;
+                        # they were 1.6, far above the song). --sfx-volume changes it, --no-sfx drops them
 VOICE_VOLUME = 2.2      # spoken lines sit well above the song
 DUCK = 0.75             # the song dips only a little under a spoken line, so it keeps its energy
 COUNT_SIZE = 260        # height of the on-screen counting numbers, in pixels at 1080p
@@ -197,6 +198,9 @@ def main():
     parser.add_argument("--song", help="song take (a, b or c) rendered by build_shots.py song; the clips follow its length")
     parser.add_argument("--length", type=float, help="cut the video to this many seconds (for the short intro card)")
     parser.add_argument("--no-intro", action="store_true", help="leave out both Obi cards")
+    parser.add_argument("--sfx-volume", type=float, default=SFX_VOLUME,
+                        help=f"loudness of [sfx:] effects (default {SFX_VOLUME}, the song is {MUSIC_VOLUME})")
+    parser.add_argument("--no-sfx", action="store_true", help="leave out all [sfx:] sound effects (spoken lines stay)")
     parser.add_argument("--intro", action="store_true", help="also put the intro jingle card in front (off by default)")
     args = parser.parse_args()
 
@@ -286,6 +290,8 @@ def main():
             elif kind in ("sfx", "voice"):   # [lipsync:], [end:] and [frames:] are for build_shots.py only
                 effect, _, offset = value.partition("@")
                 is_voice = kind == "voice"
+                if args.no_sfx and not is_voice:
+                    continue
                 found = glob.glob(os.path.join(folder, f"{name}_sfx_{effect.strip()}_*"))
                 if not found:
                     print(f"WARNING: sound effect '{effect.strip()}' not rendered yet (build_shots.py sfx), skipped")
@@ -321,8 +327,10 @@ def main():
         for k, (path, at, is_voice) in enumerate(effects):
             cmd += ["-i", path]
             ms = int(at * 1000)
-            vol = VOICE_VOLUME if is_voice else SFX_VOLUME
-            chains.append(f"[{next_input}:a]volume={vol},adelay={ms}|{ms},apad,atrim=0:{total:.2f}[fx{k}]")
+            vol = VOICE_VOLUME if is_voice else args.sfx_volume
+            # effects fade in and out softly, so they blend into the song instead of popping out of it
+            soft = "" if is_voice else "afade=t=in:d=0.08,areverse,afade=t=in:d=0.25,areverse,"
+            chains.append(f"[{next_input}:a]{soft}volume={vol},adelay={ms}|{ms},apad,atrim=0:{total:.2f}[fx{k}]")
             mix.append(f"[fx{k}]")
             next_input += 1
         chains.append("".join(mix) + f"amix=inputs={len(mix)}:duration=first:normalize=0,{LOUDNESS}[a]")

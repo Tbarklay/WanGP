@@ -47,6 +47,10 @@ Run `python obi_shorts/tools/build_shots.py check <shot list>` after writing: it
 that can be spotted in the text.
 
 ## Rendering and assembling
+- **Sound effects are subtle.** The owner finds loud animal noises obnoxious. The song already sings "moo" and "baa",
+  so don't add an animal-noise effect on every animal: use effects only for a story moment (a splash, a bell, a POOF),
+  at most one every 10 s or so. assemble_shots.py now mixes them softly under the song (--sfx-volume, default 0.3)
+  with soft fades; --no-sfx leaves them all out.
 - **Songs must sound like real singers, not robotic.** build_shots.py song now uses the XL 4B model with the 4B lyric
   LM and adds natural-vocal style words. Lyrics: short lines, one syllable per beat, close to the classic melody
   (crowded lines make the singer rush and sound synthetic). Render at least 8 takes and listen to every one: reject
