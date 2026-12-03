@@ -14,21 +14,21 @@ Posting days: **Monday, Wednesday, Friday and Saturday.**
 |---|---|---|---|---|
 | Nov 30 | | | | **Dec 5** The Missing Christmas Star (Obi) |
 | Dec 7 | Jingle Bells: Obi's sleigh-bell hunt (Obi) | Deck the Halls: decorating the farmhouse (Obi) | Up on the Housetop: reindeer land on the barn (Obi) | **Christmas on the Farm compilation** (~25 min) |
-| Dec 14 | We Wish You a Merry Christmas: carolling the farm (Obi) | Jolly Old St. Nicholas: Lily's letter to Santa (Obi) | Silent Night: a Christmas Eve lullaby on the farm (Obi) | **Christmas Lullabies sleep video** (60 min) |
+| Dec 14 | We Wish You a Merry Christmas: carolling the farm (Obi) | Jolly Old St. Nicholas: Octavia's letter to Santa (Obi) | Silent Night: a Christmas Eve lullaby on the farm (Obi) | **Christmas Lullabies sleep video** (60 min) |
 | Dec 21 | **Christmas mega-mix** (all Christmas videos, ~35 min) | Last Christmas upload: Christmas Shorts only (cut-downs) | Christmas Day: one "Merry Christmas from Obi" Short, nothing long | Winter & Snow compilation (Snow Day, Sleigh Ride, Barn, ~20 min) |
 | Dec 28 | **L** Numbers 1-10 Counting Song | **R** The Ants Go Marching (no Obi) | **L** New Year's countdown 10 to 1 on the farm (Obi) | **R** Farm Favorites compilation |
 | Jan 4 | **R** She'll Be Coming 'Round the Mountain: Grandma visits (Obi) | **L** Colors Song: crayons color the farm | **R** Skip to My Lou: barn dance (Obi) | **L** ABC Phonics compilation (Foods & Animals, Things That Go & Toys) |
 | Jan 11 | **L** ABC Phonics 3: American Animals (D is for Dog) | **R** Down by the Bay, our own rhymes | **L** Shapes Song: circle, square, triangle... | **R** Goodnight Farm sleep video (60 min) |
-| Jan 18 | **R** Mary Had a Little Lamb: the lamb follows Lily to school (Obi) | **L** Weather Song: Groundhog Day, sunny / cloudy / snowy (Feb 2) | **R** Happy Birthday: a farm birthday (Obi) | **L** Colors & Shapes compilation |
-| Jan 25 | **L** Five Little Valentines: counting down 5 to 1 | **R** Love Somebody, Yes I Do (Valentine's) | **L** Days of the Week | **R** American Kids Songs compilation #1 |
+| Jan 18 | **R** Mary Had a Little Lamb: the lamb follows Octavia to school (Obi) | **L** Weather Song: Groundhog Day, sunny / cloudy / snowy (Feb 2) | **R** Happy Birthday: a farm birthday (Obi) | **L** Colors & Shapes compilation |
+| Jan 25 | **L** Five Little Valentines: counting down 5 to 1 | **R** Love Somebody, Yes I Do (Valentine's) | **L** **Morning Routine with Octavia**: wake up, brush teeth, get dressed, breakfast (Obi) | **R** American Kids Songs compilation #1 |
 | Feb 1 | **R** Obi Delivers the Valentines: Old MacDonald (Obi) | **L** Colors with Cars & Trucks | **R** If You're Happy and You Know It | **L** Numbers & Counting compilation |
 | Feb 8 | **L** Count to 20 | **R** Oh Where Has My Little Dog Gone: Obi is lost! (Obi) | **L** Opposites: big and small, up and down | **R** Hush Little Baby bedtime video (30-60 min) |
-| Feb 15 | **R** Home on the Range: bison, eagles, prairie dogs (no Obi) | **L** Rainbow Colors: Five Little Leprechauns (St. Patrick's) | **R** Row, Row, Row Your Boat | **L** Learning compilation: Days, Weather, Opposites |
+| Feb 15 | **R** Home on the Range: bison, eagles, prairie dogs (no Obi) | **L** Rainbow Colors: Five Little Leprechauns (St. Patrick's) | **R** Row, Row, Row Your Boat | **L** Learning compilation: Morning Routine, Weather, Opposites |
 | Feb 22 | **L** ABC Phonics 4: Jobs & Helpers (A is for Astronaut) | **R** The Itsy Bitsy Spider | **L** Body Parts Song: head, shoulders, knees and toes | **R** American Kids Songs compilation #2 |
 | Mar 1 | **R** Take Me Out to the Ball Game: Obi chases the home-run ball (Obi) | **L** Easter Egg Colors (Easter Mar 28) | **R** Hop Little Bunnies | **L** ABC Phonics compilation #2 (all 4 ABC videos) |
 | Mar 8 | **L** Count to 100 by Tens (kindergarten) | **R** Old MacDonald's Easter Egg Hunt (Obi) | **L** Months of the Year | **R** Easter & Spring compilation |
 | Mar 15 | **R** Baby Bumblebee | **L** Farm Animal Sounds with Obi (Obi) | **R** Take Me Out to the Ball Game follow-along (Obi) | **L** Big Learning mega-mix (ABC, colors, numbers, shapes, 60 min) |
-| Mar 22 | Free slot | Free slot | Free slot | Free slot |
+| Mar 22 | **L** Days of the Week | Free slot | Free slot | Free slot |
 
 **L** = learning video, **R** = nursery rhyme / song. From Dec 28 the channel is **50% learning, 50% nursery rhymes**:
 each week alternates two learning + one rhyme with one learning + two rhymes (18 of each by mid-March), and the
@@ -52,7 +52,8 @@ Nursery rhymes: Pop Goes the Weasel, The Bear Went Over the Mountain, Did You Ev
 Together, The Farmer in the Dell (Obi), Little Bunny Foo Foo, Over in the Meadow, Oats, Peas, Beans and Barley Grow
 (Obi), Five Little Ducks, a rainy-day spring song, The School Bus Morning Routine.
 Learning: ABC Phonics 5 (Ocean), lowercase letters, letter sounds only (A says "a"), Colors with fruit, Count to 10 in
-Spanish (big US search), feelings / emotions, sizes, the four seasons, healthy food, brushing teeth / morning routine.
+Spanish (big US search), feelings / emotions, sizes, the four seasons, healthy food, **Bedtime Routine with
+Octavia** (bath, pajamas, teeth, story), **Getting Ready for School with Octavia**, Clean-Up Song with Octavia.
 
 ## Later in the year (post 2-4 weeks early)
 - **Late May / early June:** Yankee Doodle (Fourth of July), a farm Fourth of July parade (Obi).

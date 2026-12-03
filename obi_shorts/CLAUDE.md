@@ -16,6 +16,11 @@ The music and the singing decide whether a child stays, more than the pictures. 
 One recognisable singer for the whole channel: once a take is chosen as the channel voice, pass it as the Reference
 Timbre (ACE-Step audio_prompt_type "B", audio_guide2) on every new song, so every video sounds like the same singer.
 
+## Characters
+- **Octavia** (renamed from Lily in Dec 2026): the little girl, about 5, curly brown pigtails with yellow bows. Same
+  look and reference picture as Lily; only the name changes, in cast.json, lyrics and descriptions from now on.
+  Already-posted videos keep their sung "Lily". She is the star of the routine videos (morning, bedtime, school).
+
 ## Writing a shot list
 1. **The song starts within 3 seconds.** No slow scenery or empty establishing shots, no long instrumental intro.
    Shot 01 already shows characters doing something fun (there is no intro card in front any more).
@@ -46,14 +51,14 @@ Timbre (ACE-Step audio_prompt_type "B", audio_guide2) on every new song, so ever
    visible in the picture, not only in the lyrics: if the joke is "the wrong gift", first show whose gift it is (a
    picture tag, the animal pointing at it). One simple problem per video that a 3-year-old gets (stuck, lost, broken,
    missing), not a chain of mix-ups. White gags on white animals (bubbles on lambs) don't read: pick a contrasting color.
-10. **Keep every character on model in every shot.** Obi's face, Lily's age and hair, Grandpa's beard and every animal's
+10. **Keep every character on model in every shot.** Obi's face, Octavia's age and hair, Grandpa's beard and every animal's
    colors must match their reference picture. A horse that changes color or an Obi with a different face is a reject,
    even if the shot is otherwise good.
 11. **Vary the look.** Not every shot in the same setting and framing (all red barn wall, or all blue night with the
    moon top right): each verse gets its own spot (inside the barn, the snowy yard, the pond, the hill) and the color
    palette changes with the story (warm barn, cold blue night, golden ending).
 12. **Nothing scary or wrong-sized.** No screaming open-mouthed faces, no yeti-like snow monsters, no faces on objects,
-   no giant chicks; a sleigh is horse-drawn and big enough for the farmer, Lily and Obi.
+   no giant chicks; a sleigh is horse-drawn and big enough for the farmer, Octavia and Obi.
 
 Run `python obi_shorts/tools/build_shots.py check <shot list>` after writing: it warns about the mistakes above
 that can be spotted in the text.
