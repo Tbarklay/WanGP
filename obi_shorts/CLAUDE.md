@@ -18,7 +18,7 @@ Timbre (ACE-Step audio_prompt_type "B", audio_guide2) on every new song, so ever
 
 ## Writing a shot list
 1. **The song starts within 3 seconds.** No slow scenery or empty establishing shots, no long instrumental intro.
-   Shot 01 already shows characters doing something fun (the intro card plays before it).
+   Shot 01 already shows characters doing something fun (there is no intro card in front any more).
 2. **Obi only where he belongs.** In farm and Obi-story videos he is the star, and early. In other songs (American
    folk songs, ball game, school, wildlife, seasonal songs) he appears only if the story naturally has a dog in it;
    forcing him in hurts the channel. The goodbye card still shows him at the end of every long video.
