@@ -44,8 +44,12 @@ Timbre (ACE-Step audio_prompt_type "B", audio_guide2) on every new song, so ever
    reference picture first, add it to cast.json with a "ref", and use {its_key} in every shot, so it doesn't
    change shape from shot to shot, and plain areas are left where overlays go (sky at the top for [spell:], a wall corner for [count:]). Never shrink the characters to make room for an
    overlay: kids must see the faces and the action clearly. Frame them big (knees up) and keep overlays small.
-8. Classic public-domain songs parents search for, or originals with the same pull. Titles: "Song Name! 🐶 hook |
-   ... | Sing with Obi".
+8. Classic public-domain songs parents search for, or originals with the same pull. **Titles always follow one
+   format** (owner's rule, Dec 2026): `<Song or topic> | <Series> | Sing with Obi`, no emojis, e.g.
+   "ABC Phonics Song | Musical Learning for Toddlers | Sing with Obi",
+   "Wheels on the Bus | Classic Nursery Rhymes | Sing with Obi".
+   Series: **Musical Learning for Toddlers** (ABC, colors, numbers, shapes, routines...) or **Classic Nursery Rhymes**
+   (songs). The first part is the name parents search for ("Counting 1 to 10 Song", "Colors Song"), not a story hook.
 
 9. **A toddler must be able to follow the story with the sound off.** Every verse's problem and payoff has to be
    visible in the picture, not only in the lyrics: if the joke is "the wrong gift", first show whose gift it is (a

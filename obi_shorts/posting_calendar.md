@@ -43,8 +43,9 @@ Saturday long videos alternate a learning compilation with a rhyme or bedtime on
   captions). Repetition is what parents search learning videos for.
 - **Counting songs**: numbered characters, the counted one acts on its number (CLAUDE.md rule 6). Count on fingers
   too.
-- **Titles lead with the search words parents type**: "Learn Colors", "Counting 1 to 10", "Shapes Song for Toddlers",
-  "Phonics Song", "Days of the Week Song", then the hook, then "| Sing with Obi".
+- **Titles**: `<Song or topic> | Musical Learning for Toddlers | Sing with Obi` for learning videos and
+  `<Song> | Classic Nursery Rhymes | Sing with Obi` for songs (see CLAUDE.md rule 8). The first part is the name
+  parents search for: "Counting 1 to 10 Song", "Colors Song", "Shapes Song", "Days of the Week Song".
 - Obi appears in learning videos only where he fits (D is for Dog, farm animal sounds, a countdown on the farm).
 
 ### Song bank (for free slots or swaps)
