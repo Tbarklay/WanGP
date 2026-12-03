@@ -48,8 +48,9 @@ Timbre (ACE-Step audio_prompt_type "B", audio_guide2) on every new song, so ever
    format** (owner's rule, Dec 2026): `<Song or topic> | <Series> | Sing with Obi`, no emojis, e.g.
    "ABC Phonics Song | Musical Learning for Toddlers | Sing with Obi",
    "Wheels on the Bus | Classic Nursery Rhymes | Sing with Obi".
-   Series: **Musical Learning for Toddlers** (ABC, colors, numbers, shapes, routines...) or **Classic Nursery Rhymes**
-   (songs). The first part is the name parents search for ("Counting 1 to 10 Song", "Colors Song"), not a story hook.
+   Series: **Musical Learning for Toddlers** (ABC, colors, numbers, shapes, routines...), **Classic Nursery Rhymes**
+   (songs), or **Christmas Songs for Kids** (Christmas videos only), e.g. "Jingle Bells | Christmas Songs for Kids |
+   Sing with Obi". The story hook goes on the thumbnail and in the description's first line, not in the title. The first part is the name parents search for ("Counting 1 to 10 Song", "Colors Song"), not a story hook.
 
 9. **A toddler must be able to follow the story with the sound off.** Every verse's problem and payoff has to be
    visible in the picture, not only in the lyrics: if the joke is "the wrong gift", first show whose gift it is (a
