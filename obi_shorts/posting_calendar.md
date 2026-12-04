@@ -12,7 +12,7 @@ Posting days: **Monday, Wednesday, Friday and Saturday.**
 
 | Week of | Mon | Wed | Fri | Sat (long) |
 |---|---|---|---|---|
-| Nov 30 | | | | **Dec 5 (evening)** Jolly Old St. Nicholas: St. Nicholas Eve, boots by the door (St. Nick, Octavia, Obi) |
+| Nov 30 | | | | **Dec 5 (evening)** Jolly Old St. Nicholas: St. Nicholas Eve, he fills the stockings (St. Nick, Octavia, Obi) |
 | Dec 7 | **Jingle Bells**: Santa knocks at the door, a sleigh ride with Santa (Santa, Octavia) | **Up on the Housetop**: Santa sneaks in while the kids sleep (Santa) | **Wheels on the Santa Bus**: Santa's bus delivers presents (Santa, the bus ref) | **Christmas on the Farm compilation** (~25 min) |
 | Dec 14 | **Jingle Bells #2**: Santa's sleigh gets stuck, kids help (Santa) | **Jolly Old St. Nicholas**: Octavia's letter to Santa (Santa, Octavia) | **We Wish You a Merry Christmas**: Santa delivers gifts to every house (Santa) | **Christmas Lullabies sleep video** (60 min) |
 | Dec 21 | **Christmas mega-mix** (all Christmas videos, ~35 min) | Last Christmas upload: Christmas Shorts only (cut-downs) | Christmas Day: one "Merry Christmas from Obi" Short, nothing long | Winter & Snow compilation (Snow Day, Sleigh Ride, Barn, ~20 min) |
