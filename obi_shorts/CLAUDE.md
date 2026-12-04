@@ -24,6 +24,16 @@ Timbre (ACE-Step audio_prompt_type "B", audio_guide2) on every new song, so ever
   Make his reference picture first and use {santa} in every shot he is in. He is welcome when the story is about him;
   a Santa the video model adds on its own to another story is still a stranger to remove.
 
+## Song format that works for famous songs (from a 554K-view Jingle Bells video, Dec 2026)
+- **Original story verses + the famous chorus as the hook.** Short rhyming verses that narrate exactly what is on screen
+  ("Santa opens up his sack... pulls on his boots and belt so tight"), and the famous public-domain chorus every
+  30-45 s (first time by 0:30). Viewers who searched the song get it quickly and again and again.
+- **A routine is enough, no conflict needed**: a day in the character's life, step by step (wake up, get dressed,
+  check the list, visit the workshop, load the sleigh, fly, deliver, good night). Each step is one or two shots.
+- **Sound words kids join in on**: knock knock, tick tock, ho ho ho, check check check.
+- Open on a cozy, curious moment with a sound (a knock at the door), not a slow establishing shot.
+- 3-4 minutes. Only public-domain words of the famous song; write every other line ourselves.
+
 ## Writing a shot list
 1. **The song starts within 3 seconds.** No slow scenery or empty establishing shots, no long instrumental intro.
    Shot 01 already shows characters doing something fun (there is no intro card in front any more).
