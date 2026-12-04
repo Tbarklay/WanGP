@@ -20,6 +20,9 @@ Timbre (ACE-Step audio_prompt_type "B", audio_guide2) on every new song, so ever
 - **Octavia** (renamed from Lily in Dec 2026): the little girl, about 5, curly brown pigtails with yellow bows. Same
   look and reference picture as Lily; only the name changes, in cast.json, lyrics and descriptions from now on.
   Already-posted videos keep their sung "Lily". She is the star of the routine videos (morning, bedtime, school).
+- **Santa** (Christmas videos only): a classic jolly Santa with a white beard, red suit with white fur and a black belt.
+  Make his reference picture first and use {santa} in every shot he is in. He is welcome when the story is about him;
+  a Santa the video model adds on its own to another story is still a stranger to remove.
 
 ## Writing a shot list
 1. **The song starts within 3 seconds.** No slow scenery or empty establishing shots, no long instrumental intro.

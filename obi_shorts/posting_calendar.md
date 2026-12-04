@@ -13,8 +13,8 @@ Posting days: **Monday, Wednesday, Friday and Saturday.**
 | Week of | Mon | Wed | Fri | Sat (long) |
 |---|---|---|---|---|
 | Nov 30 | | | | **Dec 5** The Missing Christmas Star (Obi) |
-| Dec 7 | Jingle Bells: Obi's sleigh-bell hunt (Obi) | Deck the Halls: decorating the farmhouse (Obi) | Up on the Housetop: reindeer land on the barn (Obi) | **Christmas on the Farm compilation** (~25 min) |
-| Dec 14 | We Wish You a Merry Christmas: carolling the farm (Obi) | Jolly Old St. Nicholas: Octavia's letter to Santa (Obi) | Silent Night: a Christmas Eve lullaby on the farm (Obi) | **Christmas Lullabies sleep video** (60 min) |
+| Dec 7 | **Jingle Bells**: Santa knocks at the door, a sleigh ride with Santa (Santa, Octavia) | **Up on the Housetop**: Santa sneaks in while the kids sleep (Santa) | **Wheels on the Santa Bus**: Santa's bus delivers presents (Santa, the bus ref) | **Christmas on the Farm compilation** (~25 min) |
+| Dec 14 | **Jingle Bells #2**: Santa's sleigh gets stuck, kids help (Santa) | **Jolly Old St. Nicholas**: Octavia's letter to Santa (Santa, Octavia) | **We Wish You a Merry Christmas**: Santa delivers gifts to every house (Santa) | **Christmas Lullabies sleep video** (60 min) |
 | Dec 21 | **Christmas mega-mix** (all Christmas videos, ~35 min) | Last Christmas upload: Christmas Shorts only (cut-downs) | Christmas Day: one "Merry Christmas from Obi" Short, nothing long | Winter & Snow compilation (Snow Day, Sleigh Ride, Barn, ~20 min) |
 | Dec 28 | **L** Numbers 1-10 Counting Song | **R** The Ants Go Marching (no Obi) | **L** New Year's countdown 10 to 1 on the farm (Obi) | **R** Farm Favorites compilation |
 | Jan 4 | **R** She'll Be Coming 'Round the Mountain: Grandma visits (Obi) | **L** Colors Song: crayons color the farm | **R** Skip to My Lou: barn dance (Obi) | **L** ABC Phonics compilation (Foods & Animals, Things That Go & Toys) |
@@ -55,6 +55,15 @@ Together, The Farmer in the Dell (Obi), Little Bunny Foo Foo, Over in the Meadow
 Learning: ABC Phonics 5 (Ocean), lowercase letters, letter sounds only (A says "a"), Colors with fruit, Count to 10 in
 Spanish (big US search), feelings / emotions, sizes, the four seasons, healthy food, **Bedtime Routine with
 Octavia** (bath, pajamas, teeth, story), **Getting Ready for School with Octavia**, Clean-Up Song with Octavia.
+
+## December lesson (from a similar channel's 125K-554K Christmas hits, Dec 2026)
+Every hit was a famous song title (Jingle Bells, used on 4 different videos) + **Santa big in the thumbnail** + two kids
+reacting, in a warm cozy Christmas scene, with a simple wish-come-true plot (Santa at the door, Santa giving gifts,
+Santa sneaking in at night, Santa's bus). Their own mascot was in none of them, and their non-Christmas video got 23K.
+So in December: Santa is the star (he needs a reference picture so he stays on model), famous public-domain titles
+only (Jingle Bells, Up on the Housetop, Jolly Old St. Nicholas, We Wish You a Merry Christmas, Deck the Halls; NOT
+Rudolph, Santa Claus Is Coming to Town or Frosty, which are copyrighted), and the same hit title may be used for
+several different stories.
 
 ## Later in the year (post 2-4 weeks early)
 - **Late May / early June:** Yankee Doodle (Fourth of July), a farm Fourth of July parade (Obi).
