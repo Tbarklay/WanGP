@@ -53,6 +53,10 @@ def parse_beats(path):
     return beats
 
 
+LAND_TERMS = {"land", "shore", "beach", "coast", "island", "rocks", "trees", "forest", "jungle", "plants", "flowers",
+              "grass", "buildings", "houses", "room"}
+
+
 def image_task(cast, ep, no, image, seed_offset=0):
     keys = list(dict.fromkeys(KEY.findall(image)))
     unknown = [k for k in keys if k not in cast["characters"]]
@@ -69,12 +73,19 @@ def image_task(cast, ep, no, image, seed_offset=0):
         return f"{desc} (picture {pictured.index(key) + 1})" if key in pictured else desc
 
     scene = KEY.sub(describe, image)
+    negative = cast["negative"].split(", ")
+    # a character whose look is a glow (cast entry "glow": true, e.g. Ji-ho's Vanish) keeps it: the no-glow terms
+    # are dropped from the negative prompt for that shot only
+    if any(cast["characters"][k].get("glow") for k in keys):
+        negative = [t for t in negative if not any(w in t for w in ("glow", "rim light", "sparkle", "bloom"))]
+    # a shot of a place with land (cast entry "land": true, e.g. a dead island, its ruins or our MC's own island) drops
+    # the no-land terms and uses "setting_land" instead of the endless-ocean "setting" line
+    land = any(cast["characters"][k].get("land") for k in keys)
+    if land:
+        negative = [t for t in negative if t not in LAND_TERMS]
+    setting = cast.get("setting_land", "") if land else cast.get("setting", "")
     task = {
-        # a character whose look is a glow (cast entry "glow": true, e.g. Ji-ho's Vanish) keeps it: the no-glow terms
-        # are dropped from the negative prompt for that shot only
-        "negative_prompt": (", ".join(t for t in cast["negative"].split(", ")
-                                      if not any(w in t for w in ("glow", "rim light", "sparkle", "bloom")))
-                            if any(cast["characters"][k].get("glow") for k in keys) else cast["negative"]),
+        "negative_prompt": ", ".join(negative),
         "resolution": RESOLUTION,
         "seed": SEED + no + seed_offset,
         "output_filename": f"{ep}_img_{no:02d}",
@@ -83,12 +94,12 @@ def image_task(cast, ep, no, image, seed_offset=0):
     people = [k for k in keys if not (cast["characters"][k].get("prop") or cast["characters"][k].get("creature"))]
     style = cast["style"] if people else cast.get("style_scene", cast["style"])
     if not pictured:
-        task.update(model_type=T2I_MODEL, prompt=f"{style}. {scene}. {cast.get('setting', '')}".rstrip())
+        task.update(model_type=T2I_MODEL, prompt=f"{style}. {scene}. {setting}".rstrip())
         return task
     series = os.path.dirname(cast["_path"])
     task.update(
         model_type=EDIT_MODEL,
-        prompt=f"{style}. {scene}. {cast.get('setting', '') + '. ' if cast.get('setting') else ''}Draw a brand new scene: keep each referenced character's face, hair, "
+        prompt=f"{style}. {scene}. {setting + '. ' if setting else ''}Draw a brand new scene: keep each referenced character's face, hair, "
                "outfit and colors exactly as in their picture. Each character appears exactly once, in a natural "
                "pose that fits the action and the camera angle, not standing stiffly facing the viewer. Do not copy "
                "the plain backgrounds or poses of the reference pictures.",

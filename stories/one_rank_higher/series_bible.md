@@ -139,6 +139,18 @@ Shown as a top-10 board with each survivor's zone. There are about 400,000 zones
   nobody. Lune is Aeliss's world; the Wayfinder Map's edges are in Lune tide script; the dead island is 31 km
   north-east. Hobb seemed to recognise the map. Day 8 ranking: Lena Hartmann 3rd, Sofia Reyes enters at 8th.
 
+- **After episode 4** (day 14 dawn): the dead island was a fragment of Lune (the Silver Shore); its murals show Lune
+  lost its Day 28 World Battle to a world of fire and sand. He sailed the raft into the inner lagoon before taking the
+  Core, so the collapse lifted them instead of burying them. Salvage: tide-silver ingots, tools, rope, the forge anvil.
+  **Torva Emberhand** (blue card, lucky double refine to 🟡 Gold/LEGENDARY, the first on Earth; HP 88 STR 79 AGI 28
+  MANA 46, Loyalty 57%, Affinity 11%) forged the Silver Shore's gates (held nine hours, like Dorran's), flirts openly,
+  made Aeliss a tide-silver ring for her staff (truce). Her hammer is refined (green). **First island on Earth**
+  (30 m, sand, spring, forge) planted 2 km from Da-hye ("Welcome to the neighborhood"). First worker summoned with a
+  tide-silver rod; Dorran is foreman. Ji-ho is now his merchant (keeps a tenth). Aeliss: loyalty 75%, affinity 19%
+  (he fell through a floor; she caught him with water). Kaiser asks how he got a Core early. Tae-gu is down to one raft
+  and two men. Day 13 ranking: Sofia Reyes 5th. Riddle 2 (fog, blind hunters that hunt by sound); he bulk-bought wool
+  and wax, Torva forges tide-silver decoy bells, to trade after the section closes. Ends at dawn day 14 in the fog.
+
 ## The crew: how his raft (and later island) runs
 - **Dorran Shieldwall** (male tank, 🔵 Blue shield-bearer card refined to 🟣 Epic; arrives in **episode 3**, summoned
   to hold the raft against Tae-gu's night raid in the rain): a huge, calm, scarred veteran from a fallen kingdom, tower

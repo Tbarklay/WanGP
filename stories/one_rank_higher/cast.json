@@ -131,6 +131,25 @@
     "dorran": {
       "ref": "refs/dorran.png",
       "desc": "Dorran Shieldwall, a big broad-shouldered calm warrior in his fifties, weathered tan skin, short close-cropped iron-gray hair and a short gray beard, a pale scar running down across his forehead, eye and cheek, steady gray eyes, dented dark steel plate armor with big pauldrons over a faded torn crimson tabard and a brown leather belt, a huge long dented steel shield pointed at the bottom and nearly as tall as he is with a faded crest, a short broad axe in his hand or at his belt"
+    },
+    "torva": {
+      "ref": "refs/torva.png",
+      "desc": "Torva Emberhand, a dwarf woman in her mid-thirties, clearly an adult: short but powerfully built, broad shoulders, strong muscular forearms, a confident mature face with a strong jaw, amber eyes and a bold grin, thick copper-red hair in two long heavy braids bound with iron rings, a smudge of soot on one cheek, a sleeveless dark brown work shirt under a scorched leather smith's apron, thick leather gloves tucked in her belt, heavy boots, a big forging hammer"
+    },
+    "deadisle": {
+      "land": true,
+      "prop": true,
+      "desc": "the dead island: a ring of pale silver-white stone a few hundred meters across rising from the ocean, crumbling ancient towers and arches covered in dried dark seaweed, flowing wave-like carved script on the stones, an inner lagoon of still water in the middle, eerie and silent"
+    },
+    "ruins": {
+      "land": true,
+      "prop": true,
+      "desc": "the ancient silver-white stone ruins of the dead island: tall cracked pillars and archways covered in dried dark seaweed and salt, flowing wave-like carved script on the walls, shafts of pale light, puddles of seawater on the floor"
+    },
+    "homeisle": {
+      "land": true,
+      "prop": true,
+      "desc": "a small brand new round island about thirty meters across rising out of the open ocean, pale golden sand, a few smooth gray rocks, a little freshwater spring, a few young green bushes, with the shelter raft moored at its edge, nothing else around it but open sea"
     }
   },
   "system": {
@@ -142,5 +161,6 @@
   "style_v2_glow": "High-detail anime key visual, painterly cel shading with soft gradients, dramatic cinematic lighting with glowing rim light and magical light effects, rich saturated colors, sharp expressive eyes, finely detailed hair strands, detailed backgrounds with atmospheric depth, dynamic composition, 16:9 widescreen",
   "style_v3_plain": "Detailed modern anime illustration, like a key frame from a high-budget anime series, clean precise line art, detailed cel shading with soft gradients, natural cinematic lighting, realistic ocean and sky colors, detailed expressive faces and eyes, finely rendered hair, detailed clothing folds and fabric textures, detailed backgrounds, 16:9 widescreen",
   "style_scene": "Premium shonen anime key art background, like a top manhwa cover illustration: bold confident ink linework with fine hatching in the shadows, high-contrast dramatic cel shading, vivid saturated colors, painterly detailed environment, natural cinematic lighting, 16:9 widescreen",
-  "setting": "Setting: the whole world is one endless open ocean with no land anywhere: no shore, no islands, no trees, no buildings, no ships or boats; people live alone on small flat wooden rafts on the sea. Each named character appears only once"
+  "setting": "Setting: the whole world is one endless open ocean with no land anywhere: no shore, no islands, no trees, no buildings, no ships or boats; people live alone on small flat wooden rafts on the sea. Each named character appears only once",
+  "setting_land": "Setting: a world of endless open ocean; this place is one of the very few pieces of land in it, small and surrounded by sea on every side, with no other land, no ships or boats on the horizon. Each named character appears only once"
 }
