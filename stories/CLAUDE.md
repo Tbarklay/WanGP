@@ -21,3 +21,13 @@
 - **Review copies** (the small file uploaded to GitHub): `ffmpeg -i final/<ep>.mp4 -vf scale=1280:-2 -c:v libx264 -preset slow
   -crf 26 -g 60 -movflags +faststart -c:a aac -b:a 128k final/<ep>_review.mp4`. The `-g 60 -movflags +faststart` part
   keeps it from freezing when streamed in a browser.
+- **Smooth camera moves:** assemble_episode.py now renders each picture's slow zoom or pan with sub-pixel precision
+  (OpenCV) and eases it in and out. The old ffmpeg zoompan moved in whole pixels, so the pans and zooms shook. If
+  OpenCV is missing it falls back to the old way, so keep `opencv-python` installed (WanGP already needs it).
+- **Characters act, they don't pose.** Every `[image: ...]` names an action and an emotion: who is doing what, and how
+  it feels ("Yun-jae slams his palm on the deck, eyes blazing", not "Yun-jae sitting on the raft"). At most about 1 in 6
+  beats may be a calm or still shot. Vary the camera: close-ups on faces at emotional moments, low angles for power,
+  over-the-shoulder for conversations, wide shots for scale. build_episode.py adds an acting line to every shot with
+  people, and the cast negative prompt rejects blank faces and idle poses. When reviewing, re-render any picture where
+  the people are just standing or sitting with blank faces.
+

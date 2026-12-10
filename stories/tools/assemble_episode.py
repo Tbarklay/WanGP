@@ -65,7 +65,8 @@ def voice_clip(folder, stem):
 
 
 def motion(move, frames):
-    """zoompan expressions for one slow camera move over the whole shot."""
+    """zoompan expressions for one slow camera move over the whole shot. Only used when OpenCV is missing:
+    zoompan moves in whole pixels, so slow pans and zooms shake. render_motion() below is the smooth version."""
     t = f"(on/{max(frames - 1, 1)})"
     if move == "zoom_in":
         z, x, y = f"1+0.12*{t}", "(iw-iw/zoom)/2", "(ih-ih/zoom)/2"
@@ -77,6 +78,47 @@ def motion(move, frames):
         z, x, y = "1.12", f"(iw-iw/zoom)*(1-{t})", "(ih-ih/zoom)/2"
     return (f"scale={WIDTH * 2}:{HEIGHT * 2}:force_original_aspect_ratio=increase,crop={WIDTH * 2}:{HEIGHT * 2},"
             f"zoompan=z='{z}':x='{x}':y='{y}':d={frames}:s={WIDTH}x{HEIGHT}:fps={FPS},format=yuv420p")
+
+
+def render_motion(image, move, frames, out):
+    """The slow camera move as a smooth clip: every frame is placed with sub-pixel precision (OpenCV warpAffine,
+    bicubic) and the move eases in and out, so pans and zooms glide instead of shaking. Returns False if OpenCV
+    is not installed (the zoompan fallback is used then)."""
+    try:
+        import cv2
+        import numpy as np
+    except ImportError:
+        return False
+    src = cv2.imread(image)
+    if src is None:
+        return False
+    # cover-crop the picture to the frame size
+    h, w = src.shape[:2]
+    s = max(WIDTH / w, HEIGHT / h)
+    src = cv2.resize(src, (round(w * s), round(h * s)), interpolation=cv2.INTER_AREA if s < 1 else cv2.INTER_CUBIC)
+    h, w = src.shape[:2]
+    src = src[(h - HEIGHT) // 2:(h - HEIGHT) // 2 + HEIGHT, (w - WIDTH) // 2:(w - WIDTH) // 2 + WIDTH]
+    zoom = 0.10
+    enc = subprocess.Popen([tool("ffmpeg"), "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24",
+                            "-s", f"{WIDTH}x{HEIGHT}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset",
+                            "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+    for i in range(frames):
+        t = i / max(frames - 1, 1)
+        t = t * t * (3 - 2 * t)                       # ease in and out
+        if move == "zoom_in":
+            z, fx, fy = 1 + zoom * t, 0.5, 0.5
+        elif move == "zoom_out":
+            z, fx, fy = 1 + zoom * (1 - t), 0.5, 0.5
+        elif move == "pan_right":
+            z, fx, fy = 1 + zoom, t, 0.5
+        else:
+            z, fx, fy = 1 + zoom, 1 - t, 0.5
+        ox, oy = (WIDTH - WIDTH / z) * fx, (HEIGHT - HEIGHT / z) * fy
+        m = np.float32([[z, 0, -ox * z], [0, z, -oy * z]])
+        enc.stdin.write(cv2.warpAffine(src, m, (WIDTH, HEIGHT), flags=cv2.INTER_CUBIC,
+                                       borderMode=cv2.BORDER_REFLECT).tobytes())
+    enc.stdin.close()
+    return enc.wait() == 0
 
 
 def srt_time(seconds):
@@ -155,8 +197,14 @@ def main():
                 ui_inputs += ["-loop", "1", "-i", path]
             ui_chain = ";" + ui_overlay.filter_chain(steps, length, 2, base="[v0]", out="[v]")
             video = "[v0]"
-        run([tool("ffmpeg"), "-y", "-loop", "1", "-i", image, "-i", voice, *ui_inputs,
-             "-filter_complex", f"[0:v]{motion(MOVES[i % len(MOVES)], frames)}{video}{ui_chain};"
+        move = MOVES[i % len(MOVES)]
+        moving = os.path.join(work, f"move_{no:02d}.mp4")
+        if render_motion(image, move, frames, moving):
+            picture, chain = ["-i", moving], "format=yuv420p"
+        else:
+            picture, chain = ["-loop", "1", "-i", image], motion(move, frames)
+        run([tool("ffmpeg"), "-y", *picture, "-i", voice, *ui_inputs,
+             "-filter_complex", f"[0:v]{chain}{video}{ui_chain};"
                                 f"[1:a]aresample=48000,apad=whole_dur={length:.3f}[a]",
              "-map", "[v]", "-map", "[a]", "-frames:v", str(frames), "-t", f"{length:.3f}",
              "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",

@@ -53,6 +53,10 @@ def parse_beats(path):
     return beats
 
 
+# Characters must act, not pose: the owner found most shots were people sitting on the raft with blank faces
+ACTING = ("Every character is caught in the middle of a clear action, with a strong readable emotion on their face "
+          "that fits the moment (shock, fear, anger, joy, determination, tenderness), an expressive dynamic body pose "
+          "and a cinematic camera angle. ")
 LAND_TERMS = {"land", "shore", "beach", "coast", "island", "rocks", "trees", "forest", "jungle", "plants", "flowers",
               "grass", "buildings", "houses", "room"}
 
@@ -99,7 +103,7 @@ def image_task(cast, ep, no, image, seed_offset=0):
     series = os.path.dirname(cast["_path"])
     task.update(
         model_type=EDIT_MODEL,
-        prompt=f"{style}. {scene}. {setting + '. ' if setting else ''}Draw a brand new scene: keep each referenced character's face, hair, "
+        prompt=f"{style}. {scene}. {setting + '. ' if setting else ''}{ACTING}Draw a brand new scene: keep each referenced character's face, hair, "
                "outfit and colors exactly as in their picture. Each character appears exactly once, in a natural "
                "pose that fits the action and the camera angle, not standing stiffly facing the viewer. Do not copy "
                "the plain backgrounds or poses of the reference pictures.",
