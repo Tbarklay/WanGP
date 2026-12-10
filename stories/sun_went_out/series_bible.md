@@ -1,0 +1,105 @@
+# The Sun Went Out: series bible
+
+**Pitch:** One night, the sun goes dark. The world freezes. Han Seo-jun survived 31 days of it, prepared and
+careful, until the fiancée he fed with his own rations unlocked their door for her lover, who killed him and took
+everything. He wakes up 14 days before the darkness, with one new power: a storage space where time stands still.
+This time he trusts no one, empties the warehouse he works at into thin air, sells everything he owns, and turns his
+apartment into a fortress. When the sun goes out, he's the warmest man in the city.
+
+**Genre:** regression, apocalypse survival prep, revenge, a slow-burn household of rescued women.
+**Format:** manhwa-recap style narration over still illustrations (the `stories/tools` pipeline), 20-30 min episodes,
+8 episodes a season, a season compilation after episode 8. Original story and characters only.
+**Thumbnail formula:** one contrast with big yellow words and arrows: "+25°C" inside vs "-60°C" outside, "HER" vs
+"HIM", a full warehouse vs an empty one.
+
+## The world: the Long Night
+- **Darkfall:** at 12:00 noon on **Day 0** the sun fades to a dim red disk and then goes black in minutes. Nobody
+  ever learns why (a mystery for later seasons). The moon and stars still shine.
+- **The cold:** -10°C on day 1, -30°C by day 5, **-60°C by day 14**, and it keeps falling. Pipes burst in the first
+  week. Cars won't start after day 3.
+- **The grid:** city power fails on **day 4**, comes back for a few hours on day 6, then is gone. Phones work on and
+  off until about day 12; then only radios.
+- **Society:** day 1-3 panic buying and looting; day 3 the gangs take the big stores and warehouses (in the first
+  life, Sunwoo Wholesale was looted on day 3 and burned on day 5); by day 10, armed groups "tax" apartment blocks
+  for food and fuel; the government broadcasts shelters that are full in hours.
+- **The first life lasted 31 days.** Seo-jun remembers everything up to his death on day 31: who survives, which
+  blocks burn, when the power comes back for those few hours, which stores the gangs hit and when.
+
+## Han Seo-jun, 27 (MC)
+- A night-shift inventory supervisor at **Sunwoo Wholesale**, a huge logistics warehouse. Quiet, organized, patient,
+  the kind of man who knows where every pallet is. Grew up with nothing; his parents are gone.
+- **First life:** he prepared a little (canned food, a gas heater, blankets) and spent 31 days keeping his fiancée
+  alive: gave her his share of the food when she "got sick", sold his watch for her medicine, went out into the cold
+  every day to scavenge. On night 31 she unlocked the door for Baek Tae-min. Tae-min stabbed him. The last thing he
+  saw was Ji-ah taking the heater.
+- **Second life:** cold, methodical, one step ahead. He's not cruel, but he doesn't give anything away for free, and
+  he **trusts no woman at first**. That distrust is his wound and his arc: the household slowly teaches him that some
+  people are worth trusting, and he slowly becomes the hero they think he is.
+- **Skill: [Frozen Storage]** (awakened at the moment of regression)
+  - He can store anything he **touches** in a private space, and take it out again anywhere, any time.
+  - **Time is frozen inside:** hot soup stays hot for a year, ice stays frozen, fresh bread stays fresh. Only objects,
+    never living things (a test in episode 1: a houseplant won't go in).
+  - **No limit found yet.** He empties a whole warehouse in one night. The limit is the touch: he has to put his hand
+    on every pallet, which takes hours. (Later seasons: the skill grows; stored things can be arranged, searched.)
+  - It hides everything: thieves who break in find an empty apartment.
+  - Status window (on screen, `[ui: status | ...]`): "Han Seo-jun · Regressor · Skill: Frozen Storage · Stored items".
+
+## The betrayers
+- **Yoo Ji-ah, 26:** his fiancée. Beautiful, soft-voiced, good at tears. Has been seeing Tae-min for months behind his
+  back. In the first life she used Seo-jun to survive, then sold him out for a stronger protector.
+  - **Second life arc:** he throws her out on Day -14 (episode 1). After Darkfall she comes back again and again,
+    **always with Tae-min at her side**, with a new act each time: sick, sorry, pregnant, "he forced me". Seo-jun never
+    opens the door. Finally, starving and desperate, she kills Tae-min herself to prove she's "chosen" Seo-jun, and
+    brings the news to his door, expecting to be let in. **He never asked for that.** It confirms everything he
+    learned in his first death. (What he does about her then is left open for a later episode: he does not take her
+    in as a reward, and the story never treats killing as a way to earn a place.)
+- **Baek Tae-min, 30:** a smooth, muscular "fitness entrepreneur" with debts. In the first life he became a gang
+  lieutenant by day 10. In this life he keeps circling Seo-jun's building because Ji-ah told him about the food.
+
+## The household (the women he saves)
+All adults. Each arrives at her lowest point; he offers **warmth, food and safety in exchange for work**, not for
+anything else. They become the staff of his fortress (he calls them his household; the uniform is a black-and-white
+maid uniform they choose because it's warm and practical, and because it annoys the neighbours). Every new arrival goes
+through **probation**: no keys, strict house rules, watched closely, until she proves herself. Trust is earned slowly,
+on both sides. Romance is a slow burn, always her choice, intimacy implied and off-screen (YouTube-safe).
+- **Seo Ga-eun, 25** (episode 2-3): his downstairs neighbour, a former figure-skating coach, quiet and graceful. In the
+  first life she froze to death alone on day 9. The first one he saves. Gentle, observant; the first to see he's not as
+  cold as he pretends. Head of the household.
+- **Min Ha-rin, 28** (episode 3-4): a sharp-tongued electrician from the maintenance crew, short red-dyed bob, tool belt.
+  Keeps his generators alive. Argues with him about everything.
+- **Officer Jang Yu-na, 29** (episode 5): a police officer whose station fell; carries her service baton, trains the
+  household in self-defence. Suspicious of him at first.
+- **Chef Lee So-yeon, 31** (episode 6): a hotel pastry chef who lost her restaurant to looters; the house's cook.
+- More later. Each new arrival shifts the balance and the tension between the others.
+
+## The fortress (his apartment, 24th floor)
+Built during Day -14 to Day -1 (episodes 1-2): a steel security door and steel-plated door frame; the walls of the
+corridor side reinforced; triple-glazed windows with insulating film and thermal curtains; spray-foam insulation; two
+diesel generators and a battery bank on the balcony behind steel shutters, fuel stored in his storage (no fumes, no
+theft risk); electric heaters, a gas stove, water tanks, air filters; a bolt room. Weapons bought legally: crossbows,
+machetes, stun batons, body armour, pepper spray, a fire axe. Inside it stays **+25°C** while the city falls to -60°C.
+
+## The money
+- He **sells the apartment** on Day -13 with a 30-day closing: in Korea the buyer pays a 10% contract deposit at signing
+  and an interim payment in two weeks, which he spends on the fortress. The sale will never close; the darkness comes
+  first, and he still lives there.
+- He sells his car, his stocks, the gold he and Ji-ah were saving for the wedding (it was bought with his money), and
+  takes every loan he can get. No bill will ever come due.
+
+## Season 1 outline (8 episodes)
+1. **The Long Night** (Day -14 to Day 0): death and regression; the skill; Ji-ah thrown out; selling everything; the
+   fortress begins; the warehouse is emptied on the last night; Darkfall at noon on Day 0.
+2. **The First Knock** (Days 0-3): the city panics; Ji-ah and Tae-min's first visit; Ga-eun's pipes burst.
+3. **The Downstairs Neighbour** (Days 3-9): the power fails; he saves Ga-eun on the night she would have died; the
+   first household rules; Ha-rin trapped in the basement electrical room.
+4. **Generators** (Days 9-14): Ha-rin's probation; the gangs "tax" the block; the fortress holds.
+5. **The Officer** (Days 14-20): Yu-na; the gang lieutenant is Tae-min.
+6. **The Chef** (Days 20-25): So-yeon; a hot meal for 40 freezing neighbours changes the block.
+7. **Day 31** (Days 26-31): the night he died last time.
+8. **The Last Knock** (Day 31+): Ji-ah's desperate act; the season cliffhanger: the moon starts to dim.
+
+## Rules for every episode
+- Narration in present tense, short punchy lines, a cold open, a "Next time on The Sun Went Out" ending, no recaps.
+- **Characters act, they don't pose** (stories/CLAUDE.md): every image names an action and an emotion.
+- Keep numbers consistent: dates (Day -14 ... Day 0 ... Day 31), temperatures, what's in storage.
+- On-screen text only for status windows and the occasional temperature/day card (drawn by the assembler).

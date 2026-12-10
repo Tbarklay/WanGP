@@ -1,0 +1,47 @@
+{
+  "style": "Bright, clean modern anime key art like a hit manhwa recap thumbnail: crisp confident linework, smooth cel shading, vivid saturated colors, sharp expressive eyes, detailed hair drawn exactly as each character's design describes, detailed faces and clothing, detailed modern city backgrounds, cinematic lighting, 16:9 widescreen",
+  "style_scene": "Bright, clean modern anime background art like a hit manhwa recap: crisp linework, smooth cel shading, vivid saturated colors, detailed modern city environment, cinematic lighting, 16:9 widescreen",
+  "setting": "Setting: a modern South Korean city (apartment towers, roads, shops, a wholesale warehouse). Each named character appears only once",
+  "negative": "text, letters, words, readable writing, speech bubble, caption, watermark, logo, signature, character sheet, multiple views, duplicate character, twins, clone, blurry, low quality, deformed hands, extra fingers, extra limbs, distorted face, gore, exposed organs, nudity, blank expressionless face, emotionless, idle pose, standing still facing the camera, laptop showing text, phone screen showing text",
+  "narrator": {
+    "speaker": "ryan",
+    "instruction": "clear, confident storytelling narrator for a manhwa recap channel, steady lively pace, speaks only the given words, no laughing, no whispering, no sighs",
+    "description": "An American man about 30 with a vivid, cinematic storytelling voice: clear and engaging, able to turn dramatic or analytical as the story needs, steady pacing that picks up with a little energy in fight scenes",
+    "voice": "refs/narrator.wav",
+    "voice_text": "At midnight, four billion people vanished from Earth. They woke up alone, on rafts, in an ocean that never ends. And one of them was about to become number one in the world."
+  },
+  "system": {
+    "description": "An American woman about 30, the voice of an all-knowing game system: analytical and dryly sarcastic, beautiful and smooth with a slightly robotic, precise, synthetic polish, calm even pacing",
+    "voice": "refs/system.wav",
+    "voice_text": "Good morning, candidate. You have been summoned to the Drift. Survival odds are low. Please try not to die. It makes the paperwork worse."
+  },
+  "characters": {
+    "seojun": {
+      "ref": "refs/seojun.png",
+      "desc": "Han Seo-jun, a 27-year-old Korean man with short neat black hair with a side part, sharp tired dark eyes, a lean strong build, a faint scar on his left hand, wearing a dark gray hooded work jacket over a black t-shirt, black cargo pants and work boots"
+    },
+    "jiah": {
+      "ref": "refs/jiah.png",
+      "desc": "Yoo Ji-ah, a 26-year-old Korean woman, beautiful and polished, long wavy chestnut-brown hair, big doe eyes that look innocent, glossy pink lips, a cream knit sweater, a short camel coat, a thin gold necklace"
+    },
+    "taemin": {
+      "ref": "refs/taemin.png",
+      "desc": "Baek Tae-min, a tall handsome Korean man about 30 with styled-back dark brown hair, a smug charming smile, a muscular build, an expensive black leather jacket over a white t-shirt, a silver watch"
+    },
+    "gaeun": {
+      "ref": "refs/gaeun.png",
+      "desc": "Seo Ga-eun, a 25-year-old Korean woman, quiet and graceful, straight black hair in a low ponytail with a few loose strands, gentle sad eyes, a long navy padded coat over a white turtleneck, slim jeans, white sneakers"
+    },
+    "manager": {
+      "desc": "Mr. Gong, a balding middle-aged Korean warehouse manager with glasses, a tired face, a reflective orange safety vest over a blue shirt, holding a clipboard"
+    },
+    "apartment": {
+      "prop": true,
+      "desc": "Seo-jun's apartment: a modern 24th-floor two-bedroom apartment with big windows over the city, a gray sofa, warm wood floors"
+    },
+    "warehouse": {
+      "prop": true,
+      "desc": "the enormous Sunwoo Wholesale logistics warehouse: endless tall steel racks stacked to the ceiling with pallets of rice sacks, canned food, bottled water, blankets, fuel cans and boxes, forklifts, bright industrial lights"
+    }
+  }
+}
