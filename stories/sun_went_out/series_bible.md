@@ -51,8 +51,15 @@ apartment into a fortress. When the sun goes out, he's the warmest man in the ci
     **always with Tae-min at her side**, with a new act each time: sick, sorry, pregnant, "he forced me". Seo-jun never
     opens the door. Finally, starving and desperate, she kills Tae-min herself to prove she's "chosen" Seo-jun, and
     brings the news to his door, expecting to be let in. **He never asked for that.** It confirms everything he
-    learned in his first death. (What he does about her then is left open for a later episode: he does not take her
-    in as a reward, and the story never treats killing as a way to earn a place.)
+    learned in his first death. The killing never earns her anything, and the story never treats it as a way in.
+  - **Later (season 2):** with nowhere else to go, she's let into the fortress on the harshest terms in the house, and
+    **she is never fully trusted again, and never treated as well as the others.** No keys, no say, the hardest and
+    dullest work, the coldest room, always on probation, always watched. She has to live every day seeing the other
+    women earn what she threw away: his trust, his gifts, his warmth, the seat next to him, and, as each of them
+    chooses it, his affection and his bed (always consensual, always off-screen; Ji-ah simply knows, and sees the
+    closeness by day). Her jealousy, her schemes to win him back, and the household closing ranks against her are a
+    long-running source of drama. She is never forced into anything sexual and never made to watch anything; her
+    punishment is being the outsider in a home that used to be hers.
 - **Baek Tae-min, 30:** a smooth, muscular "fitness entrepreneur" with debts. In the first life he became a gang
   lieutenant by day 10. In this life he keeps circling Seo-jun's building because Ji-ah told him about the food.
 
