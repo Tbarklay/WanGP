@@ -42,6 +42,10 @@
     "warehouse": {
       "prop": true,
       "desc": "the enormous Sunwoo Wholesale logistics warehouse: endless tall steel racks stacked to the ceiling with pallets of rice sacks, canned food, bottled water, blankets, fuel cans and boxes, forklifts, bright industrial lights"
+    },
+    "seojun_home": {
+      "ref": "refs/seojun_home.png",
+      "desc": "Han Seo-jun at home, a 27-year-old Korean man with short black hair swept back at the sides, sharp tired dark eyes, a lean strong build, a faint scar across the back of his left hand, a plain white crew-neck t-shirt, plain black pants, gray house slippers and a black wristwatch"
     }
   }
 }

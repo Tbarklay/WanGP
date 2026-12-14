@@ -32,40 +32,40 @@ He got that chance. To understand how, we need to go back to the morning everyth
 
 ## Day minus fourteen
 
-**07** `[image: {seojun} jolting awake in a warm sunny bedroom in the morning, gasping, clutching his side where the wound was, sweat on his face, sunlight pouring through the window, shocked]`
+**07** `[image: {seojun_home} jolting awake in a warm sunny bedroom in the morning, gasping, clutching his side where the wound was, sweat on his face, sunlight pouring through the window, shocked]`
 Seo-jun wakes up gasping. Sunlight. Warm sunlight, on his face. He grabs his side. No wound. No blood.
 
-**08** `[image: close-up of {seojun}'s hand holding up a smartphone in a sunny bedroom, his eyes wide with disbelief staring at the screen, the screen glowing, no readable text]`
+**08** `[image: close-up of {seojun_home}'s hand holding up a smartphone in a sunny bedroom, his eyes wide with disbelief staring at the screen, the screen glowing, no readable text]`
 His phone says it's the third of December. Fourteen days before the sun goes out.
 
-**09** `[image: {seojun} standing at a big apartment window in the morning, both palms pressed against the glass, staring at a bright busy city full of cars and people under a blue sky, overwhelmed]`
+**09** `[image: {seojun_home} standing at a big apartment window in the morning, both palms pressed against the glass, staring at a bright busy city full of cars and people under a blue sky, overwhelmed]`
 Outside, the city is alive. Traffic. People in thin jackets. Coffee shops. Nobody knows. In two weeks, almost all of them will be gone.
 
 **10** `[image: same]`
 SYSTEM: Regression complete. Welcome back, Han Seo-jun. A skill has awakened in response to your final wish.
 
-**11** `[image: {seojun} in a sunny bedroom staring at a floating translucent ice-blue holographic panel glowing in the air in front of him, stunned, abstract glyphs, no readable text]` `[ui: status | Han Seo-jun | Regressor · Skill: Frozen Storage | Days until Darkfall 14/14 | Storage used 0%]`
+**11** `[image: {seojun_home} in a sunny bedroom staring at a floating translucent ice-blue holographic panel glowing in the air in front of him, stunned, abstract glyphs, no readable text]` `[ui: status | Han Seo-jun | Regressor · Skill: Frozen Storage | Days until Darkfall 14/14 | Storage used 0%]`
 Han Seo-jun. Regressor. One skill. Frozen Storage.
 
 **12** `[image: same]`
 SYSTEM: Store anything you touch. Inside, time does not move. What goes in hot, comes out hot. What goes in fresh, comes out fresh. Forever.
 
-**13** `[image: {seojun} in a small sunny kitchen holding a steaming mug of coffee, frowning with suspicion, focused, testing it]`
+**13** `[image: {seojun_home} in a small sunny kitchen holding a steaming mug of coffee, frowning with suspicion, focused, testing it]`
 He doesn't believe it. So he tests it. He makes a cup of coffee, boiling hot, and thinks one word. Store.
 
-**14** `[image: close-up of a steaming coffee mug dissolving into tiny ice-blue sparkles in {seojun}'s hand, his eyes wide, morning light]`
+**14** `[image: close-up of a steaming coffee mug dissolving into tiny ice-blue sparkles in {seojun_home}'s hand, his eyes wide, morning light]`
 The mug vanishes from his hand. Not a drop spilled.
 
-**15** `[image: {seojun} pulling a steaming mug of coffee out of thin air with an ice-blue sparkle an hour later, steam curling up, his mouth falling open in amazement, morning kitchen]`
+**15** `[image: {seojun_home} pulling a steaming mug of coffee out of thin air with an ice-blue sparkle an hour later, steam curling up, his mouth falling open in amazement, morning kitchen]`
 An hour later, he takes it out. It's still steaming. Exactly as hot as the second he stored it.
 
-**16** `[image: {seojun} in the living room of {apartment} touching a big sofa that vanishes in ice-blue sparkles, then a television, then a fridge, his expression changing from shock to a slow cold smile]`
+**16** `[image: {seojun_home} in the living room of {apartment} touching a big sofa that vanishes in ice-blue sparkles, then a television, then a fridge, his expression changing from shock to a slow cold smile]`
 The sofa. Gone. The fridge. Gone. The television. Gone. He puts them all back, one by one. He couldn't find a limit.
 
-**17** `[image: {seojun} in the morning trying to store a green houseplant in a pot, the plant flickering with blue light but refusing to vanish, his eyebrows raised, curious]`
+**17** `[image: {seojun_home} in the morning trying to store a green houseplant in a pot, the plant flickering with blue light but refusing to vanish, his eyebrows raised, curious]`
 Only one rule: nothing alive. The houseplant won't go in. That's fine. He's not planning to store people.
 
-**18** `[image: close-up of {seojun} in morning light, eyes sharp and cold, thinking fast, a faint determined smile]`
+**18** `[image: close-up of {seojun_home} in morning light, eyes sharp and cold, thinking fast, a faint determined smile]`
 In his first life, he spent the Long Night scavenging for scraps. Freezing. Hungry. This time, he has fourteen days, a memory of everything, and a space with no bottom.
 
 ## The first life
@@ -99,36 +99,36 @@ He's had plenty of time since to think about that hug.
 
 ## This time
 
-**28** `[image: close-up of {seojun} in the present morning gripping the edge of the kitchen counter, knuckles white, eyes burning with cold anger]`
+**28** `[image: close-up of {seojun_home} in the present morning gripping the edge of the kitchen counter, knuckles white, eyes burning with cold anger]`
 This time, he doesn't need to think. He already knows everything she's going to do. Every tear. Every lie. And exactly when.
 
 ## Ji-ah
 
-**29** `[image: {jiah} walking out of the bedroom in a silk robe in the morning, yawning, smiling sweetly, reaching out to hug {seojun}, who stands stiff and cold with his arms at his sides]`
+**29** `[image: {jiah} walking out of the bedroom in a silk robe in the morning, yawning, smiling sweetly, reaching out to hug {seojun_home}, who stands stiff and cold with his arms at his sides]`
 Then she walks out of the bedroom. Yawning. Smiling. Ji-ah. The fiancée he would have died for. The one he did die for.
 
 **30** `[image: close-up of {jiah} in the morning tilting her head with a sweet, puzzled pout, "what's wrong, honey", innocent doe eyes]`
 "Why are you looking at me like that?" she asks, in the voice he used to love.
 
-**31** `[image: close-up of {seojun} looking down at {jiah} with ice-cold eyes, jaw clenched, holding back fury, morning light]`
+**31** `[image: close-up of {seojun_home} looking down at {jiah} with ice-cold eyes, jaw clenched, holding back fury, morning light]`
 He doesn't answer. He's remembering a knife. And a heater being carried out of the door.
 
-**32** `[image: {jiah}'s smartphone buzzing face-up on a kitchen counter in the morning, glowing, a heart symbol on the screen, {seojun}'s hand reaching for it, no readable text]`
+**32** `[image: {jiah}'s smartphone buzzing face-up on a kitchen counter in the morning, glowing, a heart symbol on the screen, {seojun_home}'s hand reaching for it, no readable text]`
 Her phone buzzes on the counter. A heart next to the name. He knows that name now.
 
-**33** `[image: {seojun} calmly scrolling through {jiah}'s phone while she lunges to grab it, her face panicked, his face expressionless and cold, sunny kitchen]`
+**33** `[image: {seojun_home} calmly scrolling through {jiah}'s phone while she lunges to grab it, her face panicked, his face expressionless and cold, sunny kitchen]`
 He picks it up before she can. She lunges for it. Too late. Months of messages. Hotel bookings. Photos.
 
-**34** `[image: {jiah} in the morning suddenly crying, hands clasped, tears streaming, pleading, "it's not what you think", her eyes darting, {seojun} watching her coldly]`
+**34** `[image: {jiah} in the morning suddenly crying, hands clasped, tears streaming, pleading, "it's not what you think", her eyes darting, {seojun_home} watching her coldly]`
 The tears come instantly. It's not what he thinks. Tae-min is just a friend. She was lonely. He works nights.
 
-**35** `[image: close-up of {seojun} in the morning, a tired, bitter half-smile, shaking his head slowly]`
+**35** `[image: close-up of {seojun_home} in the morning, a tired, bitter half-smile, shaking his head slowly]`
 In his first life, he believed her. He apologized to her. This time, he just counts how fast the tears came. Two seconds.
 
-**36** `[image: {seojun} throwing a big suitcase onto the bed and dropping {jiah}'s clothes into it, firm and fast, {jiah} frozen in the doorway in shock, morning light]`
+**36** `[image: {seojun_home} throwing a big suitcase onto the bed and dropping {jiah}'s clothes into it, firm and fast, {jiah} frozen in the doorway in shock, morning light]`
 He gets a suitcase. He packs her clothes. Not angrily. Neatly. Like a man taking out the trash.
 
-**37** `[image: {jiah} in the morning her tears suddenly stopping, her face turning hard and ugly, arms crossed, sneering at {seojun}]`
+**37** `[image: {jiah} in the morning her tears suddenly stopping, her face turning hard and ugly, arms crossed, sneering at {seojun_home}]`
 And when she realizes the tears aren't working, they stop. Just like that. The face underneath is one he's only seen once before. On day thirty-one.
 
 **38** `[image: same]`
@@ -152,15 +152,15 @@ In his first life, Tae-min was running a gang by day ten. He was also the one ho
 **44** `[image: {jiah} and {taemin} in the apartment hallway in the morning laughing mockingly at the closed door, Ji-ah rolling her eyes, Tae-min twirling his keys]`
 On the other side, they laugh at him. They have no idea what he just said.
 
-**45** `[image: {seojun} in the afternoon looking at his phone with a flat bored expression as it buzzes with angry messages and missed calls, glowing screen, no readable text]`
+**45** `[image: {seojun_home} in the afternoon looking at his phone with a flat bored expression as it buzzes with angry messages and missed calls, glowing screen, no readable text]`
 By the afternoon, she's posted about him online. Cold. Controlling. Obsessed with money. Her friends send him messages. Her mother calls three times.
 
-**46** `[image: {seojun} in the afternoon calmly blocking contacts on his phone one by one with his thumb, unbothered, a cup of coffee beside him]`
+**46** `[image: {seojun_home} in the afternoon calmly blocking contacts on his phone one by one with his thumb, unbothered, a cup of coffee beside him]`
 He blocks every number. He doesn't explain himself to anyone. In two weeks, none of those people will be posting anything.
 
 ## The map
 
-**47** `[image: {seojun} at night spreading a big paper city map across his table and marking it with red and blue pens, circles and crosses, concentrating hard, lamp light]`
+**47** `[image: {seojun_home} at night spreading a big paper city map across his table and marking it with red and blue pens, circles and crosses, concentrating hard, lamp light]`
 That night, he spreads a city map across the table and marks it from memory.
 
 **48** `[image: close-up of a paper city map at night covered in red circles, crosses and arrows drawn by hand, a pen resting on it, lamp light, abstract map, no readable letters]`
@@ -169,12 +169,12 @@ Red crosses: the shopping centre that burns on day two. The hospital that runs o
 **49** `[image: same]`
 Red circles: where the gangs set up. Who they rob first. Which apartment blocks they "tax" for food and fuel.
 
-**50** `[image: close-up of {seojun} at night tapping a spot on the map with his pen, eyes narrowed, thinking several moves ahead]`
+**50** `[image: close-up of {seojun_home} at night tapping a spot on the map with his pen, eyes narrowed, thinking several moves ahead]`
 And one blue circle, right in the middle of it all. His own building. In his first life, the gangs reached it on day nineteen. He has nineteen days of quiet after the dark. He intends to use every one.
 
 ## Everything must go
 
-**51** `[image: {seojun} at a desk in {apartment} in the afternoon writing a long list on paper with intense focus, papers and a calendar spread out, a determined frown]`
+**51** `[image: {seojun_home} at a desk in {apartment} in the afternoon writing a long list on paper with intense focus, papers and a calendar spread out, a determined frown]`
 Seo-jun sits down with a pen and a blank page. He's an inventory supervisor. He knows how to make a list.
 
 **52** `[image: close-up of a hand-written list on paper with checkboxes and arrows, a pen, a coffee mug, afternoon light, abstract scribbles, no readable letters]`
@@ -192,7 +192,7 @@ He sells the car. Cars won't start after day three anyway.
 **56** `[image: {seojun} in a bank office in the afternoon calmly signing a stack of loan papers, the bank clerk smiling, his face perfectly calm]`
 He takes every loan the bank will give him. And every credit card. Nobody will ever send the bill.
 
-**57** `[image: {seojun} in the apartment in the evening opening a small velvet jewellery box full of gold bars and coins, his face going hard, remembering]`
+**57** `[image: {seojun_home} in the apartment in the evening opening a small velvet jewellery box full of gold bars and coins, his face going hard, remembering]`
 And the wedding gold. Two years of his own savings, kept in a little box for the wedding. He sells every gram of it.
 
 **58** `[image: same]`
@@ -215,10 +215,10 @@ Spray-foam insulation in every wall. Triple glazing. Thermal film. Heavy thermal
 **63** `[image: two big diesel generators and rows of battery packs being installed on an apartment balcony behind steel shutters, workers lifting them, {seojun} checking cables seriously]`
 Two diesel generators on the balcony, behind steel shutters. A battery bank. Electric heaters in every room.
 
-**64** `[image: {seojun} at night flipping the main circuit breaker off in his apartment, the room going dark for a second, then the generators kicking in and the warm lights flickering back on, a satisfied nod]`
+**64** `[image: {seojun_home} at night flipping the main circuit breaker off in his apartment, the room going dark for a second, then the generators kicking in and the warm lights flickering back on, a satisfied nod]`
 On day minus four, he tests it. He switches off the building's power at his breaker. Two seconds of darkness. Then the generators kick in, and the heaters hum back to life.
 
-**65** `[image: {seojun} standing in his warm lamp-lit living room at night holding a thermometer and smiling for the first time, arms crossed, the steel door behind him]`
+**65** `[image: {seojun_home} standing in his warm lamp-lit living room at night holding a thermometer and smiling for the first time, arms crossed, the steel door behind him]`
 Twenty-five degrees. Even with the city power off. For the first time in two lives, he feels safe in his own home.
 
 **66** `[image: close-up of {seojun} touching a row of red fuel cans that vanish in ice-blue sparkles, his face calm and pleased, afternoon light]`
@@ -250,7 +250,7 @@ Tae-min has been watching. Ji-ah told him about the steel door. The contractors.
 **74** `[image: {taemin} in his car on the phone in the evening, laughing, saying something nasty, {jiah} on the other end in a cafe, both scheming]`
 "He's lost it," Tae-min tells her. "Spending all his money on doors and boxes. Probably building a bunker for when you come crawling back." They laugh about it.
 
-**75** `[image: {seojun} standing behind his curtain in the evening looking down at the car across the street, calm, coldly amused, holding a mug]`
+**75** `[image: {seojun_home} standing behind his curtain in the evening looking down at the car across the street, calm, coldly amused, holding a mug]`
 Seo-jun watches him from the window and lets him look. Every box Tae-min sees go in, goes straight into storage. If anyone ever breaks in, they'll find an empty apartment.
 
 **76** `[image: same]`
@@ -353,7 +353,7 @@ He writes one line on the inventory sheet for Mr. Gong. "All stock accounted for
 **107** `[image: same]`
 In twelve hours, nobody will be checking inventory ever again.
 
-**108** `[image: {seojun} at home in the morning watching a television news anchor speaking calmly in front of a weather map, the news ticker glowing, his face grim, no readable text]`
+**108** `[image: {seojun_home} at home in the morning watching a television news anchor speaking calmly in front of a weather map, the news ticker glowing, his face grim, no readable text]`
 Day zero, morning. The news says there's "unusual solar activity". Scientists are monitoring it. There's no cause for concern.
 
 **109** `[image: same]`
@@ -367,10 +367,10 @@ And on the way home, a bag of hot fish-shaped pastries from the street cart on t
 
 ## Day zero
 
-**112** `[image: {seojun} in the morning walking slowly through {apartment}, now transformed: a steel door, thick curtains, heaters glowing, shelves of supplies, generators humming behind steel shutters, proud and calm]`
+**112** `[image: {seojun_home} in the morning walking slowly through {apartment}, now transformed: a steel door, thick curtains, heaters glowing, shelves of supplies, generators humming behind steel shutters, proud and calm]`
 Day zero. He walks through his apartment one last time. The steel door. The insulated walls. The generators. The heaters. Everything else is in his storage, waiting.
 
-**113** `[image: {seojun} standing in a warm kitchen ladling steaming hot soup into a big pot, then touching it, the pot vanishing into ice-blue sparkles, a satisfied smile]`
+**113** `[image: {seojun_home} standing in a warm kitchen ladling steaming hot soup into a big pot, then touching it, the pot vanishing into ice-blue sparkles, a satisfied smile]`
 He makes a huge pot of beef soup, boiling hot, and stores it. Then another. It will be exactly this hot in a month. In a year.
 
 **114** `[image: close-up of a big wall thermometer in a warm apartment reading a comfortable warm temperature, a hand tapping it, abstract dial, no readable numbers]`
@@ -379,7 +379,7 @@ The thermometer by the door says twenty-five degrees. It's going to stay that wa
 **115** `[image: a busy sunny city street at 11:50 in the morning, people in light jackets walking, laughing, holding coffee, cars, nobody looking up, peaceful]`
 Eleven fifty. The city is going about its day. People are complaining about the cold. It's four degrees.
 
-**116** `[image: {seojun} standing at his big apartment window at 11:59 holding a mug of coffee, staring up at the bright sun, calm and grim]`
+**116** `[image: {seojun_home} standing at his big apartment window at 11:59 holding a mug of coffee, staring up at the bright sun, calm and grim]`
 Eleven fifty-nine. Seo-jun stands at his window with a cup of coffee. He's the only person in the city looking at the sky.
 
 **117** `[image: the sun in a blue sky over a city turning dim and red, like a fading ember, an eerie red light over the skyline, people on the streets stopping and looking up]`
@@ -397,15 +397,15 @@ Within ten minutes, every supermarket in the city is full. Within an hour, they'
 **121** `[image: frost spreading fast across a car windshield and a shop window in a dark city street, breath steaming from the people running past, eerie blue night light]`
 And then the temperature starts to fall. Not slowly. You can watch the frost crawl across the windows.
 
-**122** `[image: {seojun} at his apartment window in the dark, the warm glow of the room behind him, the frozen panicking city far below, his face calm, almost sad]`
+**122** `[image: {seojun_home} at his apartment window in the dark, the warm glow of the room behind him, the frozen panicking city far below, his face calm, almost sad]`
 Twenty-four floors up, Seo-jun watches it all from his window. Warm. Fed. Ready. He doesn't feel happy. He just feels ready.
 
-**123** `[image: {seojun} pulling closed heavy thermal curtains over the big window, the warm lamp-lit living room glowing behind him, determined]`
+**123** `[image: {seojun_home} pulling closed heavy thermal curtains over the big window, the warm lamp-lit living room glowing behind him, determined]`
 He closes the curtains.
 
 ## The rules
 
-**124** `[image: {seojun} sitting at his table in the warm apartment in the afternoon writing three lines on a piece of paper and taping it to the inside of the steel door, determined, serious]`
+**124** `[image: {seojun_home} sitting at his table in the warm apartment in the afternoon writing three lines on a piece of paper and taping it to the inside of the steel door, determined, serious]`
 Then he writes three rules on a piece of paper, and tapes them to the inside of the steel door, where he'll see them every time he reaches for the handle.
 
 **125** `[image: close-up of a handwritten note taped to the inside of a steel door, three short lines with numbers, warm lamp light, abstract handwriting, no readable letters]`
@@ -417,7 +417,7 @@ Two. Nobody sees what's inside. Not the heaters. Not the food. Not the storage.
 **127** `[image: same]`
 Three. Nothing is free. Not anymore. Not for anyone.
 
-**128** `[image: close-up of {seojun} in the warm apartment looking at the note on the door, his reflection faint in the steel, a hard, lonely expression]`
+**128** `[image: close-up of {seojun_home} in the warm apartment looking at the note on the door, his reflection faint in the steel, a hard, lonely expression]`
 He reads them twice. They're good rules. They would have saved his life. He doesn't notice that every one of them is really the same rule. Trust no one.
 
 ## The first call
@@ -425,7 +425,7 @@ He reads them twice. They're good rules. They would have saved his life. He does
 **129** `[image: a dark frozen city at night seen from above, a few lights flickering, snow beginning to fall, the temperature dropping, one warm golden window high up in a tower]`
 By midnight, it's minus ten. Everyone in the city is cold. Almost everyone.
 
-**130** `[image: {seojun} sitting on his warm sofa at night with a blanket and a bowl of steaming soup, his phone lighting up and buzzing on the table, his face going hard]`
+**130** `[image: {seojun_home} sitting on his warm sofa at night with a blanket and a bowl of steaming soup, his phone lighting up and buzzing on the table, his face going hard]`
 At midnight, his phone rings.
 
 **131** `[image: close-up of a smartphone glowing on a table in a warm room at night, a heart symbol on the screen, ringing, no readable text]`
@@ -437,19 +437,19 @@ She's in Tae-min's apartment. No heater. No food. Tae-min spent their emergency 
 **133** `[image: same]`
 "Seo-jun, honey," she says, in the sweetest voice he's ever heard. "I've been thinking about us."
 
-**134** `[image: close-up of {seojun} at night in his warm living room listening to the phone, his face completely calm, a faint cold smile]`
+**134** `[image: close-up of {seojun_home} at night in his warm living room listening to the phone, his face completely calm, a faint cold smile]`
 He listens for a while. Long enough to hear Tae-min in the background, telling her what to say.
 
-**135** `[image: {seojun} at night pressing the red button on his phone and putting it face down on the table, then picking up his soup, calm]`
+**135** `[image: {seojun_home} at night pressing the red button on his phone and putting it face down on the table, then picking up his soup, calm]`
 Then he hangs up. And eats his soup.
 
 **136** `[image: a dark freezing apartment hallway at night, frost on the walls, a desperate neighbour in a thick coat pounding on a door with his fist, flashlight beam, scared]`
 Somewhere down the hall, someone is already pounding on a neighbour's door, asking for a blanket. It's only the first night.
 
-**137** `[image: close-up of {seojun} at night looking at the steel front door, thinking, his face hardening, warm lamp light]`
+**137** `[image: close-up of {seojun_home} at night looking at the steel front door, thinking, his face hardening, warm lamp light]`
 She'll call again tomorrow. And the day after. And one day, she'll stop calling, and she'll knock. Seo-jun knows exactly what he promised himself, with a knife in his side.
 
-**138** `[image: close-up of {seojun} at night staring at the floor, remembering the downstairs apartment, uneasy, then turning his head toward the door]`
+**138** `[image: close-up of {seojun_home} at night staring at the floor, remembering the downstairs apartment, uneasy, then turning his head toward the door]`
 But that's not what keeps him awake. What keeps him awake is a number. Twenty-three. And a girl with a bag of oranges, nine days from freezing to death.
 
 **139** `[image: title card style image of a frozen dark city at night under black sky and bright stars, one apartment window glowing warm gold high in a tower, snow falling, ominous and beautiful]`

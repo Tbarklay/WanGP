@@ -44,6 +44,9 @@ apartment into a fortress. When the sun goes out, he's the warmest man in the ci
   - It hides everything: thieves who break in find an empty apartment.
   - Status window (on screen, `[ui: status | ...]`): "Han Seo-jun · Regressor · Skill: Frozen Storage · Stored items".
 
+- **Two looks:** `{seojun}` (gray work jacket) outside, at work and in the first life; `{seojun_home}` (plain white
+  t-shirt, black pants, slippers) inside his own warm apartment in the second life.
+
 ## The betrayers
 - **Yoo Ji-ah, 26:** his fiancée. Beautiful, soft-voiced, good at tears. Has been seeing Tae-min for months behind his
   back. In the first life she used Seo-jun to survive, then sold him out for a stronger protector.
