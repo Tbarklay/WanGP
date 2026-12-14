@@ -137,16 +137,16 @@ And when she realizes the tears aren't working, they stop. Just like that. The f
 **39** `[image: {taemin} arriving at the apartment door in the morning in his leather jacket, smug and annoyed, jingling car keys, {jiah} running to him and clinging to his arm]`
 Twenty minutes later, Tae-min pulls up downstairs in a car he can't afford. She runs straight into his arms.
 
-**40** `[image: {taemin} at the apartment door in the morning looking {seojun} up and down with a mocking grin, cocky, chest puffed out, {seojun} calm and unimpressed]`
+**40** `[image: {taemin} at the apartment door in the morning looking {seojun_home} up and down with a mocking grin, cocky, chest puffed out, {seojun_home} calm and unimpressed]`
 Tae-min looks Seo-jun up and down and grins. "No hard feelings, man. She needed somebody with a future."
 
-**41** `[image: close-up of {seojun} at the door in the morning, perfectly calm, a cold quiet smile, looking straight at {taemin}]`
+**41** `[image: close-up of {seojun_home} at the door in the morning, perfectly calm, a cold quiet smile, looking straight at {taemin}]`
 Seo-jun almost laughs. A future. He knows exactly what Tae-min's future looks like. Frozen. Hungry. Knocking.
 
 **42** `[image: same]`
 In his first life, Tae-min was running a gang by day ten. He was also the one holding the knife on day thirty-one.
 
-**43** `[image: {seojun} closing a heavy front door firmly in the morning on {jiah} and {taemin}'s surprised faces, decisive]`
+**43** `[image: {seojun_home} closing a heavy front door firmly in the morning on {jiah} and {taemin}'s surprised faces, decisive]`
 "In fourteen days," he says, "you'll both come back to this door." Then he closes it.
 
 **44** `[image: {jiah} and {taemin} in the apartment hallway in the morning laughing mockingly at the closed door, Ji-ah rolling her eyes, Tae-min twirling his keys]`
