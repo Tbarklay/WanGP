@@ -326,10 +326,10 @@ Canned food. Gone. Water. Gone. Two thousand blankets. Gone.
 **98** `[image: {seojun} at night standing beside a row of forklifts and pallet jacks, laying his hand on one, the forklift vanishing in blue sparkles, a determined grin]`
 He takes the forklifts too. He'll need them. And the pallet jacks. And the industrial heaters from the loading dock.
 
-**99** `[image: a security guard with a flashlight walking into a dark warehouse aisle at night, yawning, {seojun} pressed flat behind a rack in the shadows, holding his breath, tense]`
+**99** `[image: a chubby middle-aged security guard in a dark blue uniform and cap with a flashlight walking into a dark warehouse aisle at night, yawning, {seojun} pressed flat behind a rack in the shadows, holding his breath, tense]`
 At three in the morning, the security guard does his round. Seo-jun freezes behind a rack and holds his breath.
 
-**100** `[image: the security guard at night shining a flashlight down a warehouse aisle that is half empty, rubbing his eyes, confused, then shrugging and walking away]`
+**100** `[image: the same chubby middle-aged security guard in a dark blue uniform and cap at night shining a flashlight down a warehouse aisle that is half empty, rubbing his eyes, confused, then shrugging and walking away]`
 The guard shines his flashlight down an aisle that was full two hours ago. He rubs his eyes. Then he shrugs and goes back to his radio. It's three in the morning. Nobody wants to explain an empty aisle at three in the morning.
 
 **101** `[image: {seojun} at night in the loading yard behind the warehouse touching a huge white diesel fuel storage tank, the whole tank vanishing in a massive burst of ice-blue sparkles, his face lit up, triumphant]`
@@ -347,7 +347,7 @@ And his storage is three percent full.
 **105** `[image: close-up of {seojun} at dawn, laughing quietly in disbelief, his breath steaming, cold morning light on his face]`
 Three percent. He laughs out loud in the empty warehouse. For the first time in two lives.
 
-**106** `[image: {seojun} at dawn writing on the night inventory sheet and clipping it onto {manager}'s empty desk, a wry small smile, the empty warehouse behind]`
+**106** `[image: {seojun} at dawn writing on the night inventory sheet and clipping it onto an empty office desk with nobody else there, a wry small smile, the empty warehouse behind]`
 He writes one line on the inventory sheet for Mr. Gong. "All stock accounted for." Then he locks up, like he's told, and walks home.
 
 **107** `[image: same]`
@@ -382,13 +382,13 @@ Eleven fifty. The city is going about its day. People are complaining about the 
 **116** `[image: {seojun_home} standing at his big apartment window at 11:59 holding a mug of coffee, staring up at the bright sun, calm and grim]`
 Eleven fifty-nine. Seo-jun stands at his window with a cup of coffee. He's the only person in the city looking at the sky.
 
-**117** `[image: the sun in a blue sky over a city turning dim and red, like a fading ember, an eerie red light over the skyline, people on the streets stopping and looking up]`
+**117** `[image: the sun high in the sky over a city turning dim and blood red like a fading ember, the whole sky going dark crimson, the city bathed in eerie red light, long red shadows over the skyline, people on the streets stopping and looking up]`
 Twelve o'clock. The sun turns red. People stop in the street. Somebody laughs nervously. Somebody takes a photo.
 
-**118** `[image: the sky over the city going completely black at noon, the sun a faint dark red disk fading to nothing, stars appearing in the middle of the day, eerie and terrifying]`
+**118** `[image: the sky over the city completely black at noon, the sun a faint dark red ring fading to nothing, stars in the middle of the day, the whole city below suddenly in darkness lit only by streetlights, windows and car headlights, eerie and terrifying]`
 Then it goes out. Like a candle. At noon. Stars appear in the middle of the day.
 
-**119** `[image: a city street at noon in sudden darkness, people screaming and running, car headlights blazing, crashed cars, panic, streetlights flickering on]`
+**119** `[image: a city street plunged into total darkness at noon, black starry sky, only car headlights and streetlights, people screaming and running, car headlights blazing, crashed cars, panic, streetlights flickering on]`
 And the screaming starts.
 
 **120** `[image: crowds of panicking people in the dark city streets rushing into a supermarket, shoving, grabbing shopping carts, chaos, headlights]`
@@ -405,7 +405,7 @@ He closes the curtains.
 
 ## The rules
 
-**124** `[image: {seojun_home} sitting at his table in the warm apartment in the afternoon writing three lines on a piece of paper and taping it to the inside of the steel door, determined, serious]`
+**124** `[image: {seojun_home} sitting at his table in the warm apartment in the afternoon writing three lines on a piece of paper and taping it to the inside of the steel door, determined, serious, after Darkfall: the windows pitch black behind thick curtains, only warm lamp light]`
 Then he writes three rules on a piece of paper, and tapes them to the inside of the steel door, where he'll see them every time he reaches for the handle.
 
 **125** `[image: close-up of a handwritten note taped to the inside of a steel door, three short lines with numbers, warm lamp light, abstract handwriting, no readable letters]`
@@ -428,22 +428,22 @@ By midnight, it's minus ten. Everyone in the city is cold. Almost everyone.
 **130** `[image: {seojun_home} sitting on his warm sofa at night with a blanket and a bowl of steaming soup, his phone lighting up and buzzing on the table, his face going hard]`
 At midnight, his phone rings.
 
-**131** `[image: close-up of a smartphone glowing on a table in a warm room at night, a heart symbol on the screen, ringing, no readable text]`
+**131** `[image: close-up of a smartphone glowing on a table in a warm lamp-lit room at night, thick thermal curtains closed behind it, a heart symbol on the screen, ringing, no readable text]`
 Ji-ah.
 
-**132** `[image: {jiah} in a freezing dark apartment at night huddled in a coat holding her phone to her ear, shivering, fake sweet expression, {taemin} beside her angrily rubbing his cold hands]`
+**132** `[image: {jiah} in a freezing pitch-dark apartment at night lit only by a phone screen, frost on the walls and windows, huddled in her coat and a blanket, shivering hard, lips blue, holding her phone to her ear with a forced sweet smile, {taemin} beside her hunched and miserable, furiously rubbing his frozen hands, breath steaming]`
 She's in Tae-min's apartment. No heater. No food. Tae-min spent their emergency money on a watch.
 
 **133** `[image: same]`
 "Seo-jun, honey," she says, in the sweetest voice he's ever heard. "I've been thinking about us."
 
-**134** `[image: close-up of {seojun_home} at night in his warm living room listening to the phone, his face completely calm, a faint cold smile]`
+**134** `[image: close-up of {seojun_home} at night in his warm living room holding a smartphone to his ear, his face completely calm, a faint cold smile]`
 He listens for a while. Long enough to hear Tae-min in the background, telling her what to say.
 
 **135** `[image: {seojun_home} at night pressing the red button on his phone and putting it face down on the table, then picking up his soup, calm]`
 Then he hangs up. And eats his soup.
 
-**136** `[image: a dark freezing apartment hallway at night, frost on the walls, a desperate neighbour in a thick coat pounding on a door with his fist, flashlight beam, scared]`
+**136** `[image: a dark freezing apartment hallway at night, frost on the walls, a desperate middle-aged neighbour with a gray beard and a red wool hat in a thick brown coat pounding on a door with his fist, flashlight beam, scared]`
 Somewhere down the hall, someone is already pounding on a neighbour's door, asking for a blanket. It's only the first night.
 
 **137** `[image: close-up of {seojun_home} at night looking at the steel front door, thinking, his face hardening, warm lamp light]`
