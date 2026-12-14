@@ -12,6 +12,7 @@ Optional per shot, on lines after its [motion: ...] line:
     `[count: 1-4]`  1, 2, 3, 4 pop up one after another, spread over the shot (counting animals arriving)
     `[sfx: quack]`  plays the sound effect "quack" at the start of the shot; `[sfx: quack @2.5]` 2.5 s into it
     `[voice: doctor @0.4]` plays the spoken line "doctor" there, with the song turned down under it
+    `[sing]`  lets the characters' mouths move in this shot (off by default: nobody mouths along unless asked)
     `[lipsync: doctor]`  animates this shot with InfiniteTalk so the character's mouth moves to that spoken line
     `[count: 1-4 @2.0-4.4]`  shows the numbers only between 2.0 and 4.4 s into the shot (set from the sung counts)
     `[title: Sing with Obi]`  the words in big colorful letters over the shot (used by the intro card)
@@ -87,7 +88,7 @@ def parse_shots(path):
     return shots
 
 
-EXTRA = re.compile(r"`\[(count|sfx|voice|lipsync|end|title|spell|frames|keyframe_of|insert):\s*(.*?)\]`")
+EXTRA = re.compile(r"`\[(count|sfx|voice|lipsync|end|title|spell|frames|keyframe_of|insert|sing):?\s*(.*?)\]`")
 LIPSYNC_MODEL = "infinitetalk"                    # Wan 2.1 InfiniteTalk: mouth moves to an audio clip
 
 
@@ -201,11 +202,19 @@ def newest(folder, stem):
     return max(files, key=os.path.getmtime) if files else None
 
 
-def clip_task(cast, name, no, motion, keyframe, seed_offset):
+# The video model makes every character mouth along to nothing, which looks bad (owner, Dec 2026): mouths stay still
+# unless a shot asks for it with [sing] or is lip-synced with [lipsync: ...]
+NO_LIPS = ", talking, singing, lip syncing, mouth moving, mouth opening and closing, chattering, speaking"
+QUIET_MOUTH = " The characters do not talk or sing: their mouths stay still, closed in a smile or in one fixed expression."
+
+
+def clip_task(cast, name, no, motion, keyframe, seed_offset, mouths=False):
     return {
         "model_type": ANIMATE_MODEL,
-        "prompt": f"{motion}. {cast['style']}, smooth natural animation, consistent characters.",
-        "negative_prompt": cast["negative"] + ", morphing, melting, flickering, sudden cuts, static image",
+        "prompt": f"{motion}. {cast['style']}, smooth natural animation, consistent characters."
+                  + ("" if mouths else QUIET_MOUTH),
+        "negative_prompt": cast["negative"] + ", morphing, melting, flickering, sudden cuts, static image"
+                           + ("" if mouths else NO_LIPS),
         "image_prompt_type": "S",
         "image_start": [keyframe.replace("\\", "/")],
         "resolution": CLIP_RESOLUTION,
@@ -346,7 +355,8 @@ def main():
         if keyframe is None:
             missing.append(no)
             continue
-        task = clip_task(cast, name, no, motion, os.path.relpath(keyframe), seed_offset)
+        sings = any(k == "sing" for k, _ in extras.get(no, []))
+        task = clip_task(cast, name, no, motion, os.path.relpath(keyframe), seed_offset, mouths=sings)
         frames = next((v for k, v in extras.get(no, []) if k == "frames"), None)
         if frames:
             task["video_length"] = int(frames) // 4 * 4 + 1   # Wan needs 4n+1 frames

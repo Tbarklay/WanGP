@@ -95,6 +95,12 @@ that can be spotted in the text.
   to the next shot early or add a shot. assemble_shots.py runs a frozen-frame check on every video it writes and
   prints the times to fix.
 - Lip-synced shots play at normal speed, starting exactly on their line.
+- **No mouthing along (owner's rule, Dec 2026).** The video model makes everyone move their lips all the time, which
+  looks bad. build_shots.py now keeps mouths still in every animated clip (prompt + negative prompt). Only a shot
+  marked `[sing]` (characters really sing on screen) or `[lipsync: ...]` (a spoken line) gets moving mouths, and only
+  when the owner asks for it. In shot lists, don't describe characters as "singing" or "with open mouths" unless that
+  shot is meant to sing: use "smiling", "cheering", "clapping", "dancing" instead, so the keyframes have closed or
+  smiling mouths too.
 - The goodbye card (cards/obi_outro.mp4) is added automatically to the end of every long video, never to Shorts.
   **No intro card in front** (since Nov 2026): every video's retention graph lost 55-65% of viewers by 0:30, and the
   5-second branding card is the first thing they saw. `--intro` puts it back if a test ever calls for it.
