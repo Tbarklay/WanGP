@@ -1,8 +1,8 @@
 {
   "style": "Bright, clean modern anime key art like a hit manhwa recap thumbnail: crisp confident linework, smooth cel shading, vivid saturated colors, sharp expressive eyes, detailed hair drawn exactly as each character's design describes, detailed faces and clothing, detailed modern city backgrounds, cinematic lighting, 16:9 widescreen",
   "style_scene": "Bright, clean modern anime background art like a hit manhwa recap: crisp linework, smooth cel shading, vivid saturated colors, detailed modern city environment, cinematic lighting, 16:9 widescreen",
-  "setting": "Setting: a modern South Korean city (apartment towers, roads, shops, a wholesale warehouse). Each named character appears only once",
-  "negative": "text, letters, words, readable writing, speech bubble, caption, watermark, logo, signature, character sheet, multiple views, duplicate character, twins, clone, blurry, low quality, deformed hands, extra fingers, extra limbs, distorted face, gore, exposed organs, nudity, blank expressionless face, emotionless, idle pose, standing still facing the camera, laptop showing text, phone screen showing text",
+  "setting": "Setting: a modern South Korean city. Draw only the place this scene describes (an indoor scene stays indoors with no street outside unless a window is mentioned). Each named character appears only once",
+  "negative": "text, letters, words, readable writing, speech bubble, caption, watermark, logo, signature, character sheet, multiple views, duplicate character, twins, clone, blurry, low quality, deformed hands, extra fingers, extra limbs, distorted face, gore, exposed organs, nudity, blank expressionless face, emotionless, idle pose, standing still facing the camera, laptop showing text, phone screen showing text, scar on face, facial scar, wound, blood, cuts on skin, plain black background, empty background, scar, scar on neck, multiple views of the same person, two copies of the same man",
   "narrator": {
     "speaker": "ryan",
     "instruction": "clear, confident storytelling narrator for a manhwa recap channel, steady lively pace, speaks only the given words, no laughing, no whispering, no sighs",
@@ -17,19 +17,19 @@
   },
   "characters": {
     "seojun": {
-      "ref": "refs/seojun.png",
-      "desc": "Han Seo-jun, a 27-year-old Korean man with short black hair swept back at the sides, sharp tired dark eyes, a lean strong build, a faint scar across the back of his left hand, a dark gray hooded work jacket over a black t-shirt, black cargo pants and worn dark work boots"
+      "ref": "refs/seojun_one.png",
+      "desc": "Han Seo-jun, a 27-year-old Korean man with short black hair swept back at the sides, sharp tired dark eyes, a lean strong build, a dark gray hooded work jacket over a black t-shirt, black cargo pants and worn dark work boots"
     },
     "jiah": {
-      "ref": "refs/jiah.png",
+      "ref": "refs/jiah_one.png",
       "desc": "Yoo Ji-ah, a 26-year-old Korean woman, beautiful and polished, long wavy chestnut-brown hair with soft bangs, big innocent-looking brown doe eyes, rosy cheeks, a cream cable-knit turtleneck sweater, a camel wool coat, a thin gold necklace with a small pendant, slim black trousers and brown ankle boots"
     },
     "taemin": {
-      "ref": "refs/taemin.png",
+      "ref": "refs/taemin_one.png",
       "desc": "Baek Tae-min, a tall handsome Korean man about 30 with styled-back dark brown hair, a smug charming grin, a muscular build, a black leather biker jacket over a white t-shirt, a silver watch, black slim trousers and black leather shoes"
     },
     "gaeun": {
-      "ref": "refs/gaeun.png",
+      "ref": "refs/gaeun_one.png",
       "desc": "Seo Ga-eun, a 25-year-old Korean woman, quiet and graceful, straight black hair in a low ponytail with a few loose strands framing her face, gentle sad dark eyes, a long navy hooded padded coat over a white turtleneck sweater, slim dark jeans and white sneakers"
     },
     "manager": {
@@ -44,8 +44,8 @@
       "desc": "the enormous Sunwoo Wholesale logistics warehouse: endless tall steel racks stacked to the ceiling with pallets of rice sacks, canned food, bottled water, blankets, fuel cans and boxes, forklifts, bright industrial lights"
     },
     "seojun_home": {
-      "ref": "refs/seojun_home.png",
-      "desc": "Han Seo-jun at home, a 27-year-old Korean man with short black hair swept back at the sides, sharp tired dark eyes, a lean strong build, a faint scar across the back of his left hand, a plain white crew-neck t-shirt, plain black pants, gray house slippers and a black wristwatch"
+      "ref": "refs/seojun_home_one.png",
+      "desc": "Han Seo-jun at home, a 27-year-old Korean man with short black hair swept back at the sides, sharp tired dark eyes, a lean strong build, a plain white crew-neck t-shirt, plain black pants, gray house slippers and a black wristwatch"
     }
   }
 }
