@@ -388,68 +388,68 @@ Twelve o'clock. The sun turns red. People stop in the street. Somebody laughs ne
 **118** `[image: the sky over the city completely black at noon, the sun a faint dark red ring fading to nothing, stars in the middle of the day, the whole city below suddenly in darkness lit only by streetlights, windows and car headlights, eerie and terrifying]`
 Then it goes out. Like a candle. At noon. Stars appear in the middle of the day.
 
-**119** `[image: a city street plunged into total darkness at noon, black starry sky, only car headlights and streetlights, people screaming and running, car headlights blazing, crashed cars, panic, streetlights flickering on]`
+**119** `[image: a city street plunged into total darkness at noon, black starry sky, only car headlights and streetlights, people screaming and running, car headlights blazing, crashed cars, panic, streetlights flickering on, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 And the screaming starts.
 
-**120** `[image: crowds of panicking people in the dark city streets rushing into a supermarket, shoving, grabbing shopping carts, chaos, headlights]`
+**120** `[image: crowds of panicking people in the dark city streets rushing into a supermarket, shoving, grabbing shopping carts, chaos, headlights, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 Within ten minutes, every supermarket in the city is full. Within an hour, they're empty. People are fighting over bottled water in the aisles.
 
-**121** `[image: frost spreading fast across a car windshield and a shop window in a dark city street, breath steaming from the people running past, eerie blue night light]`
+**121** `[image: frost spreading fast across a car windshield and a shop window in a pitch-dark city street, black starry sky, lit only by headlights and shop lights, breath steaming from the people running past, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 And then the temperature starts to fall. Not slowly. You can watch the frost crawl across the windows.
 
-**122** `[image: {seojun_home} at his apartment window in the dark, the warm glow of the room behind him, the frozen panicking city far below, his face calm, almost sad]`
+**122** `[image: {seojun_home} at his apartment window in the dark, the warm glow of the room behind him, the frozen panicking city far below, his face calm, almost sad, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 Twenty-four floors up, Seo-jun watches it all from his window. Warm. Fed. Ready. He doesn't feel happy. He just feels ready.
 
-**123** `[image: {seojun_home} pulling closed heavy thermal curtains over the big window, the warm lamp-lit living room glowing behind him, determined]`
+**123** `[image: {seojun_home} pulling closed heavy thermal curtains over the big window, a pitch-black sky and the dark frozen city outside, the warm lamp-lit living room glowing behind him, determined, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 He closes the curtains.
 
 ## The rules
 
-**124** `[image: {seojun_home} sitting at his table in the warm apartment in the afternoon writing three lines on a piece of paper and taping it to the inside of the steel door, determined, serious, after Darkfall: the windows pitch black behind thick curtains, only warm lamp light]`
+**124** `[image: {seojun_home} sitting at his table in the warm apartment late that night writing three lines on a piece of paper and taping it to the inside of the steel door, determined, serious, after Darkfall: the windows pitch black behind thick curtains, only warm lamp light, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 Then he writes three rules on a piece of paper, and tapes them to the inside of the steel door, where he'll see them every time he reaches for the handle.
 
-**125** `[image: close-up of a handwritten note taped to the inside of a steel door, three short lines with numbers, warm lamp light, abstract handwriting, no readable letters]`
+**125** `[image: close-up of a handwritten note taped to the inside of a steel door, three short lines with numbers, warm lamp light, abstract handwriting, no readable letters, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 One. Never open this door at night.
 
-**126** `[image: same]`
+**126** `[image: same, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 Two. Nobody sees what's inside. Not the heaters. Not the food. Not the storage.
 
-**127** `[image: same]`
+**127** `[image: same, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 Three. Nothing is free. Not anymore. Not for anyone.
 
-**128** `[image: close-up of {seojun_home} in the warm apartment looking at the note on the door, his reflection faint in the steel, a hard, lonely expression]`
+**128** `[image: close-up of {seojun_home} in the warm apartment looking at the note on the door, his reflection faint in the steel, a hard, lonely expression, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 He reads them twice. They're good rules. They would have saved his life. He doesn't notice that every one of them is really the same rule. Trust no one.
 
 ## The first call
 
-**129** `[image: a dark frozen city at night seen from above, a few lights flickering, snow beginning to fall, the temperature dropping, one warm golden window high up in a tower]`
+**129** `[image: a dark frozen city at night seen from above, a few lights flickering, snow beginning to fall, the temperature dropping, one warm golden window high up in a tower, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 By midnight, it's minus ten. Everyone in the city is cold. Almost everyone.
 
-**130** `[image: {seojun_home} sitting on his warm sofa at night with a blanket and a bowl of steaming soup, his phone lighting up and buzzing on the table, his face going hard]`
+**130** `[image: {seojun_home} sitting on his warm sofa at night with a blanket and a bowl of steaming soup, his phone lighting up and buzzing on the table, his face going hard, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 At midnight, his phone rings.
 
-**131** `[image: close-up of a smartphone glowing on a table in a warm lamp-lit room at night, thick thermal curtains closed behind it, a heart symbol on the screen, ringing, no readable text]`
+**131** `[image: close-up of a smartphone glowing on a table in a warm lamp-lit room at night, thick thermal curtains closed behind it, a heart symbol on the screen, ringing, no readable text, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 Ji-ah.
 
-**132** `[image: {jiah} in a freezing pitch-dark apartment at night lit only by a phone screen, frost on the walls and windows, huddled in her coat and a blanket, shivering hard, lips blue, holding her phone to her ear with a forced sweet smile, {taemin} beside her hunched and miserable, furiously rubbing his frozen hands, breath steaming]`
+**132** `[image: {jiah} in a freezing pitch-dark apartment at night lit only by a phone screen, frost on the walls and windows, huddled in her coat and a blanket, shivering hard, lips blue, holding her phone to her ear with a forced sweet smile, {taemin} beside her hunched and miserable, furiously rubbing his frozen hands, breath steaming, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 She's in Tae-min's apartment. No heater. No food. Tae-min spent their emergency money on a watch.
 
-**133** `[image: same]`
+**133** `[image: same, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 "Seo-jun, honey," she says, in the sweetest voice he's ever heard. "I've been thinking about us."
 
-**134** `[image: close-up of {seojun_home} at night in his warm living room holding a smartphone to his ear, his face completely calm, a faint cold smile]`
+**134** `[image: close-up of {seojun_home} at night in his warm living room holding a smartphone to his ear, his face completely calm, a faint cold smile, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 He listens for a while. Long enough to hear Tae-min in the background, telling her what to say.
 
-**135** `[image: {seojun_home} at night pressing the red button on his phone and putting it face down on the table, then picking up his soup, calm]`
+**135** `[image: {seojun_home} at night pressing the red button on his phone and putting it face down on the table, then picking up his soup, calm, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 Then he hangs up. And eats his soup.
 
-**136** `[image: a dark freezing apartment hallway at night, frost on the walls, a desperate middle-aged neighbour with a gray beard and a red wool hat in a thick brown coat pounding on a door with his fist, flashlight beam, scared]`
+**136** `[image: a dark freezing apartment hallway at night, frost on the walls, a desperate middle-aged neighbour with a gray beard and a red wool hat in a thick brown coat pounding on a door with his fist, flashlight beam, scared, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 Somewhere down the hall, someone is already pounding on a neighbour's door, asking for a blanket. It's only the first night.
 
-**137** `[image: close-up of {seojun_home} at night looking at the steel front door, thinking, his face hardening, warm lamp light]`
+**137** `[image: close-up of {seojun_home} at night looking at the steel front door, thinking, his face hardening, warm lamp light, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 She'll call again tomorrow. And the day after. And one day, she'll stop calling, and she'll knock. Seo-jun knows exactly what he promised himself, with a knife in his side.
 
-**138** `[image: close-up of {seojun_home} at night staring at the floor, remembering the downstairs apartment, uneasy, then turning his head toward the door]`
+**138** `[image: close-up of {seojun_home} at night staring at the floor, remembering the downstairs apartment, uneasy, then turning his head toward the door, after Darkfall: no daylight anywhere, every window and the sky outside are pitch black]`
 But that's not what keeps him awake. What keeps him awake is a number. Twenty-three. And a girl with a bag of oranges, nine days from freezing to death.
 
 **139** `[image: title card style image of a frozen dark city at night under black sky and bright stars, one apartment window glowing warm gold high in a tower, snow falling, ominous and beautiful]`
