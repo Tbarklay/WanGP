@@ -91,6 +91,10 @@ that can be spotted in the text.
   (crowded lines make the singer rush and sound synthetic). Render at least 8 takes and listen to every one: reject
   takes with metallic, warbly or buzzy vowels, swallowed words or a flat, auto-tuned sound. Put the best 2-3 takes
   (with their timestamps of any weak spots) in the release notes so the owner can pick by ear.
+- **Even volume across the whole song.** A song stitched from several takes has pieces at different volumes (the Ants
+  song swung from -9 to -23 dB within verses). Before cutting pictures to it, measure the loudness every half second
+  and level it smoothly (a slow automatic gain over a ~2.5 s window, smoothed over ~1.5 s, then -14 LUFS), not one
+  gain per verse: the joins don't fall on verse starts. Check that the half-second levels stay within a few dB.
 - Never hold or freeze a frame to fill time. If a clip is shorter than its slot (lip-synced lines often are), cut
   to the next shot early or add a shot. assemble_shots.py runs a frozen-frame check on every video it writes and
   prints the times to fix.
