@@ -91,6 +91,10 @@ that can be spotted in the text.
   (crowded lines make the singer rush and sound synthetic). Render at least 8 takes and listen to every one: reject
   takes with metallic, warbly or buzzy vowels, swallowed words or a flat, auto-tuned sound. Put the best 2-3 takes
   (with their timestamps of any weak spots) in the release notes so the owner can pick by ear.
+- **One take, one singer.** Render the whole song in one take (ACE-Step handles 3-4 minutes), always with the channel
+  voice as Reference Timbre. Don't stitch verses from different takes: in the Ants song verses 1-2 and 3-10 came out
+  as two different singers, which no amount of mixing can fix. If a take has one bad spot, render more full takes.
+  Only if stitching can't be avoided: every piece uses the same reference voice and seed, and listen to every join.
 - **Even volume across the whole song.** A song stitched from several takes has pieces at different volumes (the Ants
   song swung from -9 to -23 dB within verses). Before cutting pictures to it, measure the loudness every half second
   and level it smoothly (a slow automatic gain over a ~2.5 s window, smoothed over ~1.5 s, then -14 LUFS), not one
