@@ -98,7 +98,7 @@ that can be spotted in the text.
 - **Even volume across the whole song.** A song stitched from several takes has pieces at different volumes (the Ants
   song swung from -9 to -23 dB within verses). Before cutting pictures to it, measure the loudness every half second
   and level it smoothly (a slow automatic gain over a ~2.5 s window, smoothed over ~1.5 s, then -14 LUFS), not one
-  gain per verse: the joins don't fall on verse starts. Check that the half-second levels stay within a few dB.
+  gain per verse: the joins don't fall on verse starts. Sung lines should all sit at about the same level; only the shouts and cheers ("boom boom boom", "hurrah", "ho ho ho") may stand out, about 2-3 dB louder, so after levelling lift them back up by that much. Check that the half-second levels of the sung lines stay within a few dB.
 - Never hold or freeze a frame to fill time. If a clip is shorter than its slot (lip-synced lines often are), cut
   to the next shot early or add a shot. assemble_shots.py runs a frozen-frame check on every video it writes and
   prints the times to fix.
