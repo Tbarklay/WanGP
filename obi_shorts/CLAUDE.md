@@ -99,6 +99,9 @@ that can be spotted in the text.
   (crowded lines make the singer rush and sound synthetic). Render at least 8 takes and listen to every one: reject
   takes with metallic, warbly or buzzy vowels, swallowed words or a flat, auto-tuned sound. Put the best 2-3 takes
   (with their timestamps of any weak spots) in the release notes so the owner can pick by ear.
+- **Every word clear.** Score each take line by line with Whisper against the lyrics and reject any take where a
+  line is mis-heard or slurred (Ants v2: "eight by eight", "shut the gate", "take a dive"). Never speed a take up
+  afterwards; pick the tempo in the render. Numbers and rhyme words go on strong beats with room around them.
 - **One take, one singer.** Render the whole song in one take (ACE-Step handles 3-4 minutes), always with the channel
   voice as Reference Timbre. Don't stitch verses from different takes: in the Ants song verses 1-2 and 3-10 came out
   as two different singers, which no amount of mixing can fix. If a take has one bad spot, render more full takes.
