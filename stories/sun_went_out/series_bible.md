@@ -44,6 +44,9 @@ apartment into a fortress. When the sun goes out, he's the warmest man in the ci
   - It hides everything: thieves who break in find an empty apartment.
   - Status window (on screen, `[ui: status | ...]`): "Han Seo-jun · Regressor · Skill: Frozen Storage · Stored items".
 
+- **Two looks:** `{seojun}` (gray work jacket) outside, at work and in the first life; `{seojun_home}` (plain white
+  t-shirt, black pants, slippers) inside his own warm apartment in the second life.
+
 ## The betrayers
 - **Yoo Ji-ah, 26:** his fiancée. Beautiful, soft-voiced, good at tears. Has been seeing Tae-min for months behind his
   back. In the first life she used Seo-jun to survive, then sold him out for a stronger protector.
@@ -106,6 +109,9 @@ machetes, stun batons, body armour, pepper spray, a fire axe. Inside it stays **
 8. **The Last Knock** (Day 31+): Ji-ah's desperate act; the season cliffhanger: the moon starts to dim.
 
 ## Rules for every episode
+- **After Darkfall (Day 0, noon) there is never daylight again:** every outdoor shot and every window shows a pitch-black
+  sky (stars, moon, snow), lit only by lamps, fires, headlights and streetlights. Write "night" or "after Darkfall" into
+  every image prompt from Day 0 on, never "morning" or "afternoon" light.
 - Narration in present tense, short punchy lines, a cold open, a "Next time on The Sun Went Out" ending, no recaps.
 - **Characters act, they don't pose** (stories/CLAUDE.md): every image names an action and an emotion.
 - Keep numbers consistent: dates (Day -14 ... Day 0 ... Day 31), temperatures, what's in storage.

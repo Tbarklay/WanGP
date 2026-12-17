@@ -92,8 +92,10 @@ def draw_row(draw, x, y, w, row):
         label, num, top, pct = m.group(1), int(m.group(2)), m.group(3), m.group(4)
         frac = num / 100 if pct else num / max(int(top), 1)
         color = BAR_COLORS.get(label.upper(), CYAN)
-        draw.text((x, y + u(6)), label, font=font(32, True), fill=TEXT)
-        bx, bw = x + u(190), w - u(190) - u(190)
+        lf = font(32, True)
+        draw.text((x, y + u(6)), label, font=lf, fill=TEXT)
+        lead = max(u(190), int(draw.textlength(label, font=lf)) + u(24))  # long labels push the bar right
+        bx, bw = x + lead, w - lead - u(190)
         draw.rounded_rectangle((bx, y + u(12), bx + bw, y + u(40)), radius=u(10), fill=(30, 45, 70, 255))
         if frac > 0:
             draw.rounded_rectangle((bx, y + u(12), bx + max(u(14), int(bw * min(frac, 1))), y + u(40)), radius=u(10), fill=color + (255,))

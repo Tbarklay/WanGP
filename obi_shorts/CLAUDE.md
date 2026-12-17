@@ -78,6 +78,14 @@ Timbre (ACE-Step audio_prompt_type "B", audio_guide2) on every new song, so ever
 12. **Nothing scary or wrong-sized.** No screaming open-mouthed faces, no yeti-like snow monsters, no faces on objects,
    no giant chicks; a sleigh is horse-drawn and big enough for the farmer, Octavia and Obi.
 
+13. **No pasted cut-outs and no staring line-ups** (Ants v2, Dec 2026, scored worse than v1). Never build a shot by
+   pasting reference cut-outs onto a background plate: they look like flat stickers, stand still, and the video model
+   then morphs their numbers. And never fill time with characters standing in a row staring at the camera. Every shot
+   is a real keyframe (Qwen Image Edit with the refs) animated with Wan, characters big enough to see faces (at least
+   a third of the frame height) and doing something: marching, jumping, reacting. For a crowd that must be counted,
+   one medium-wide keyframe per verse is enough, with the count overlay in the corner; the rest of the verse follows
+   the hero character up close. Don't repeat one shot template every verse.
+
 Run `python obi_shorts/tools/build_shots.py check <shot list>` after writing: it warns about the mistakes above
 that can be spotted in the text.
 
@@ -91,10 +99,27 @@ that can be spotted in the text.
   (crowded lines make the singer rush and sound synthetic). Render at least 8 takes and listen to every one: reject
   takes with metallic, warbly or buzzy vowels, swallowed words or a flat, auto-tuned sound. Put the best 2-3 takes
   (with their timestamps of any weak spots) in the release notes so the owner can pick by ear.
+- **Every word clear.** Score each take line by line with Whisper against the lyrics and reject any take where a
+  line is mis-heard or slurred (Ants v2: "eight by eight", "shut the gate", "take a dive"). Never speed a take up
+  afterwards; pick the tempo in the render. Numbers and rhyme words go on strong beats with room around them.
+- **One take, one singer.** Render the whole song in one take (ACE-Step handles 3-4 minutes), always with the channel
+  voice as Reference Timbre. Don't stitch verses from different takes: in the Ants song verses 1-2 and 3-10 came out
+  as two different singers, which no amount of mixing can fix. If a take has one bad spot, render more full takes.
+  Only if stitching can't be avoided: every piece uses the same reference voice and seed, and listen to every join.
+- **Even volume across the whole song.** A song stitched from several takes has pieces at different volumes (the Ants
+  song swung from -9 to -23 dB within verses). Before cutting pictures to it, measure the loudness every half second
+  and level it smoothly (a slow automatic gain over a ~2.5 s window, smoothed over ~1.5 s, then -14 LUFS), not one
+  gain per verse: the joins don't fall on verse starts. Sung lines should all sit at about the same level; only the shouts and cheers ("boom boom boom", "hurrah", "ho ho ho") may stand out, about 2-3 dB louder, so after levelling lift them back up by that much. Check that the half-second levels of the sung lines stay within a few dB.
 - Never hold or freeze a frame to fill time. If a clip is shorter than its slot (lip-synced lines often are), cut
   to the next shot early or add a shot. assemble_shots.py runs a frozen-frame check on every video it writes and
   prints the times to fix.
 - Lip-synced shots play at normal speed, starting exactly on their line.
+- **No mouthing along (owner's rule, Dec 2026).** The video model makes everyone move their lips all the time, which
+  looks bad. build_shots.py now keeps mouths still in every animated clip (prompt + negative prompt). Only a shot
+  marked `[sing]` (characters really sing on screen) or `[lipsync: ...]` (a spoken line) gets moving mouths, and only
+  when the owner asks for it. In shot lists, don't describe characters as "singing" or "with open mouths" unless that
+  shot is meant to sing: use "smiling", "cheering", "clapping", "dancing" instead, so the keyframes have closed or
+  smiling mouths too.
 - The goodbye card (cards/obi_outro.mp4) is added automatically to the end of every long video, never to Shorts.
   **No intro card in front** (since Nov 2026): every video's retention graph lost 55-65% of viewers by 0:30, and the
   5-second branding card is the first thing they saw. `--intro` puts it back if a test ever calls for it.
