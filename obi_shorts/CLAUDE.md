@@ -78,6 +78,14 @@ Timbre (ACE-Step audio_prompt_type "B", audio_guide2) on every new song, so ever
 12. **Nothing scary or wrong-sized.** No screaming open-mouthed faces, no yeti-like snow monsters, no faces on objects,
    no giant chicks; a sleigh is horse-drawn and big enough for the farmer, Octavia and Obi.
 
+13. **No pasted cut-outs and no staring line-ups** (Ants v2, Dec 2026, scored worse than v1). Never build a shot by
+   pasting reference cut-outs onto a background plate: they look like flat stickers, stand still, and the video model
+   then morphs their numbers. And never fill time with characters standing in a row staring at the camera. Every shot
+   is a real keyframe (Qwen Image Edit with the refs) animated with Wan, characters big enough to see faces (at least
+   a third of the frame height) and doing something: marching, jumping, reacting. For a crowd that must be counted,
+   one medium-wide keyframe per verse is enough, with the count overlay in the corner; the rest of the verse follows
+   the hero character up close. Don't repeat one shot template every verse.
+
 Run `python obi_shorts/tools/build_shots.py check <shot list>` after writing: it warns about the mistakes above
 that can be spotted in the text.
 
