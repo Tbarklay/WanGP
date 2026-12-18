@@ -1,0 +1,42 @@
+# Order of clips for the 1-hour Silent Night sleep video (tools/sleep_video.py).
+# One cycle is about 6 minutes at half speed (33 clips); it repeats until the hour is full and always ends on the
+# asleep close-up. The awake shots of the 3-minute video (Octavia at the window, tucking in) are left out on purpose.
+
+# the star and the barn, the animals settle down (moving clips from the 3-minute video)
+obi_silent_night:01
+obi_silent_night_sleep:02
+obi_silent_night:03
+obi_silent_night_sleep:03
+obi_silent_night:05
+obi_silent_night_sleep:05
+obi_silent_night:04
+obi_silent_night_sleep:08
+obi_silent_night:06
+obi_silent_night_sleep:06
+obi_silent_night:07
+obi_silent_night_sleep:04
+obi_silent_night:09
+
+# the quiet farm at night
+obi_silent_night_sleep:09
+obi_silent_night_sleep:10
+obi_silent_night:18
+obi_silent_night_sleep:11
+obi_silent_night:20
+obi_silent_night_sleep:12
+obi_silent_night:21
+obi_silent_night_sleep:07
+obi_silent_night:19
+obi_silent_night_sleep:01
+
+# the farmhouse and Octavia and Obi asleep
+obi_silent_night_sleep:13
+obi_silent_night:10
+obi_silent_night_sleep:14
+obi_silent_night:17
+obi_silent_night_sleep:15
+obi_silent_night_sleep:16
+obi_silent_night:23
+obi_silent_night:24
+obi_silent_night:25
+obi_silent_night_sleep:17

@@ -180,6 +180,11 @@ def count_values(value):
 MUSIC_VOLUME = 0.6
 
 
+def extras_present(script):
+    timed = ("count", "sfx", "voice", "title", "spell")
+    return any(k in timed for items in parse_extras(script).values() for k, _ in items)
+
+
 def tool(name):
     local = os.path.join("ffmpeg_bins", name + (".exe" if os.name == "nt" else ""))
     return local if os.path.isfile(local) else (shutil.which(name) or sys.exit(f"{name} not found"))
@@ -200,6 +205,8 @@ def main():
     parser.add_argument("--no-intro", action="store_true", help="leave out both Obi cards")
     parser.add_argument("--sfx-volume", type=float, default=SFX_VOLUME,
                         help=f"loudness of [sfx:] effects (default {SFX_VOLUME}, the song is {MUSIC_VOLUME})")
+    parser.add_argument("--dissolve", type=float, default=0.0,
+                        help="soft cross-fade of this many seconds between shots, for lullabies (default: hard cuts)")
     parser.add_argument("--no-sfx", action="store_true", help="leave out all [sfx:] sound effects (spoken lines stay)")
     parser.add_argument("--intro", action="store_true", help="also put the intro jingle card in front (off by default)")
     args = parser.parse_args()
@@ -225,7 +232,9 @@ def main():
 
     durations = [float(subprocess.run([tool("ffprobe"), "-v", "error", "-show_entries", "format=duration",
                                        "-of", "csv=p=0", c], capture_output=True, text=True).stdout) for c in clips]
-    total, speed = sum(durations), 1.0
+    # --dissolve: soft cross-fades between shots (lullabies); each one overlaps two clips, so the video gets shorter
+    dissolve = args.dissolve if args.dissolve and len(clips) > 1 else 0.0
+    total, speed = sum(durations) - dissolve * (len(clips) - 1), 1.0
     if args.song:
         found = glob.glob(os.path.join(folder, f"{name}_song_{args.song}*"))
         if not found:
@@ -245,12 +254,24 @@ def main():
         inputs += ["-i", clip]
         chains.append(f"[{i}:v]scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,"
                       f"crop=1920:1080,fps=30,setsar=1[v{i}]")
-    chains.append("".join(f"[v{i}]" for i in range(len(clips))) + f"concat=n={len(clips)}:v=1:a=0[cat]")
-    chains.append(f"[cat]setpts=PTS/{speed:.4f},fps=30,tpad=stop_mode=clone:stop_duration={total:.2f},"
-                  f"trim=0:{total:.2f}[v]")
+    if dissolve:
+        # speed each clip first, then cross-fade them one after another
+        for i in range(len(clips)):
+            chains[i] = chains[i].replace(f"setsar=1[v{i}]", f"setsar=1,setpts=PTS/{speed:.4f},fps=30,settb=1/30[v{i}]")
+        prev, offset = "v0", durations[0] / speed - dissolve
+        for i in range(1, len(clips)):
+            chains.append(f"[{prev}][v{i}]xfade=transition=fade:duration={dissolve}:offset={offset:.3f}[x{i}]")
+            prev, offset = f"x{i}", offset + durations[i] / speed - dissolve
+        chains.append(f"[{prev}]tpad=stop_mode=clone:stop_duration={total:.2f},trim=0:{total:.2f}[v]")
+    else:
+        chains.append("".join(f"[v{i}]" for i in range(len(clips))) + f"concat=n={len(clips)}:v=1:a=0[cat]")
+        chains.append(f"[cat]setpts=PTS/{speed:.4f},fps=30,tpad=stop_mode=clone:stop_duration={total:.2f},"
+                      f"trim=0:{total:.2f}[v]")
     # Where each shot starts in the finished video, for its counting numbers and sound effects.
     extras = parse_extras(args.script)
     starts, t = {}, 0.0
+    if dissolve and extras_present(args.script):
+        print("WARNING: --dissolve shifts the shot start times; [count:], [sfx:] and similar lines may land a little early")
     for (no, _, _), dur in zip([s for s in parse_shots(args.script) if s[0] not in missing and s[0] not in inserts],
                                durations):
         starts[no] = (t / speed, dur / speed)

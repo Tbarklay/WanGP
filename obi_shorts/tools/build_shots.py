@@ -5,6 +5,8 @@ Usage (from the WanGP folder):
     python obi_shorts/tools/build_shots.py keyframes obi_shorts/test_shots.md
     python obi_shorts/tools/build_shots.py animate obi_shorts/test_shots.md   # after the keyframes are rendered
     python obi_shorts/tools/build_shots.py song obi_shorts/obi_farm_parade.md # 3 takes of the song, if the list has lyrics
+        (add --seconds 180 for the length, --timbre <channel voice file> for the Reference Timbre, --takes 12,
+         and --instrumental for vocal-free takes of the same tune)
     python obi_shorts/tools/build_shots.py sfx obi_shorts/obi_five_ducks.md   # 3 takes of each sound effect, if any
 
 Optional per shot, on lines after its [motion: ...] line:
@@ -163,20 +165,29 @@ VOCAL_STYLE = ("natural human vocals, warm expressive real singer, clear diction
                "phrases, acoustic instruments, live studio recording, no autotune, no vocoder")
 
 
-def song_tasks(path, name, seconds, takes=3, first=0, model=SONG_MODEL):
+def song_tasks(path, name, seconds, takes=3, first=0, model=SONG_MODEL, timbre=None, instrumental=False):
     text = open(path, encoding="utf-8").read()
     music = re.search(r"^## Music\n(.+?)(?=\n## )", text, re.M | re.S)
     lyrics = re.search(r"^## Lyrics\n(.+?)(?=\n## )", text, re.M | re.S)
     if not (music and lyrics):
         sys.exit(f"{path} has no '## Music' and '## Lyrics' sections")
-    return [{
-        "model_type": model,
-        "prompt": lyrics.group(1).strip(),
-        "alt_prompt": " ".join(music.group(1).split()) + ", " + VOCAL_STYLE,
-        "duration_seconds": seconds,
-        "seed": SEED + take,
-        "output_filename": f"{name}_song_{'abcdefghijklmnopqrstuvwxyz'[take]}",
-    } for take in range(first, first + takes)]
+    style = " ".join(music.group(1).split())
+    tasks = []
+    for take in range(first, first + takes):
+        task = {
+            "model_type": model,
+            # --instrumental: the same tune and style with no singing (music-box versions for a sleep video)
+            "prompt": "[instrumental]" if instrumental else lyrics.group(1).strip(),
+            "alt_prompt": style + (", instrumental, no vocals, no singing" if instrumental else ", " + VOCAL_STYLE),
+            "duration_seconds": seconds,
+            "seed": SEED + take,
+            "output_filename": f"{name}_{'inst' if instrumental else 'song'}_{'abcdefghijklmnopqrstuvwxyz'[take]}",
+        }
+        if timbre and not instrumental:
+            # the channel voice as Reference Timbre, so every song sounds like the same singer
+            task.update(audio_prompt_type="B", audio_guide2=timbre.replace("\\", "/"))
+        tasks.append(task)
+    return tasks
 
 
 def ref_tasks(cast):
@@ -286,6 +297,10 @@ def main():
                         help=f"song mode: WanGP music model (default {SONG_MODEL}; the old one was "
                              "ace_step_v1_5_turbo_lm_1_7b)")
     parser.add_argument("--first-take", default="a", help="song mode: letter of the first new take, e.g. d to add d, e, f")
+    parser.add_argument("--seconds", type=int, help="song mode: length of each take (default: from the number of shots)")
+    parser.add_argument("--timbre", help="song mode: the channel voice file, passed as ACE-Step Reference Timbre")
+    parser.add_argument("--instrumental", action="store_true",
+                        help="song mode: the same tune with no vocals (written as <list>_inst_a, _b, ...)")
     parser.add_argument("--refs-only", help="refs mode: only this reference, for example little_monkey_bare")
     parser.add_argument("--shots", help="only these shots, for example 2,3 (rendered with new seeds)")
     args = parser.parse_args()
@@ -320,8 +335,10 @@ def main():
 
     if args.mode == "song":
         # Long enough to cover every clip; the assembler fits the clips to the song it picks.
-        write(name + "_song", song_tasks(args.script, name, round(len(shots) * CLIP_FRAMES / 16) + 5,
-                                                   args.takes, ord(args.first_take) - ord("a"), args.song_model), name)
+        seconds = args.seconds or round(len(shots) * CLIP_FRAMES / 16) + 5
+        write(name + ("_inst" if args.instrumental else "_song"),
+              song_tasks(args.script, name, seconds, args.takes, ord(args.first_take) - ord("a"), args.song_model,
+                         args.timbre, args.instrumental), name)
         return
 
     if args.mode == "sfx":
