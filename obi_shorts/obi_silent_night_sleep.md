@@ -16,7 +16,7 @@ the roof, strangers, extra people, fast motion, sudden movement, camera shake, b
 ## Shots
 
 **01** `[keyframe: the red barn in deep snow at night under the bright golden star]`
-`[motion: the golden star above the barn twinkles slowly, snowflakes drift down very slowly, the warm doorway light glows steadily, camera almost still, the barn has no face and its two roof vents stay still]`
+`[motion: snowflakes drift down very slowly over the red barn, the warm doorway light glows steadily, the golden star above stays the same size and softly twinkles, camera almost still]`
 `[frames: 113]`
 
 **02** `[keyframe: the little owl on a snowy branch with the star]`
@@ -28,11 +28,11 @@ the roof, strangers, extra people, fast motion, sudden movement, camera shake, b
 `[frames: 113]`
 
 **04** `[keyframe: the mother sheep and her lamb in the straw]`
-`[motion: the sheep and the lamb sleep curled together, very slow breathing, the lamb's ear flicks once, camera almost still, eyes closed, mouths closed]`
+`[motion: the sheep and the lamb sleep curled together with their eyes shut, very slow gentle breathing, camera almost still]`
 `[frames: 113]`
 
 **05** `[keyframe: the hen with her chicks tucked under her wings]`
-`[motion: the hen sits still with her chicks tucked under her wings, a tiny chick head peeks out and settles back, very slow breathing, camera almost still, beaks closed]`
+`[motion: the hen sleeps with her eyes shut and her chicks tucked under her wings, very slow gentle breathing, camera almost still]`
 `[frames: 113]`
 
 **06** `[keyframe: the pony in its stall in the lantern light]`
@@ -52,11 +52,11 @@ the roof, strangers, extra people, fast motion, sudden movement, camera shake, b
 `[frames: 113]`
 
 **10** `[keyframe: the big tree in the snowy yard at night]`
-`[motion: snowflakes drift down very slowly past the snowy tree, the stars twinkle softly, camera almost still, no people, no animals]`
+`[motion: snowflakes drift down very slowly past the decorated tree, the tree and its ornaments stay exactly the same, the stars twinkle softly, camera almost still]`
 `[frames: 113]`
 
 **11** `[keyframe: the snowy hill with the moon and the bright star]`
-`[motion: thin clouds drift very slowly past the moon, the bright star twinkles softly, a few snowflakes fall, camera almost still, no people]`
+`[motion: thin clouds drift very slowly past the moon, a few snowflakes fall onto the empty snowy hill, camera almost still]`
 `[frames: 113]`
 
 **12** `[keyframe: the barn at night in the snow]`
@@ -80,5 +80,5 @@ the roof, strangers, extra people, fast motion, sudden movement, camera shake, b
 `[frames: 113]`
 
 **17** `[keyframe: close-up of Octavia and {obi} asleep, the barn and the star through the window]`
-`[motion: the girl and the puppy sleep with very slow gentle breathing, the star twinkles through the window, snow drifts outside, camera almost still, eyes closed, mouths closed]`
+`[motion: the girl sleeps with her eyes shut and her mouth closed, the puppy sleeps curled up in a ball with his face tucked under his tail, very slow gentle breathing, the star twinkles through the window, snow drifts down outside, camera almost still]`
 `[frames: 113]`

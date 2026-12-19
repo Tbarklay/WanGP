@@ -165,20 +165,40 @@ VOCAL_STYLE = ("natural human vocals, warm expressive real singer, clear diction
                "phrases, acoustic instruments, live studio recording, no autotune, no vocoder")
 
 
+# the channel singer (song bake-off winner B3): the default Reference Timbre on every ACE-Step song
+CHANNEL_VOICE = "obi_shorts/refs/channel_voice.wav"
+
+
 def song_tasks(path, name, seconds, takes=3, first=0, model=SONG_MODEL, timbre=None, instrumental=False):
     text = open(path, encoding="utf-8").read()
     music = re.search(r"^## Music\n(.+?)(?=\n## )", text, re.M | re.S)
     lyrics = re.search(r"^## Lyrics\n(.+?)(?=\n## )", text, re.M | re.S)
     if not (music and lyrics):
         sys.exit(f"{path} has no '## Music' and '## Lyrics' sections")
+    # ACE-Step ignores a tempo or key written in the caption (it defaults to 120 BPM, C major): pass them as settings
     style = " ".join(music.group(1).split())
+    ts = re.search(r"\b([2-7])/4\b", style)
+    settings = {"timesignature": int(ts.group(1)) if ts else 4, "language": "en"}
+    bpm = re.search(r"(\d{2,3})\s*BPM", style)
+    key = re.search(r"\b([A-G][#b]?) (major|minor)\b", style)
+    if bpm:
+        settings["bpm"] = int(bpm.group(1))
+    if key:
+        settings["keyscale"] = f"{key.group(1)} {key.group(2)}"
+    if timbre is None and model.startswith("ace_step_v1_5") and os.path.exists(CHANNEL_VOICE):
+        timbre = CHANNEL_VOICE
+    # an instrumental drops the style's singer phrases ("gentle warm female voice singing softly ..."), which
+    # otherwise bring humming back in
+    inst_style = ", ".join(p for p in style.split(", ") if not re.search(r"voice|vocal|sing|singer|choir", p, re.I))
     tasks = []
     for take in range(first, first + takes):
         task = {
             "model_type": model,
             # --instrumental: the same tune and style with no singing (music-box versions for a sleep video)
             "prompt": "[instrumental]" if instrumental else lyrics.group(1).strip(),
-            "alt_prompt": style + (", instrumental, no vocals, no singing" if instrumental else ", " + VOCAL_STYLE),
+            "alt_prompt": (inst_style + ", instrumental, no vocals, no singing, no humming, no choir") if instrumental
+                          else style + ", " + VOCAL_STYLE,
+            "custom_settings": settings,
             "duration_seconds": seconds,
             "seed": SEED + take,
             "output_filename": f"{name}_{'inst' if instrumental else 'song'}_{'abcdefghijklmnopqrstuvwxyz'[take]}",
@@ -257,9 +277,9 @@ def check_script(path):
     first_motion = shots[0][2].lower() if shots else ""
     if any(w in first_motion for w in ("slow camera", "slow push", "slow glide", "establishing")):
         warnings.append(f"shot {shots[0][0]:02d} opens with a slow camera move: start with action instead")
-    if not any("{obi}" in frame for _, frame, _ in shots):
+    if not any(re.search(r"\{obi(_\w+)?\}", frame) for _, frame, _ in shots):   # {obi} or a variant like {obi_scarf}
         warnings.append("Obi is in no shot: give him at least a shot or two")
-    elif not any("{obi}" in frame for _, frame, _ in shots[:4]):
+    elif not any(re.search(r"\{obi(_\w+)?\}", frame) for _, frame, _ in shots[:4]):
         warnings.append("Obi first appears after shot 4: bring him in earlier")
     intro = re.search(r"\[Intro[^\]]*?(\d+)\s*(?:s\b|sec)", text, re.I)
     if intro and int(intro.group(1)) > 3:
@@ -328,6 +348,11 @@ def main():
     negative = re.search(r"^## Negative\s*\n(.*?)(?=^## |\Z)", open(args.script, encoding="utf-8").read(), re.M | re.S)
     if negative:
         cast["negative"] = " ".join(negative.group(1).split())
+    # a '## Style' section replaces the cast's style line for this list (ABC videos: pure black, no farm)
+    style = re.search(r"^## Style\s*\n(.*?)(?=^## |\Z)", open(args.script, encoding="utf-8").read(), re.M | re.S)
+    if style:
+        cast["style"] = cast["style_scene"] = " ".join(style.group(1).split())
+        cast.pop("setting", None)
     seed_offset = 0
     if args.shots:
         wanted = parse_beat_list(args.shots)

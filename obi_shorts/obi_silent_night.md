@@ -86,7 +86,7 @@ Sleep in heavenly peace.
 `[frames: 113]`
 
 **06** `[keyframe: the hen sitting in her nest with her chicks]`
-`[motion: the little chicks wiggle and tuck themselves under the hen's wings one by one until only their heads peek out, the hen fluffs up and settles, eyes slowly close, beaks closed]`
+`[motion: the hen settles slowly down over her chicks, her eyes slowly close, the chicks nestle under her soft feathers, very slow gentle breathing, lantern light glows, camera almost still]`
 `[frames: 113]`
 
 **07** `[keyframe: the calf and the donkey lying side by side in the straw]`
@@ -94,19 +94,19 @@ Sleep in heavenly peace.
 `[frames: 113]`
 
 **08** `[keyframe: same as shot 5]`
-`[motion: slow push in on the sleeping lamb curled against its mother, the lamb's ear flicks once, both breathe slowly and stay asleep, eyes closed, mouths closed]`
+`[motion: slow push in on the lamb asleep against its mother, both keep their eyes shut, very slow gentle breathing, lantern light glows softly]`
 `[keyframe_of: 5]`
 `[frames: 113]`
 
 **09** `[keyframe: same as shot 1]`
-`[motion: very slow pull back from the barn, the warm light in the doorway slowly dims, the golden star keeps twinkling above the roof, snow drifts down, the barn has no face and its two roof vents stay still]`
+`[motion: very slow pull back from the barn, the warm light in the doorway slowly dims, the golden star twinkles softly above the roof, snowflakes drift down slowly, the barn has no face and its two roof vents stay still]`
 `[keyframe_of: 1]`
 `[frames: 113]`
 
 ### Verse 2: Octavia and Obi see the star, Grandpa tucks her in
 
 **10** `[keyframe: the snowy farmhouse at night with Octavia's lit window, the star in the sky]`
-`[motion: slow push in toward the lit upstairs window of the farmhouse, smoke curls gently from the chimney, snowflakes drift, the star twinkles in the sky, no new characters]`
+`[motion: slow push in toward the lit upstairs window of the farmhouse, thin smoke curls gently from the chimney, small snowflakes drift down slowly, the star twinkles softly in the sky]`
 `[frames: 113]`
 
 **11** `[keyframe: Octavia, a little girl of about 5 with curly brown pigtails and yellow bows in pink snowflake pajamas, kneels on the window seat beside {obi}, both looking out at the star]`
@@ -118,7 +118,7 @@ Sleep in heavenly peace.
 `[frames: 113]`
 
 **13** `[keyframe: same as shot 11]`
-`[motion: the little girl gives a big sleepy closed-mouth yawn behind her hand and rubs one eye, the puppy nuzzles her arm, slow gentle camera drift, snow falls outside, the glass shows no reflections]`
+`[motion: the little girl's eyelids grow heavy and she rests her head sleepily against the window frame with her mouth closed, the puppy snuggles against her arm, snow falls softly outside, slow gentle camera drift]`
 `[keyframe_of: 11]`
 `[frames: 113]`
 
@@ -131,7 +131,7 @@ Sleep in heavenly peace.
 `[frames: 113]`
 
 **16** `[keyframe: {farmer} at the bedroom door looking back at Octavia asleep]`
-`[motion: the grandfather smiles warmly at the sleeping girl and slowly dims the light, the room turns soft and blue with a warm glow from the hallway, the girl sleeps peacefully, mouths closed]`
+`[motion: the grandfather smiles warmly at the sleeping girl from the doorway, the lamp light glows softly and steadily, the girl and the puppy sleep peacefully, camera almost still]`
 `[frames: 113]`
 
 ### Verse 3 and the outro: the sleeping farm, ending on Octavia and Obi asleep
@@ -141,15 +141,15 @@ Sleep in heavenly peace.
 `[frames: 113]`
 
 **18** `[keyframe: the barn with the lantern on the fence post]`
-`[motion: the lantern on the fence post flickers softly, snow drifts down slowly through its golden glow, slow sideways camera drift past the fence, the barn has no face and its two roof vents stay still]`
+`[motion: the lantern on the fence post glows softly, small snowflakes drift down slowly through its golden glow, very slow sideways camera drift past the fence, the barn has no face and its two roof vents stay still]`
 `[frames: 113]`
 
 **19** `[keyframe: the big tree in the snowy yard at night]`
-`[motion: snow slowly slides off a branch of the tree in a soft puff, snowflakes drift down, stars twinkle, slow upward camera tilt toward the sky, no people, no animals]`
+`[motion: small snowflakes drift down slowly past the decorated tree, the tree and its ornaments stay exactly the same, the stars twinkle softly, camera almost still]`
 `[frames: 113]`
 
 **20** `[keyframe: the snowy hill at night with the moon and the bright star]`
-`[motion: very slow pan across the snowy hill toward the moon and the bright star, the star twinkles, a few snowflakes drift, soft clouds slowly pass the moon, no people]`
+`[motion: thin clouds drift very slowly past the moon, a few small snowflakes fall onto the empty snowy hill, the star twinkles softly, very slow pan toward the moon]`
 `[frames: 113]`
 
 **21** `[keyframe: all the farm animals asleep together in the straw]`
@@ -166,10 +166,10 @@ Sleep in heavenly peace.
 `[frames: 113]`
 
 **24** `[keyframe: close-up of Octavia and {obi} asleep, the barn and the star seen through the window]`
-`[motion: the girl and the puppy sleep peacefully with slow gentle breathing, the puppy's ear twitches once, the star twinkles through the window, snow drifts outside, very slow push in, eyes closed, mouths closed]`
+`[motion: the girl sleeps with her eyes shut and her mouth closed, the puppy sleeps curled up in a ball with his face tucked under his tail, very slow gentle breathing, the star twinkles through the window, snow drifts down outside, very slow push in]`
 `[frames: 113]`
 
 **25** `[keyframe: same as shot 24]`
-`[motion: the warm room light slowly dims to a soft blue moonlit glow, the girl and the puppy keep sleeping, the star through the window twinkles one last time, almost still, eyes closed, mouths closed]`
+`[motion: the warm room light slowly dims to a soft blue moonlit glow, the girl sleeps with her eyes shut and her mouth closed, the puppy sleeps curled up in a ball with his face tucked under his tail, very slow gentle breathing, camera almost still]`
 `[keyframe_of: 24]`
 `[frames: 113]`

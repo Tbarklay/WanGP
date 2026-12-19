@@ -19,7 +19,7 @@ obi_silent_night:09
 
 # the quiet farm at night
 obi_silent_night_sleep:09
-obi_silent_night_sleep:10
+# obi_silent_night_sleep:10   (dropped 12-19: every take turned the tree into a snow pile)
 obi_silent_night:18
 obi_silent_night_sleep:11
 obi_silent_night:20
@@ -37,6 +37,6 @@ obi_silent_night:17
 obi_silent_night_sleep:15
 obi_silent_night_sleep:16
 obi_silent_night:23
-obi_silent_night:24
+# obi_silent_night:24   (same clip as sleep 17 since 12-19)
 obi_silent_night:25
 obi_silent_night_sleep:17
