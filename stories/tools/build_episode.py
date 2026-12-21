@@ -43,6 +43,9 @@ def parse_ui(path):
     """Beat number -> the [ui: ...] overlay spec on its image line (see ui_overlay.py)."""
     return {int(n): spec.strip() for n, spec in UI.findall(open(path, encoding="utf-8").read())}
 KEY = re.compile(r"\{(\w+)\}")
+# optional tags in front of an image description: [image: indoor calm: ...]. indoor/outdoor pick the cast's
+# "setting_indoor"/"setting_outdoor" line (so a room never gets a street behind it); calm leaves out ACTING
+TAGS = re.compile(r"^((?:indoor|outdoor|calm)(?:\s+(?:indoor|outdoor|calm))*):\s*")
 
 
 def parse_beats(path):
@@ -57,11 +60,15 @@ def parse_beats(path):
 ACTING = ("Every character is caught in the middle of a clear action, with a strong readable emotion on their face "
           "that fits the moment (shock, fear, anger, joy, determination, tenderness), an expressive dynamic body pose "
           "and a cinematic camera angle. ")
+CALM = "The emotion is readable on the face and in the body language, quiet and natural, no fighting pose. "
 LAND_TERMS = {"land", "shore", "beach", "coast", "island", "rocks", "trees", "forest", "jungle", "plants", "flowers",
               "grass", "buildings", "houses", "room"}
 
 
 def image_task(cast, ep, no, image, seed_offset=0):
+    tagged = TAGS.match(image)
+    tags = tagged.group(1).split() if tagged else []
+    image = image[tagged.end():] if tagged else image
     keys = list(dict.fromkeys(KEY.findall(image)))
     unknown = [k for k in keys if k not in cast["characters"]]
     if unknown:
@@ -88,6 +95,10 @@ def image_task(cast, ep, no, image, seed_offset=0):
     if land:
         negative = [t for t in negative if t not in LAND_TERMS]
     setting = cast.get("setting_land", "") if land else cast.get("setting", "")
+    for tag in ("indoor", "outdoor"):
+        if tag in tags:
+            setting = cast.get("setting_" + tag, setting)
+    acting = CALM if "calm" in tags else ACTING
     task = {
         "negative_prompt": ", ".join(negative),
         "resolution": RESOLUTION,
@@ -103,7 +114,7 @@ def image_task(cast, ep, no, image, seed_offset=0):
     series = os.path.dirname(cast["_path"])
     task.update(
         model_type=EDIT_MODEL,
-        prompt=f"{style}. {scene}. {setting + '. ' if setting else ''}{ACTING}Draw a brand new scene: keep each referenced character's face, hair, "
+        prompt=f"{style}. {scene}. {setting + '. ' if setting else ''}{acting}Draw a brand new scene: keep each referenced character's face, hair, "
                "outfit and colors exactly as in their picture. Each character appears exactly once, in a natural "
                "pose that fits the action and the camera angle, not standing stiffly facing the viewer. Do not copy "
                "the plain backgrounds or poses of the reference pictures.",

@@ -16,48 +16,48 @@ manager), `{gangboss}` (a gang leader at the warehouse).
 
 ## Cold open
 
-**01** `[image: close-up of a small black-and-white security monitor mounted beside a steel front door, the grainy picture showing {jiah} alone in a dim apartment hallway, crying, hands pressed together, pleading, after Darkfall, night, warm lamp light in the room, no readable text]`
+**01** `[image: close-up of a small black-and-white security monitor mounted beside a steel front door, the grainy picture showing {jiah} alone in a dim apartment hallway, crying, hands pressed together, pleading, night, warm lamp light in the room, no readable text]`
 Day two of the Long Night. Minus sixteen degrees. Somebody is crying outside Han Seo-jun's door.
 
-**02** `[image: {jiah} in a cold dim apartment hallway at night, frost on the walls, tears running down her face, pressing one palm flat against a steel door, her camel coat pulled tight, breath steaming, heartbroken, after Darkfall, no daylight]`
+**02** `[image: {jiah} in a cold dim apartment hallway at night, frost on the walls, tears running down her face, pressing one palm flat against a steel door, her camel coat pulled tight, breath steaming, heartbroken, no daylight]`
 "Seo-jun, please. I made a mistake. I know that now. I'm so cold. Just let me in for one night."
 
-**03** `[image: {seojun_home} sitting on a stool facing his steel front door at night, calmly eating a steaming fish-shaped pastry from a paper bag, watching a small security monitor, completely unmoved, warm lamp light, after Darkfall, thermal curtains closed]`
+**03** `[image: indoor calm: {seojun_home} sitting on a wooden stool facing his closed steel front door, calmly eating a steaming golden fish-shaped pastry from a paper bag, eyes on the door, completely unmoved, warm lamp light, thick thermal curtains closed]`
 On the other side of the door, Seo-jun is eating a fish-shaped pastry. Still hot. He bought it two days ago.
 
 **04** `[image: close-up of the grainy black-and-white security monitor at night showing a dark stairwell door at the end of the hallway opening a crack, a tall man's shoulder and a crowbar visible in the gap, ominous, no readable text]`
 He's not watching her. He's watching the stairwell door at the end of the hall. It's been open a crack for the last ten minutes.
 
-**05** `[image: close-up of {seojun_home}'s face at night lit by the glow of the monitor, a cold knowing half-smile, chewing slowly, warm lamp light behind him, after Darkfall]`
+**05** `[image: indoor calm: close-up of {seojun_home}'s face, half lit by a pale gray glow from one side, a cold knowing closed-mouth half-smile, narrowed eyes, a half-eaten fish-shaped pastry in his hand, warm lamp light, thick thermal curtains closed]`
 Because in his first life, she cried exactly like this. And he opened the door. This time, he knows who's waiting behind it.
 
-**06** `[image: a frozen dark city at night seen from high above, black starry sky, a few fires burning between the towers, snow blowing, one warm golden window glowing high in an apartment tower, after Darkfall, no daylight anywhere]`
+**06** `[image: a frozen dark city at night seen from high above, black starry sky, a few fires burning between the towers, snow blowing, one warm golden window glowing high in an apartment tower, no daylight anywhere]`
 Two days earlier, the sun went out. And the city found out, one hour at a time, that it wasn't coming back.
 
 ## Day one
 
-**07** `[image: crowds of people in thick coats standing on a dark apartment rooftop at night, all staring at the eastern horizon, waiting, hugging themselves against the cold, breath steaming, black starry sky, after Darkfall, no daylight anywhere, lit only by phone screens and a few flashlights]`
+**07** `[image: outdoor: seen from behind and above, a crowd of about forty people in thick coats packed on a snowy apartment rooftop, all facing away from the viewer toward a completely black horizon, hugging themselves, breath steaming, a few holding small flashlights, waiting anxiously]`
 Day one. Seven forty in the morning. The time the sun should rise. Thousands of people climb onto rooftops across the city to watch for it.
 
 **08** `[image: same]`
 They wait. Ten minutes. Thirty. An hour. The sky stays black. The stars don't fade.
 
-**09** `[image: close-up of a woman on a dark rooftop at night with tears freezing on her cheeks, her hand over her mouth, a man beside her staring blankly at the black sky, despair, breath steaming, after Darkfall, no daylight]`
+**09** `[image: outdoor: close-up on a snowy rooftop of a middle-aged Korean woman in a thick scarf and brown padded coat, tears freezing on her cheeks, her gloved hand over her mouth, beside her an older man in a wool hat staring up at the black sky with hollow despair, breath steaming]`
 Somebody starts to cry. Then somebody else. There is no sunrise. There will never be a sunrise again.
 
-**10** `[image: {seojun_home} asleep in a warm bed at night under a thick duvet, peaceful, an electric heater glowing orange beside the bed, thick thermal curtains closed, after Darkfall, warm lamp light]`
+**10** `[image: indoor calm: {seojun_home} fast asleep on his side in bed, eyes closed, a thick gray duvet pulled up to his shoulders, his head on a pillow, a peaceful face, an electric heater glowing orange beside the bed, warm lamp light, thick thermal curtains closed]`
 Seo-jun doesn't go to the roof. He already knows how it ends. He sleeps until nine.
 
-**11** `[image: {seojun_home} in his warm kitchen at night taking a steaming pot of beef soup out of thin air in a burst of ice-blue sparkles, setting it on the counter, a small satisfied smile, thermal curtains closed, after Darkfall, warm lamp light]` `[ui: system | Day 1 of the Long Night | Outside -10°C | Inside +25°C]`
+**11** `[image: indoor calm: {seojun_home} in his warm kitchen lifting a steaming metal pot of beef soup with both hands out of a small swirl of ice-blue sparkles in the air, a small satisfied smile, warm lamp light, thick thermal curtains closed]` `[ui: system | Day 1 of the Long Night | Outside -10°C | Inside +25°C]`
 Breakfast is beef soup. He takes it out of his storage, still boiling. Outside, it's minus ten. Inside, it's twenty-five.
 
-**12** `[image: {seojun_home} at night sitting at his kitchen table eating soup, glancing at a small television showing a serious news anchor in a dim studio, his face grim, warm lamp light, no readable text on the screen, after Darkfall]`
+**12** `[image: indoor calm: close-up of {seojun_home} alone at his kitchen table, a spoon of soup halfway to his mouth, looking sideways with a grim frown at a small old television at the edge of the picture, its screen showing an old gray-haired news anchor in a heavy brown winter coat, warm lamp light, thick thermal curtains closed]`
 The news is still on. The anchor is wearing a coat in the studio. The government says the darkness is "a temporary phenomenon". Stay home. Stay calm. Conserve power.
 
 **13** `[image: same]`
 In his first life, Seo-jun believed that too. He spent day one standing in a supermarket queue with Ji-ah, for six hours, in the dark. They came home with two bags of instant noodles.
 
-**14** `[image: {seojun} in his first life at night standing in a huge freezing queue outside a dark supermarket, holding {jiah}'s hand, both shivering, hopeful, crowds pushing, flashlights, breath steaming, black starry sky, cold desaturated blue tones]`
+**14** `[image: outdoor: {seojun} and {jiah} squeezed together in a huge freezing queue outside a dark supermarket, holding hands tightly, shoulders pressed together, both shivering with hopeful smiles, a dense crowd of people in dark coats behind them, breath steaming, flashlights, cold desaturated blue-gray tones]`
 She held his hand the whole time. He remembers thinking it was the most romantic thing that had ever happened to him.
 
 **15** `[image: same]`
@@ -65,37 +65,37 @@ She was texting Tae-min with the other one.
 
 ## The lobby
 
-**16** `[image: a crowded apartment building lobby at night, dozens of worried residents in coats and blankets arguing and shouting at each other, flashlights, frost on the glass doors, black night outside the doors, dim emergency lights, after Darkfall]`
+**16** `[image: indoor: a crowded apartment building lobby, dozens of worried Korean residents of all ages in winter coats and blankets arguing with each other, an old man shaking his fist, a mother holding a child close, plain marble walls, dim emergency lights]`
 By noon, the residents of the building pack into the lobby. Nobody has called a meeting. Everybody just comes downstairs, because nobody wants to be alone.
 
-**17** `[image: {park} standing on a chair in a crowded lobby at night raising both hands, sweating, trying to calm angry residents who are shouting at him, dim emergency lights, after Darkfall]`
+**17** `[image: indoor: {park} standing on a chair above a crowd of angry residents in winter coats, both palms raised to calm them, an awkward desperate smile, sweat on his forehead, residents below him shouting and pointing, seen from behind the crowd, plain marble lobby walls, dim emergency lights]`
 The building manager, Mr. Park, climbs onto a chair. The power is fine, he says. The heating is fine. The water is fine. There's nothing to worry about.
 
-**18** `[image: close-up of {seojun} standing at the back of a crowded lobby at night with his arms crossed, watching the building manager with a cold, tired expression, dim emergency lights, after Darkfall]`
+**18** `[image: indoor calm: close-up of {seojun} leaning against a marble pillar at the back of a crowded lobby, arms crossed, a cold tired look in his eyes, blurred backs of residents in winter coats in front of him, dim emergency lights]`
 Seo-jun stands at the back and listens. Mr. Park is right, for three more days. On day four, the power goes out, and it never comes back.
 
-**19** `[image: {choi}, a nosy older woman in a padded purple coat, narrowing her eyes and pointing a finger at {seojun} across a crowded lobby at night, suspicious, other residents turning to look, dim emergency lights, after Darkfall]`
+**19** `[image: {choi}, a nosy older woman in a padded purple coat, narrowing her eyes and pointing a finger at {seojun} across a crowded lobby at night, suspicious, other residents turning to look, dim emergency lights]`
 Then Mrs. Choi from the twenty-fourth floor spots him. "You," she says. "Steel door. Generators. Curtains like a bank vault. You knew."
 
-**20** `[image: a crowded lobby at night, dozens of residents in coats all turning to stare at {seojun} at the back of the room, silence, suspicion on every face, dim emergency lights, after Darkfall]`
+**20** `[image: a crowded lobby at night, dozens of residents in coats all turning to stare at {seojun} at the back of the room, silence, suspicion on every face, dim emergency lights]`
 The whole lobby turns to look at him.
 
-**21** `[image: close-up of {seojun} at night in the crowded lobby giving a small calm shrug, his face unreadable, dim emergency lights, after Darkfall]`
+**21** `[image: indoor calm: waist-up shot of {seojun} giving a small calm shrug, both palms turned up a little, one eyebrow slightly raised, his face unreadable, blurred suspicious residents in winter coats behind him, plain marble lobby walls, dim emergency lights]`
 "I'm afraid of burglars," he says. Exactly what he told them two weeks ago. Nobody believes it now either. But nobody can prove anything.
 
-**22** `[image: {gaeun} in a crowded lobby at night holding up a small broken electric heater, asking the residents a question with a hopeful, embarrassed smile, people shaking their heads around her, dim emergency lights, after Darkfall]`
+**22** `[image: indoor calm: {gaeun} in a crowded lobby holding up a small broken electric space heater with both hands, asking with a hopeful embarrassed smile, around her residents in winter coats shake their heads and look away, plain marble walls, dim emergency lights]`
 And then a quiet voice near the elevators asks if anyone has a heater they could sell. A gas one. She'll pay double.
 
-**23** `[image: close-up of {gaeun} at night in the lobby lowering the broken heater, her hopeful smile fading, nobody answering her, lonely, dim emergency lights, after Darkfall]`
+**23** `[image: indoor calm: close-up of {gaeun} hugging a small broken electric space heater to her chest, looking down, her smile fading into loneliness, blurred backs of residents walking away from her, plain marble walls, dim emergency lights]`
 Seo Ga-eun. Twenty-three-oh-four. Holding the same broken heater she showed him in the elevator. She didn't buy the gas heater. Of course she didn't.
 
 **24** `[image: same]`
 Nobody answers her. Everyone who has a heater is keeping it.
 
-**25** `[image: {seojun} at night pressing the elevator button in the lobby, his back turned to the crowd, jaw tight, glancing once over his shoulder at {gaeun}, dim emergency lights, after Darkfall]`
+**25** `[image: {seojun} at night pressing the elevator button in the lobby, his back turned to the crowd, jaw tight, glancing once over his shoulder at {gaeun}, dim emergency lights]`
 Seo-jun has forty-two heaters in his storage. He presses the elevator button. Rule three. Nothing is free. Not for anyone.
 
-**26** `[image: close-up of {seojun} inside an elevator at night as the doors close, staring at the floor numbers, conflicted, the light above the door glowing, no readable text, after Darkfall]`
+**26** `[image: indoor calm: close-up of {seojun} alone inside a small closed metal elevator cabin, back against the brushed steel wall, looking up with a conflicted frown, jaw tight, one soft ceiling light, plain steel walls with no window and no panel]`
 He tells himself what he told himself two weeks ago. Trusting people is what got him killed. Nine days. She has nine days.
 
 **27** `[image: same]`
@@ -103,28 +103,28 @@ The elevator goes up. He doesn't press twenty-three.
 
 ## The calls
 
-**28** `[image: close-up of a smartphone face up on a wooden table at night, the screen lit up and buzzing, a heart symbol on the screen, a bowl of soup beside it, warm lamp light, no readable text, after Darkfall]`
+**28** `[image: indoor: close-up of a smartphone lying face up on a wooden table, vibrating, its screen showing only one big red heart on a plain dark background, a bowl of soup beside it, warm lamp light, thick thermal curtains closed]`
 That night, Ji-ah calls eleven times.
 
-**29** `[image: close-up of {seojun_home}'s thumb scrolling through a glowing smartphone at night, the screen showing blurry message bubbles, his face reflected faintly in the dark glass, expressionless, no readable text, after Darkfall]`
+**29** `[image: indoor calm: over-the-shoulder shot of {seojun_home} on his sofa scrolling a smartphone with his thumb, the screen a soft white blur, his face in profile cold and expressionless in its glow, warm lamp light, thick thermal curtains closed]`
 Then the messages start. Sorry. I miss you. It's so cold. Tae-min doesn't care about me like you did. Are you okay? I'm worried about you.
 
 **30** `[image: same]`
 He reads every one. They're very good. In his first life, she never had to write messages like these. She never had to try.
 
-**31** `[image: {jiah} and {taemin} in a freezing dark apartment at night, Ji-ah wrapped in a blanket typing a message on her glowing phone with a fake sad face, Tae-min leaning over her shoulder dictating, impatient, frost on the windows, breath steaming, lit only by a candle, after Darkfall]`
+**31** `[image: indoor: {jiah} sitting on a sofa wrapped in a gray blanket typing on a phone with a fake pitiful pout, {taemin} leaning over the back of the sofa and pointing at the phone with an impatient scowl, in a freezing dark apartment lit only by one candle, frost on the walls, breath steaming]`
 He can guess who's helping her write them.
 
-**32** `[image: {seojun_home} at night in his warm living room putting his phone face down on the table and pressing a button on a small black radio beside it, calm, warm lamp light, thermal curtains closed, after Darkfall]`
+**32** `[image: indoor calm: {seojun_home} sitting on his sofa, one hand laying a phone face down on the low table, the other hand turning the round knob of a small black portable radio, calm, warm lamp light, thick thermal curtains closed]`
 He doesn't answer. He switches on the radio instead. Phones will die on day twelve. Radios won't.
 
-**33** `[image: a dark frozen apartment block at night seen from the street, a few windows glowing with candles, a man on a balcony breaking a wooden chair to burn it in a metal bucket, sparks rising, after Darkfall: black starry sky, no daylight anywhere, lit only by headlights, streetlights, fires and lit windows]`
+**33** `[image: outdoor: a man in a padded coat on a snowy apartment balcony snapping a wooden chair over his knee to feed a fire in a metal bucket, sparks rising, desperate, dark apartment towers behind him with only a few candle-lit windows]`
 By the first midnight, people are burning furniture on their balconies. Chairs. Bookshelves. Wedding photos in wooden frames.
 
-**34** `[image: close-up of a small black radio on a table at night, its dial glowing amber, warm lamp light, a steaming mug beside it, no readable text, after Darkfall, thermal curtains closed, no daylight, warm lamp light]`
+**34** `[image: indoor: close-up of a small black portable radio on a wooden table, a round glowing amber dial with no numbers, a long antenna, a steaming mug beside it, warm lamp light, thick thermal curtains closed]`
 The radio says the army is "assessing the situation". The radio says help is coming. The radio says a lot of things on day one.
 
-**35** `[image: {seojun_home} at night lying awake in his warm bed with his arms behind his head, staring at the ceiling, listening, uneasy, the heater glowing orange, after Darkfall, thermal curtains closed, no daylight, warm lamp light]`
+**35** `[image: indoor calm: {seojun_home} lying awake on his back in bed under a gray duvet up to his chest, hands behind his head, staring at the ceiling, uneasy, listening, an electric heater glowing orange, warm lamp light, thick thermal curtains closed]`
 Seo-jun lies in bed and listens to the building. Doors slamming. Someone crying through the wall. A child asking when it will be morning.
 
 **36** `[image: same]`
@@ -132,80 +132,80 @@ He knows the answer. He doesn't sleep much the first night either.
 
 ## Day two
 
-**37** `[image: {seojun_home} at night standing at his big window with the thermal curtain pulled open a few centimeters, looking out at a huge shopping centre burning in the distance, orange flames against a black starry sky, smoke, the frozen city around it dark, his face lit orange, grim, after Darkfall]` `[ui: system | Day 2 of the Long Night | Outside -16°C | Inside +25°C]`
+**37** `[image: {seojun_home} at night standing at his big window with the thermal curtain pulled open a few centimeters, looking out at a huge shopping centre burning in the distance, orange flames against a black starry sky, smoke, the frozen city around it dark, his face lit orange, grim]` `[ui: system | Day 2 of the Long Night | Outside -16°C | Inside +25°C]`
 Day two. Minus sixteen. At ten in the morning, the big shopping centre by the river catches fire. Exactly on time.
 
-**38** `[image: a huge shopping centre burning at night, flames pouring out of shattered windows, crowds of looters running out with arms full of clothes and boxes, fire trucks unable to get through the frozen cars, black starry sky, after Darkfall]`
+**38** `[image: outdoor: a huge shopping centre burning, flames pouring out of its shattered windows, looters in winter coats running away through the snow with arms full of clothes and boxes, two red fire engines stuck behind a jam of frozen abandoned cars]`
 On his map, it's the first red cross. Looters lit fires inside to keep warm. The fire trucks can't get through the abandoned cars. By the afternoon, it's gone.
 
-**39** `[image: a long line of freezing people in coats and blankets waiting outside a school gymnasium at night, a hand-painted shelter sign with no readable letters, a soldier at the door shaking his head, people pleading, flashlights, breath steaming, black starry sky, after Darkfall]`
+**39** `[image: outdoor: a long line of freezing people in coats and blankets outside a school gymnasium, at the front a soldier in a winter parka stands in the doorway with both arms crossed in an X, a mother with a child pleading with him, breath steaming, flashlights]`
 The government opens shelters in schools and gyms. They're full in three hours. The people turned away walk home in the dark. Some of them don't make it home.
 
-**40** `[image: {gaeun} at night standing near the back of a long freezing line outside a school gymnasium, hugging herself in her navy padded coat, stamping her feet, hopeful, breath steaming, flashlights, after Darkfall: black starry sky, no daylight anywhere, lit only by headlights, streetlights, fires and lit windows]`
+**40** `[image: outdoor: {gaeun} in the middle of a long freezing queue, hugging herself and stamping her feet, craning her neck to look hopefully toward the front, people in blankets in front of her and behind her, breath steaming, flashlights]`
 Near the back of one of those lines, outside a school on the other side of the river, stands a woman in a navy coat.
 
-**41** `[image: {gaeun} at night at the door of a school gymnasium, a tired soldier in winter gear shaking his head and raising an apologetic hand, Ga-eun's face falling, people behind her groaning, after Darkfall: black starry sky, no daylight anywhere, lit only by headlights, streetlights, fires and lit windows]`
+**41** `[image: outdoor: {gaeun} at the door of a school gymnasium, her face falling in dismay, one hand half raised, in front of her a tired older soldier in a white winter camouflage parka holding up his palm to stop her with an apologetic look, a line of people in blankets behind her]`
 Ga-eun waits four hours. When she reaches the door, a soldier holds up his hand. Full. Try tomorrow. There won't be room tomorrow either.
 
-**42** `[image: {gaeun} at night walking home alone along a dark frozen river path, head down against the wind, snow swirling, a distant fire glowing across the water, lonely, after Darkfall: black starry sky, no daylight anywhere, lit only by headlights, streetlights, fires and lit windows]`
+**42** `[image: {gaeun} at night walking home alone along a dark frozen river path, head down against the wind, snow swirling, a distant fire glowing across the water, lonely, no daylight anywhere, lit only by headlights, streetlights, fires and lit windows]`
 She walks six kilometers home in the dark. The same distance Seo-jun walked for a box of fever medicine, in another life.
 
-**43** `[image: {gaeun} at night in a small dark convenience store, emptying her purse onto the counter, buying three thin candles from a grim shopkeeper with a flashlight, empty shelves behind them, after Darkfall: black starry sky, no daylight anywhere, lit only by headlights, streetlights, fires and lit windows]`
+**43** `[image: indoor calm: {gaeun} at the counter of a small dark convenience store, pouring coins and crumpled banknotes from her purse, three thin white candles in front of her, behind the counter a grim gray-haired shopkeeper in a parka holding a flashlight, bare empty shelves]`
 On the way, she finds one convenience store still open. The shelves are bare. She buys the last three candles with every won in her purse.
 
-**44** `[image: close-up of {gaeun} at night sitting on her bed in her dark apartment in her coat, lighting a single small candle with trembling fingers, her breath steaming over the flame, frost on the window, after Darkfall, night: freezing dark room, frost on the windows, breath steaming, lit only by candles and flashlights, no daylight]`
+**44** `[image: indoor calm: close-up of {gaeun} sitting on her bed in her navy coat, lighting one small candle with a match, fingers trembling, her sad eyes lit by the flame, in a freezing dark apartment lit only by one candle, frost on the walls, breath steaming]`
 At home, she lights one candle and saves the other two. Her apartment is already eight degrees. Her broken heater sits in the corner, where it's sat all winter.
 
-**45** `[image: {seojun_home} at night pouring hot coffee from a steaming pot in his warm kitchen, then pausing, the cup halfway to his lips, thoughtful, warm lamp light, after Darkfall]`
+**45** `[image: indoor calm: {seojun_home} standing in his warm kitchen with a steaming coffee mug halfway to his lips, paused, thoughtful, eyes far away, a coffee pot on the counter, warm lamp light, thick thermal curtains closed]`
 Seo-jun spends day two doing something nobody else in the city can do. He waits. He makes coffee. He reads. He checks the generators.
 
-**46** `[image: {seojun_home} at night kneeling on his balcony behind steel shutters beside two green diesel generators, checking a fuel gauge with a flashlight, focused, breath steaming in the cold balcony air, after Darkfall]`
+**46** `[image: indoor calm: {seojun_home} kneeling on a narrow enclosed balcony with closed steel shutters, beside two green diesel generators, shining a flashlight on a round gauge, focused, breath steaming]`
 Both generators are full. They'll stay full. Every morning he tops them up from the thirty thousand liters of diesel sitting in his storage, in a space where nothing ever evaporates.
 
-**47** `[image: close-up of {seojun_home} at night looking at a floating translucent ice-blue holographic panel in his warm living room, calm and focused, abstract glyphs, no readable text, after Darkfall]` `[ui: status | Han Seo-jun | Regressor · Skill: Frozen Storage | Storage used 3%]`
+**47** `[image: indoor calm: close-up of {seojun_home} in his living room looking at a floating translucent ice-blue holographic panel that is completely blank, calm and focused, blue light on his face, warm lamp light, thick thermal curtains closed]` `[ui: status | Han Seo-jun | Regressor · Skill: Frozen Storage | Storage used 3%]`
 Storage used: three percent. It hasn't changed. Nothing inside it ever changes.
 
 **48** `[image: same]`
 SYSTEM: Reminder. Stored items do not spoil, cool or age. You may stop checking on the soup.
 
-**49** `[image: close-up of {seojun_home} at night giving a short surprised huff of a laugh at the floating panel, almost a smile, warm lamp light, after Darkfall]`
+**49** `[image: indoor calm: close-up of {seojun_home} giving a short surprised huff of laughter, eyes crinkling, almost a smile, a blank ice-blue holographic panel glowing at the edge of the picture, warm lamp light, thick thermal curtains closed]`
 He almost laughs. It's the first joke anyone has made to him in two lives.
 
-**50** `[image: {seojun_home} at night spreading a city map across his kitchen table, marking it with a red pen, deep in thought, a mug of coffee beside it, the map covered in red crosses and circles with no readable writing, after Darkfall, thermal curtains closed, no daylight, warm lamp light]`
+**50** `[image: indoor calm: seen from above, {seojun_home} leaning over a paper city street map on his kitchen table, drawing a red cross on it with a red pen, deep in thought, a few red crosses and one blue circle on the map, a coffee mug, warm lamp light, thick thermal curtains closed]`
 Then he takes out the map again. Two red crosses have come true already. There are a lot more.
 
 **51** `[image: same]`
 Day four, the power. Day six, the hospital runs out of fuel. Day eleven, the bridge. And his building, the blue circle, day nineteen. That's when the gangs found it in his first life.
 
-**52** `[image: {seojun_home} at night on a short ladder in the hallway outside his own steel door, screwing a second small security camera into the ceiling corner facing the stairwell door, focused, the hallway dim and frosty, breath steaming, after Darkfall: no daylight anywhere, lit only by headlights, streetlights, fires and lit windows]`
+**52** `[image: indoor: {seojun_home} on a short stepladder in a cold dim apartment hallway with frost on plain concrete walls, reaching up with a screwdriver to fix a small white security camera into the ceiling corner, focused, a breath of steam]`
 But in his first life, nobody knew he had anything worth taking. So on day two, he adds a second camera. This one watches the stairwell.
 
-**53** `[image: {seojun_home} at night on his balcony behind steel shutters, pressing his palm against a stack of steel plates that appear out of ice-blue sparkles, bolting an extra steel plate over the shutters, determined, breath steaming, after Darkfall, no daylight, warm lamp light]`
+**53** `[image: indoor: {seojun_home} on a narrow enclosed balcony, tightening a big bolt with a wrench on a thick steel plate mounted over closed steel shutters, teeth gritted, determined, ice-blue sparkles fading around the plate, breath steaming]`
 And he bolts a second layer of steel over the balcony shutters. Twenty-four floors up, nobody should be able to reach them. He's learned not to trust "should".
 
 ## Tae-min's apartment
 
-**54** `[image: {taemin} at night in a freezing dark apartment furiously kicking a dead electric heater across the floor, {jiah} huddled on a sofa under two blankets flinching, frost on the windows, breath steaming, lit only by a candle, after Darkfall]`
+**54** `[image: indoor: {taemin} furiously kicking a small dead electric space heater across the floor, {jiah} huddled on a sofa under two blankets flinching away, in a freezing dark apartment lit only by one candle, frost on the walls, breath steaming]`
 Across the city, in a cold apartment with no heater, Tae-min kicks the dead electric heater across the room. The building's boiler broke this morning. It's minus four in the living room.
 
-**55** `[image: close-up of {jiah} at night under blankets in a freezing dark apartment, lips trembling, eyes narrowing as she thinks, a scheming look slowly replacing the fear, candlelight, breath steaming, after Darkfall]`
+**55** `[image: indoor calm: close-up of {jiah} wrapped in blankets up to her chin, her eyes narrowed to one side, a scheming look slowly replacing fear, candlelight on her face, in a freezing dark apartment lit only by one candle, frost on the walls, breath steaming]`
 Ji-ah stops shivering long enough to think. And she remembers the apartment she was thrown out of.
 
-**56** `[image: {jiah} at night grabbing {taemin}'s arm in a freezing dark apartment and talking fast, urgent and excited, Tae-min turning to listen with growing greed in his eyes, candlelight, breath steaming, after Darkfall]`
+**56** `[image: indoor: {jiah} gripping {taemin}'s arm with both hands and talking fast, excited and urgent, Tae-min turning to look at her with a greedy raised eyebrow, in a freezing dark apartment lit only by one candle, frost on the walls, breath steaming]`
 "He knew," she says. "He put in a steel door two weeks ago. Generators on the balcony. He bought heaters for every room. He was weird about it. He knew this was coming."
 
-**57** `[image: close-up of {taemin} at night in a freezing dark apartment, a slow greedy grin spreading across his face, candlelight flickering on it, breath steaming, after Darkfall]`
+**57** `[image: indoor calm: close-up of {taemin}, a slow greedy grin spreading across his face, eyes glinting, candlelight from below, in a freezing dark apartment lit only by one candle, frost on the walls, breath steaming]`
 Tae-min isn't interested in how he knew. He's interested in the generators.
 
-**58** `[image: {taemin} and {jiah} at night in a dark frozen parking garage, Tae-min cranking the ignition of an expensive sports car again and again, Ji-ah in the passenger seat hugging herself, frost on the windshield, breath steaming, headlights flickering, after Darkfall]`
+**58** `[image: indoor: inside a car seen through the windshield, {taemin} at the steering wheel turning the key with gritted teeth, {jiah} in the passenger seat hugging herself and shivering, frost on the edges of the glass, a dark concrete parking garage]`
 His car starts on the ninth try. The one he can't afford. It won't start at all tomorrow.
 
-**59** `[image: a single expensive sports car driving at night down a dark frozen city street full of abandoned cars, its headlights the only light, snow blowing, black starry sky, a fire glowing far away, after Darkfall]`
+**59** `[image: outdoor: seen from high above, a single red sports car driving down a dark snowy city street between rows of abandoned snow-covered cars, its headlights the only light, a fire glowing far away]`
 They drive across a city with no lights, past cars nobody will ever move again, toward the only warm window Ji-ah knows.
 
 ## The first knock
 
-**60** `[image: {seojun_home} at night on his warm sofa reading a book, looking up sharply as a buzzing sound comes from the small security monitor by the door, alert, warm lamp light, after Darkfall]`
+**60** `[image: indoor: {seojun_home} on his gray sofa with an open book in his hands, his head snapping up toward the door, alert, eyes sharp, warm lamp light, thick thermal curtains closed]`
 At nine at night, the monitor by his door buzzes. Somebody is in the hallway.
 
 **61** `[image: close-up of the grainy black-and-white security monitor at night showing {jiah} stepping out of the elevator alone into the dim hallway, smoothing her hair, wiping her eyes, preparing herself, no readable text]`
@@ -214,146 +214,146 @@ Ji-ah steps out of the elevator. Alone. She fixes her hair in the reflection of 
 **62** `[image: same]`
 Then she knocks.
 
-**63** `[image: {jiah} at night knocking softly on a steel door in a cold dim hallway, her face crumpling into tears, vulnerable, frost on the walls, breath steaming, after Darkfall]`
+**63** `[image: indoor: {jiah} knocking softly on a closed gray steel door, her face crumpling into tears, vulnerable, seen from the side, in a cold dim apartment hallway with frost on plain concrete walls, breath steaming]`
 Three soft knocks. And the tears come. Two seconds, again. He times it out of habit.
 
-**64** `[image: {jiah} at night leaning her forehead against the steel door in the dim hallway, sobbing, one hand holding up a small engagement ring between two fingers, pleading, breath steaming, after Darkfall]`
+**64** `[image: indoor calm: close-up of {jiah} sobbing with her forehead against a gray steel door, one hand holding up a small diamond ring between two fingers, pleading eyes looking up, in a cold dim apartment hallway with frost on plain concrete walls, breath steaming]`
 She tells him she's sorry. She tells him Tae-min was a mistake. She holds up her engagement ring to the little camera above the door. She never took it off, she says. Not once.
 
 **65** `[image: same]`
 He looks at it. In his first life, she sold that ring on day six for two cans of tuna. He watched her come home with them. He thanked her for being so resourceful.
 
-**66** `[image: {seojun_home} at night standing close to the inside of his steel door, one hand on the intercom button beside it, his face cold and calm, the monitor glowing beside him, warm lamp light, after Darkfall]`
+**66** `[image: indoor calm: {seojun_home} standing close to the inside of his closed steel door, one finger pressing a plain round button on a small wall intercom, his face cold and calm, in profile, warm lamp light, thick thermal curtains closed]`
 He presses the intercom. Ji-ah gasps with relief. She thinks she's won.
 
 **67** `[image: same]`
 "Tell Tae-min," he says, "to come out of the stairwell."
 
-**68** `[image: {jiah} at night in the dim hallway frozen mid-sob, her tears stopping instantly, her face going blank with shock, staring at the camera above the door, breath steaming, after Darkfall]`
+**68** `[image: indoor calm: close-up of {jiah} frozen mid-sob, tears still wet on her cheeks but her face suddenly blank with shock, wide eyes staring up at the viewer from below, in a cold dim apartment hallway with frost on plain concrete walls, breath steaming]`
 The crying stops. Just like that.
 
-**69** `[image: {taemin} at night stepping out of a stairwell door into the dim hallway holding a crowbar, scowling and annoyed, frost on his leather jacket, breath steaming, after Darkfall]`
+**69** `[image: indoor: {taemin} stepping out through an open stairwell door into the hallway, gripping a black iron crowbar in his fist at his side, an ugly annoyed scowl, mouth shut, in a cold dim apartment hallway with frost on plain concrete walls, breath steaming]`
 The stairwell door swings open, and Tae-min walks out, holding a crowbar. He doesn't bother pretending anymore.
 
-**70** `[image: {taemin} at night jamming a crowbar into the edge of a steel door frame in the dim hallway and heaving with all his strength, veins standing out on his neck, teeth gritted, {jiah} behind him watching hopefully, after Darkfall]`
+**70** `[image: indoor: {taemin} heaving with all his strength on a long straight iron pry bar jammed into the edge of a closed gray steel door, teeth gritted, neck straining, {jiah} a few steps behind him watching with clasped hopeful hands, in a cold dim apartment hallway with frost on plain concrete walls]`
 He jams the crowbar into the door frame and heaves. And heaves.
 
-**71** `[image: close-up of a heavy steel door frame at night, a crowbar tip scraping uselessly against thick steel plate, not a dent, sparks, dim hallway light, after Darkfall]`
+**71** `[image: indoor: extreme close-up of the flat tip of a black iron pry bar scraping against a thick smooth gray steel door frame with big round bolts, a few orange sparks, the steel perfectly undamaged, plain concrete wall, no people]`
 The door frame is plated steel, bolted into the concrete. Seo-jun paid extra for that. The crowbar doesn't even leave a scratch.
 
-**72** `[image: {taemin} at night in the dim hallway kicking the steel door hard, his face twisting in pain as his foot hits the steel, hopping backward, {jiah} flinching, comedic, after Darkfall]`
+**72** `[image: indoor: {taemin} hopping on one leg and clutching his foot in a black leather shoe with both hands, his face twisted in comic pain, in front of a closed gray steel door, {jiah} behind him flinching, in a cold dim apartment hallway with frost on plain concrete walls]`
 So Tae-min kicks it. In leather dress shoes. Against a steel security door.
 
 **73** `[image: same]`
 It sounds like it hurt.
 
-**74** `[image: close-up of {seojun_home} at night watching the security monitor and taking a calm bite of a fish-shaped pastry, one eyebrow raised, faintly amused, warm lamp light, after Darkfall]`
+**74** `[image: indoor calm: close-up of {seojun_home} taking a calm bite of a golden fish-shaped pastry, one eyebrow raised, faintly amused, looking to the side, warm lamp light, thick thermal curtains closed]`
 Inside, Seo-jun finishes his pastry.
 
 ## The hallway
 
-**75** `[image: {jiah} at night in a cold hallway turning away from the steel door and shouting toward the other apartment doors, furious, her face red, hands cupped to her mouth, breath steaming, after Darkfall]`
+**75** `[image: indoor: {jiah} in the middle of a cold dim apartment hallway with frost on plain concrete walls, hands cupped around her mouth, shouting furiously down the hallway, face red with rage, rows of closed apartment doors on both sides, breath steaming]`
 And then Ji-ah does the one thing he didn't plan for. She turns around, and she screams it to the whole floor.
 
 **76** `[image: same]`
 "He has heaters in there! A generator! Food! He's been hoarding for weeks! He knew this was coming and he didn't tell anyone!"
 
-**77** `[image: apartment doors opening one after another along a cold dim hallway at night, frightened, hungry neighbours in coats and blankets peering out, flashlights, breath steaming, suspicion growing, after Darkfall]`
+**77** `[image: indoor: a long row of apartment doors opening one after another along a cold dim apartment hallway with frost on plain concrete walls, frightened Korean neighbours in padded coats and blankets peering out, an old man, a young mother, a student, flashlights in their hands, suspicion on their faces]`
 One by one, the doors on the twenty-fourth floor open.
 
-**78** `[image: a group of cold, hungry neighbours in coats and blankets standing in a dim hallway at night, all staring at Seo-jun's steel door, their faces hard and hungry, flashlights, breath steaming, frost on the walls, after Darkfall]`
+**78** `[image: indoor: about ten cold hungry Korean neighbours of different ages in padded coats and blankets standing shoulder to shoulder and stepping forward in a cold dim apartment hallway with frost on plain concrete walls, all glaring at one closed gray steel door on the left, faces hard and hungry, fists clenched, flashlight beams on the steel]`
 Cold people. Hungry people. People whose heaters run on the same power that's going to die in two days. And they're all looking at his door.
 
-**79** `[image: close-up of {seojun_home} at night looking at the monitor, his face going very still and serious, realizing the danger, warm lamp light, after Darkfall]`
+**79** `[image: indoor calm: close-up of {seojun_home}, his face going very still and serious, eyes widening slightly with realization, a pale gray glow on one side of his face, warm lamp light, thick thermal curtains closed]`
 Rule two. Nobody sees what's inside. Ji-ah just told twelve families anyway.
 
 **80** `[image: same]`
 In his first life, he learned how fast neighbours stop being neighbours. Day nineteen. He has a feeling it just got earlier.
 
-**81** `[image: {seojun_home} at night leaning close to the intercom beside his steel door, speaking calmly and clearly, his face cold, warm lamp light, after Darkfall]`
+**81** `[image: indoor calm: close-up of {seojun_home} leaning toward a small plain wall intercom beside his closed steel door, speaking calmly, his face cold, warm lamp light, thick thermal curtains closed]`
 He presses the intercom again. He doesn't argue. He doesn't deny anything. He just tells them the truth.
 
 **82** `[image: same]`
 "That's my ex-fiancée. Two weeks ago, I found out she'd been sleeping with that man for months. I threw her out, and she moved in with him. Ask her why she's here tonight, and not at his place."
 
-**83** `[image: the group of neighbours at night in the dim hallway slowly turning to look at {jiah} and {taemin}, their faces shifting from suspicion to disgust, Ji-ah stepping back, flustered, Tae-min limping, breath steaming, after Darkfall]`
+**83** `[image: indoor: {taemin} and {jiah} trapped with their backs against a closed gray steel door, Ji-ah's eyes wide with panic, mouth open, hands raised in defence, Tae-min cornered and embarrassed, a black iron crowbar hanging from his hand, facing them a group of angry middle-aged and elderly Korean adults in padded coats and blankets glaring with disgust, in a cold dim apartment hallway with frost on plain concrete walls]`
 Twelve families turn around and look at Ji-ah. And at the man beside her, holding a crowbar, standing on one foot.
 
-**84** `[image: {choi} at night in a padded purple coat stepping out of her door and waving a mop at {jiah} and {taemin} like a weapon, furious, chasing them toward the elevator, other neighbours jeering, comedic, dim hallway, breath steaming, after Darkfall]`
+**84** `[image: indoor: {choi} chasing {taemin} and {jiah} down the hallway, Mrs. Choi on the left behind them with a wet string mop raised over her head, shouting furiously, Tae-min and Ji-ah on the right running away from her toward the viewer in terror, looking back over their shoulders, arms covering their heads, comedic, in a cold dim apartment hallway with frost on plain concrete walls]`
 It's Mrs. Choi who chases them out. With a mop. She has opinions about cheating, it turns out. Very loud ones.
 
-**85** `[image: {jiah} and {taemin} at night retreating into an elevator, Ji-ah glaring back at the steel door with pure hatred, Tae-min clutching his foot, the doors closing on them, dim hallway light, after Darkfall]`
+**85** `[image: indoor calm: close-up of {jiah} standing alone inside a small steel elevator, seen from the hallway through the narrow gap between two closing steel doors, glaring straight out with pure cold hatred, eyebrows drawn down, lips pressed tight, dried tears on her cheeks, plain steel walls]`
 The elevator doors close on Ji-ah's face. She doesn't look sad anymore. She looks like she did on day thirty-one.
 
-**86** `[image: {choi} at night standing alone in the dim hallway in her padded purple coat, mop in hand, slowly turning to stare up at the little camera above Seo-jun's steel door, suspicious and thoughtful, breath steaming, after Darkfall]`
+**86** `[image: indoor calm: {choi} standing alone with a mop in one hand, her head tilted back, squinting up at a small white security camera above a closed gray steel door, suspicious and thoughtful, in a cold dim apartment hallway with frost on plain concrete walls]`
 The neighbours go back inside. All except Mrs. Choi. She stands in the hallway for a long time, looking up at his camera.
 
 **87** `[image: same]`
 "Is it true?" she asks it, quietly. "Do you really have heat in there?"
 
-**88** `[image: close-up of {seojun_home} at night standing silently by the door with his hand hovering over the intercom button, not pressing it, conflicted, warm lamp light, after Darkfall]`
+**88** `[image: indoor calm: {seojun_home} standing by his closed steel door, one hand hovering just in front of a small plain wall intercom without touching it, his eyes lowered, conflicted, warm lamp light, thick thermal curtains closed]`
 He doesn't answer. After a while, she goes home.
 
-**89** `[image: {seojun_home} at night sitting alone on his warm sofa in the dark living room, elbows on his knees, staring at the steel door, the heater glowing, tense and thoughtful, after Darkfall]`
+**89** `[image: indoor calm: {seojun_home} sitting alone on his gray sofa in a dim living room, elbows on his knees, hands clasped, staring at a closed steel door across the room, tense, an electric heater glowing orange, thick thermal curtains closed]`
 He sits up for a long time after that. Ji-ah wanted in. Now she wants revenge. And she knows exactly where he lives.
 
 ## Day three
 
-**90** `[image: a dark frozen city street at night, rows of abandoned cars covered in thick ice, a man in a parka desperately cranking a dead car engine, nothing happening, frost on everything, black starry sky, breath steaming, after Darkfall]` `[ui: system | Day 3 of the Long Night | Outside -22°C | Inside +25°C]`
+**90** `[image: outdoor: a man in a parka leaning into the open hood of an ice-covered car, slamming his fist on it in frustration, rows of abandoned cars buried in thick ice along a dark street, breath steaming, one small flashlight]` `[ui: system | Day 3 of the Long Night | Outside -22°C | Inside +25°C]`
 Day three. Minus twenty-two. The car batteries die. The diesel turns to gel in the fuel lines. Across the city, nobody's car will start.
 
-**91** `[image: a dark frozen city street at night, people in thick coats pulling sleds and shopping carts loaded with boxes and blankets through the snow, a burning trash can, armed men in dark jackets watching them from a corner, tense, black starry sky, after Darkfall]`
+**91** `[image: outdoor: people in thick coats pulling sleds and shopping carts loaded with blankets and boxes through deep snow on a dark street, heads down and frightened, three armed men in black jackets watching them from beside a burning barrel]`
 Without cars, the city shrinks. Everyone walks. And the men with weapons start deciding who walks where.
 
-**92** `[image: a gang of rough men in dark padded jackets and balaclavas at night cutting a chain on the gates of a huge warehouse with bolt cutters, flashlights and baseball bats, breath steaming, black starry sky, after Darkfall]`
+**92** `[image: outdoor: a gang of six rough men in black padded jackets and balaclavas at the tall steel gates of a huge dark warehouse, one of them cutting a thick chain with bolt cutters, others holding baseball bats and flashlights, eager, breath steaming]`
 By day three, the gangs are taking the warehouses. In Seo-jun's first life, the biggest crew in the east of the city hit Sunwoo Wholesale on the night of day three. Tonight.
 
-**93** `[image: {gangboss} at night striding into a huge dark warehouse at the head of his gang, swinging a flashlight, a hungry triumphant grin, his men behind him with bats and empty sacks, breath steaming, after Darkfall]`
+**93** `[image: indoor: {gangboss} striding through the wide open doors of a dark warehouse at the head of a gang of men in black jackets with bats and empty sacks, sweeping a big flashlight in front of him, a hungry confident smile, low angle, breath steaming]`
 Their leader is a big man called Ma Dong-gu. He used to run debt collection for loan sharks. Two hundred thousand square meters of food. Tonight, he thinks, he becomes the richest man in the city.
 
-**94** `[image: the inside of an enormous dark warehouse at night, endless bare steel racks completely empty, not a single box or pallet, flashlight beams sweeping across nothing, a gang of men frozen in shock at the entrance, breath steaming, after Darkfall]`
+**94** `[image: indoor calm: wide shot of the inside of an enormous dark abandoned warehouse, tall bare steel racks standing in long rows, every shelf completely bare and empty from floor to ceiling, bare clean concrete floor, thin flashlight beams crossing the darkness, far away in the entrance the tiny black silhouettes of a few men]`
 Then the flashlights sweep across the racks.
 
 **95** `[image: same]`
 Nothing. Not a pallet. Not a box. Not a single grain of rice.
 
-**96** `[image: close-up of {gangboss} at night in the empty dark warehouse, his grin collapsing into stunned disbelief, flashlight shaking in his hand, breath steaming, after Darkfall]`
+**96** `[image: indoor calm: close-up of {gangboss} holding a flashlight in a dark warehouse, his mouth slightly open in stunned disbelief, brows drawn together, bare empty steel racks behind him, breath steaming]`
 Ma Dong-gu walks every aisle himself. All of them. It takes him an hour. When he comes back, he isn't grinning anymore.
 
-**97** `[image: {gangboss} at night in a dark warehouse office grabbing {manager} by the collar of his orange safety vest and lifting him against a wall, furious, Mr. Gong terrified, his glasses crooked, flashlights, breath steaming, after Darkfall]`
+**97** `[image: indoor: {manager} pinned against a plain office wall and lifted onto his toes, terrified, eyes wide, glasses crooked, both hands empty and clutching at a huge man's forearm, the thick arm in a black padded parka sleeve and a heavy tan leather work glove reaching in from the left edge of the picture and gripping the front of his orange vest, dark plain office, flashlight beam, breath steaming]`
 They find the manager, Mr. Gong, hiding in the office. He came in to sleep there because his apartment is colder than the warehouse.
 
 **98** `[image: same]`
 "Where is it?" Ma Dong-gu says. "Who took it?"
 
-**99** `[image: close-up of {manager} at night pressed against a wall, sweating and trembling, pointing with a shaking finger at a clipboard on an empty desk, flashlight beams, terrified, after Darkfall]`
+**99** `[image: indoor: {manager} pressed back against a plain office wall, sweating and trembling with fear, pointing with a shaking finger at a brown clipboard lying on an empty desk, flashlight beam on him, dark plain office]`
 Mr. Gong doesn't know. He swears he doesn't know. On Day minus one, it was all here. On day zero, nobody came in. But the last man on shift, the night supervisor, left the inventory sheet.
 
-**100** `[image: close-up of {gangboss}'s thick hand at night holding up a clipboard with a sheet of paper covered in illegible scribbles and a signature, lit by a flashlight beam, the paper not readable, after Darkfall]`
+**100** `[image: indoor calm: close-up of a thick hand in a heavy black work glove holding a brown clipboard with one sheet of paper covered in small wavy pen squiggles and one big looping scribble at the bottom, lit by a flashlight beam, dark background, no face]`
 Ma Dong-gu reads it by flashlight. One line. "All stock accounted for." And a signature.
 
-**101** `[image: close-up of {gangboss} at night in the dark warehouse office slowly folding the sheet of paper and putting it inside his jacket, a cold dangerous calm on his face, flashlight beam across his eyes, after Darkfall]`
+**101** `[image: indoor calm: waist-up shot of {gangboss} slipping a small folded sheet of white paper inside his black parka, a cold dangerous calm on his face, eyes hard, a flashlight beam from below, dark plain office]`
 He folds it up and puts it in his pocket. "Han Seo-jun," he says. "Find out where he lives."
 
-**102** `[image: {seojun_home} at night in his warm kitchen cooking eggs in a pan, peaceful, unaware, steam rising, warm lamp light, thermal curtains closed, after Darkfall]`
+**102** `[image: indoor calm: {seojun_home} in his warm kitchen frying two eggs in a pan, relaxed and peaceful, steam rising, warm lamp light, thick thermal curtains closed]`
 Twenty kilometers away, Han Seo-jun is frying eggs. He doesn't know any of this yet.
 
 **103** `[image: same]`
 In his first life, the gang burned the warehouse fighting over the food. In this life, there's nothing left to fight over. So they're going to fight over the man who took it.
 
-**104** `[image: {taemin} at night limping along a dark frozen street in his leather jacket, hugging himself, furious, breath steaming, abandoned cars around him, after Darkfall: black starry sky, no daylight anywhere, lit only by headlights, streetlights, fires and lit windows]`
+**104** `[image: outdoor: {taemin} limping along a dark snowy street between ice-covered abandoned cars, hugging himself, furious scowl, breath steaming, one far streetlight]`
 On the other side of the city, Tae-min is walking home. His car wouldn't start this morning. His foot still hurts.
 
-**105** `[image: a gang of rough men in dark padded jackets at night carrying boxes out of a smashed convenience store, laughing, one of them swinging a baseball bat, a burning trash can lighting their faces, {gangboss} directing them, after Darkfall: black starry sky, no daylight anywhere, lit only by headlights, streetlights, fires and lit windows]`
+**105** `[image: outdoor: {gangboss} standing with folded arms and a calm hard stare in front of a smashed dark shop, pointing his men, a gang in black jackets carrying boxes out through the broken window and laughing, a burning barrel lighting them, snow]`
 On the corner, a crew is emptying a convenience store. Nobody stops them. There's no one left to stop them. A huge man with a shaved head gives the orders.
 
-**106** `[image: close-up of {taemin} at night hiding behind an ice-covered car, watching the gang with wide hungry eyes, envy and ambition on his face, firelight flickering, breath steaming, after Darkfall: black starry sky, no daylight anywhere, lit only by headlights, streetlights, fires and lit windows]`
+**106** `[image: outdoor: close-up of {taemin} crouching behind an ice-covered car, peering over its hood with wide hungry eyes, envy and ambition on his face, orange firelight flickering on him, breath steaming]`
 Tae-min watches them carry out boxes of food like they own the city. And for the first time since the sun went out, he stops feeling cold.
 
 **107** `[image: same]`
 In his first life, Seo-jun never knew how Tae-min ended up running with a gang by day ten. Now he would. It started on a street corner, on day three, with a sore foot and a grudge.
 
-**108** `[image: {jiah} at night in a freezing dark apartment sitting by a candle, slowly writing an address on the back of a receipt, a cold calculating look, frost on the window, breath steaming, after Darkfall, night: freezing dark room, frost on the windows, breath steaming, lit only by candles and flashlights, no daylight]`
+**108** `[image: indoor calm: {jiah} sitting at a small table by a single candle, writing on a small scrap of paper with a pen, her head bent, a cold calculating look, the paper turned away from the viewer, in a freezing dark apartment lit only by one candle, frost on the walls, breath steaming]`
 And back in the cold apartment, Ji-ah is writing something down. A building. A floor. A door number. Just in case it's ever worth something.
 
 **109** `[image: same]`
@@ -361,25 +361,25 @@ Two people in this city now want Han Seo-jun. They haven't met yet. They will.
 
 ## The sound in the floor
 
-**110** `[image: close-up of {seojun_home} at night freezing in place in his warm kitchen, the frying pan in his hand, head tilted, listening to a sound below him, alert, warm lamp light, after Darkfall]`
+**110** `[image: indoor calm: {seojun_home} standing frozen in his warm kitchen with a frying pan in his hand, head tilted down toward the floor, eyes wide and alert, listening, warm lamp light, thick thermal curtains closed]`
 At eleven that night, he hears it. A crack, somewhere under his feet. Like a gunshot through concrete.
 
 **111** `[image: same]`
 Then a hiss. Then running water, where there shouldn't be any.
 
-**112** `[image: a cutaway view at night of a water pipe inside a concrete wall between two apartment floors bursting open, ice crystals and water spraying out, frost around it, dark, dramatic, no people, after Darkfall]`
+**112** `[image: indoor: extreme close-up of a thick old metal water pipe inside a dark concrete wall cavity, cracked open along its side, a hard jet of water spraying out, ice crystals and frost all over the pipe, dramatic flashlight, no people]`
 Pipes burst in the first week. He knows that. He drained his own pipes on day zero and filled his tanks. But the building's main pipe runs inside the wall. Between the twenty-fourth floor and the twenty-third.
 
-**113** `[image: a dark freezing apartment at night, water pouring from a cracked ceiling onto the floor, a lamp flickering, puddles spreading and already icing over at the edges, frost on the windows, breath steaming, nobody in the room, after Darkfall]`
+**113** `[image: indoor: a small dark freezing bedroom with a bed and a wardrobe, water pouring down from a long crack in the ceiling onto the carpet and the bed, puddles icing over at the edges, icicles, one flashlight lying on the floor, nobody in the room]`
 And it's pouring into the apartment below him. Twenty-three-oh-four.
 
-**114** `[image: {gaeun} at night in her dark freezing apartment in her navy padded coat, frantically placing pots and buckets under water pouring from the ceiling, soaked and shivering, her hair wet, panicking, lit by a flashlight, breath steaming, after Darkfall]`
+**114** `[image: indoor: {gaeun_wet} on her knees on a flooded dark living room floor, frantically pushing a blue plastic bucket under a stream of water pouring from a crack in the ceiling, more overflowing plastic buckets and a mixing bowl around her, panic on her face, a flashlight lying on the floor lighting the scene, breath steaming]`
 Down there, Ga-eun is running with pots and buckets. There aren't enough. The water is everywhere. Her carpet. Her bed. Her clothes.
 
-**115** `[image: close-up of {gaeun} at night kneeling in icy water on her apartment floor, holding a soaked blanket, staring at it, her breath steaming, wet hair stuck to her cheeks, lips turning blue, despair, lit by a flashlight, after Darkfall]`
+**115** `[image: indoor calm: close-up of {gaeun_wet} kneeling in icy water on her dark apartment floor, holding up a soaked dripping blanket and staring at it, eyes full of despair, breath steaming, lit by a flashlight]`
 At minus twenty-two, wet is worse than cold. Wet is how people die.
 
-**116** `[image: {seojun_home} at night standing in the middle of his warm living room staring down at the floor, fists clenched, a war going on in his face, the heater glowing, after Darkfall]`
+**116** `[image: indoor calm: {seojun_home} standing in the middle of his warm living room, fists clenched at his sides, staring down at the wooden floor, jaw tight, torn, an electric heater glowing orange, warm lamp light, thick thermal curtains closed]`
 Seo-jun stands in his warm living room and stares at the floor. In his first life, he never heard this. He wasn't home. He was out in the cold, scavenging, while Ji-ah sat under his blankets.
 
 **117** `[image: same]`
@@ -387,38 +387,38 @@ He never knew that this was how it started for her. A burst pipe on day three. S
 
 ## The second knock
 
-**118** `[image: {seojun_home} at night turning sharply toward his steel front door as the small security monitor beside it lights up and buzzes, tense, warm lamp light, after Darkfall]`
+**118** `[image: indoor: {seojun_home} turning sharply toward his closed steel front door, eyes wide and tense, a pale gray glow from a small wall monitor beside the door, warm lamp light, thick thermal curtains closed]`
 Twenty minutes later, the monitor by the door buzzes again.
 
 **119** `[image: his hand at night reaching for the security monitor, the grainy black-and-white screen showing a figure in a hooded coat standing in the dim hallway holding a bucket, no readable text, warm lamp light]`
 He expects Ji-ah. Or Tae-min, with a bigger crowbar. Or Mrs. Choi.
 
-**120** `[image: {gaeun} at night standing in a cold dim hallway in front of a steel door, soaking wet, her navy coat dripping, holding a bucket and an old wrench, shivering hard, embarrassed and frightened, frost on the walls, breath steaming, after Darkfall]`
+**120** `[image: indoor calm: {gaeun_wet} standing in front of a closed gray steel door, a metal bucket in one hand and a rusty wrench in the other, coat dripping onto the floor, shivering hard, frightened and embarrassed, in a cold dim apartment hallway with frost on plain concrete walls, breath steaming]`
 It's Ga-eun. Soaked to the skin. Holding a bucket in one hand and a rusty wrench in the other.
 
-**121** `[image: close-up of {gaeun} at night in the dim hallway knocking timidly on the steel door, her teeth chattering, wet hair frozen into strands, polite and apologetic even now, lips blue, breath steaming, after Darkfall]`
+**121** `[image: indoor calm: close-up of {gaeun_wet} knocking timidly with one knuckle on a gray steel door, teeth chattering, wet strands of hair stiff with frost, polite and apologetic, in a cold dim apartment hallway with frost on plain concrete walls, breath steaming]`
 She knocks. Politely. Of course she knocks politely.
 
 **122** `[image: same]`
 "I'm so sorry to bother you," she says, through chattering teeth. "Water is coming through my ceiling. I think it might be from your apartment. I'm sorry. I didn't know who else to ask."
 
-**123** `[image: close-up of {seojun_home} at night staring at the monitor, his face torn between ice-cold control and something breaking underneath, warm lamp light on one side of his face, after Darkfall]`
+**123** `[image: indoor calm: extreme close-up of {seojun_home}'s face, half in warm lamp light and half in cold gray light, brows drawn, eyes torn between ice-cold control and pain]`
 It's not his pipe. It's the building's. There's nothing he can fix from in here. He could just tell her that, through the intercom. One sentence. Then she'd go back downstairs.
 
 **124** `[image: same]`
 To a flooded apartment. With no heater. At minus twenty-two. Six days early is still early enough.
 
-**125** `[image: close-up of a small sheet of paper taped to the inside of a steel door with three short lines of tiny wavy pen squiggles, warm lamp light, dark night, the squiggles not readable, no letters, no numbers, after Darkfall]`
+**125** `[image: indoor: close-up of a small sheet of white paper taped to the inside of a gray steel door, on it only three short wavy pen lines, soft warm lamp light, the plain steel door fills the whole background, no people]`
 He looks at the paper taped to his door. Rule one. Never open this door at night.
 
 **126** `[image: same]`
 But the sun went out three days ago. It's always night now. Rule one doesn't mean what it used to.
 
-**127** `[image: {gaeun} at night in the cold hallway slowly lowering her hand from the door, giving a small sad bow toward the camera, turning to leave, shivering, wet, alone, breath steaming, after Darkfall]`
+**127** `[image: indoor calm: {gaeun_wet} bowing her head sadly in front of a closed gray steel door, turning to leave, shoulders hunched, wet and alone, long shadow, in a cold dim apartment hallway with frost on plain concrete walls, breath steaming]`
 Nobody answers. She waits. She bows to the camera, the way she bowed to him in the elevator. And she turns to go.
 
-**128** `[image: close-up of {seojun_home}'s hand at night gripping the handle of the heavy steel door, his knuckles white, the deadbolts above it, warm lamp light, after Darkfall]`
+**128** `[image: indoor calm: extreme close-up of a man's bare hand gripping the handle of a heavy gray steel door, knuckles white, big sliding deadbolts above it, warm lamp light, no face]`
 And Han Seo-jun, who promised himself with a knife in his side that he'd never open that door again, puts his hand on the handle.
 
-**129** `[image: title card style image at night of a frozen dark apartment tower under a black starry sky, two windows glowing on neighbouring floors, one warm gold and one cold flickering blue, snow falling, ominous and beautiful, after Darkfall]`
+**129** `[image: outdoor: one tall dark frozen apartment tower rising into a black starry sky, all its windows dark except two, one above the other near the top: the upper window glowing warm gold, the lower window a cold faint blue, snow falling, ominous and beautiful]`
 Next time on The Sun Went Out: The Downstairs Neighbour.
