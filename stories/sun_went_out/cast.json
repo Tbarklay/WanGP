@@ -46,6 +46,15 @@
     "seojun_home": {
       "ref": "refs/seojun_home_one.png",
       "desc": "Han Seo-jun at home, a 27-year-old Korean man with short black hair swept back at the sides, sharp tired dark eyes, a lean strong build, a plain white crew-neck t-shirt, plain black pants, gray house slippers and a black wristwatch"
+    },
+    "choi": {
+      "desc": "Mrs. Choi, a short sharp-eyed Korean woman in her sixties with a tight gray perm, reading glasses on a chain, a padded purple long coat over a flowered blouse, and fur-lined slippers"
+    },
+    "park": {
+      "desc": "Mr. Park, the building manager, a nervous thin Korean man in his fifties with thinning hair combed over, a navy uniform jacket with a name tag, a ring of keys on his belt"
+    },
+    "gangboss": {
+      "desc": "Ma Dong-gu, a huge broad-shouldered Korean gang leader about 40 with a shaved head, a thick neck, small hard eyes, a black padded parka over a gray tracksuit, a gold chain and heavy work gloves"
     }
   }
 }
