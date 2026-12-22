@@ -344,6 +344,12 @@ def main():
         check_script(args.script)   # warnings only; rendering goes ahead
 
     name = os.path.splitext(os.path.basename(args.script))[0]
+    if args.mode == "song" and args.seconds and not SHOT.search(open(args.script, encoding="utf-8").read()):
+        # audio first (obi_shorts/CLAUDE.md): a list may have only its Music and Lyrics before the shots are written
+        write(name + ("_inst" if args.instrumental else "_song"),
+              song_tasks(args.script, name, args.seconds, args.takes, ord(args.first_take) - ord("a"), args.song_model,
+                         args.timbre, args.instrumental), name)
+        return
     shots = parse_shots(args.script)
     negative = re.search(r"^## Negative\s*\n(.*?)(?=^## |\Z)", open(args.script, encoding="utf-8").read(), re.M | re.S)
     if negative:
