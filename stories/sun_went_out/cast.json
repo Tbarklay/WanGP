@@ -1,8 +1,8 @@
 {
-  "style": "Bright, clean modern anime key art like a hit manhwa recap thumbnail: crisp confident linework, smooth cel shading, vivid saturated colors, sharp expressive eyes, detailed hair drawn exactly as each character's design describes, detailed faces and clothing, detailed modern city backgrounds, cinematic lighting, 16:9 widescreen",
-  "style_scene": "Bright, clean modern anime background art like a hit manhwa recap: crisp linework, smooth cel shading, vivid saturated colors, detailed modern city environment, cinematic lighting, 16:9 widescreen",
+  "style": "Bright, clean modern anime key art like a hit manhwa recap thumbnail: crisp confident linework, smooth cel shading, vivid saturated colors, sharp expressive eyes, detailed hair drawn exactly as each character's design describes, detailed faces and clothing, detailed backgrounds, cinematic lighting, 16:9 widescreen",
+  "style_scene": "Bright, clean modern anime background art like a hit manhwa recap: crisp linework, smooth cel shading, vivid saturated colors, detailed environment, cinematic lighting, 16:9 widescreen",
   "setting": "Setting: a modern South Korean city. Draw only the place this scene describes (an indoor scene stays indoors with no street outside unless a window is mentioned). Each named character appears only once",
-  "negative": "text, letters, words, readable writing, speech bubble, caption, watermark, logo, signature, character sheet, multiple views, duplicate character, twins, clone, blurry, low quality, deformed hands, extra fingers, extra limbs, distorted face, gore, exposed organs, nudity, blank expressionless face, emotionless, idle pose, standing still facing the camera, laptop showing text, phone screen showing text, scar on face, facial scar, wound, blood, cuts on skin, plain black background, empty background, scar, scar on neck, multiple views of the same person, two copies of the same man",
+  "negative": "text, letters, words, readable writing, speech bubble, caption, watermark, logo, signature, character sheet, multiple views, duplicate character, twins, clone, blurry, low quality, deformed hands, extra fingers, extra limbs, distorted face, gore, exposed organs, nudity, blank expressionless face, emotionless, idle pose, standing still facing the camera, laptop showing text, phone screen showing text, scar on face, facial scar, wound, blood, cuts on skin, plain black background, empty background, scar, scar on neck, multiple views of the same person, two copies of the same man, neon sign, shop sign, billboard, Korean letters, blue sky, twilight, dusk, sunrise, daylight",
   "narrator": {
     "speaker": "ryan",
     "instruction": "clear, confident storytelling narrator for a manhwa recap channel, steady lively pace, speaks only the given words, no laughing, no whispering, no sighs",
@@ -33,6 +33,7 @@
       "desc": "Seo Ga-eun, a 25-year-old Korean woman, quiet and graceful, straight black hair in a low ponytail with a few loose strands framing her face, gentle sad dark eyes, a long navy hooded padded coat over a white turtleneck sweater, slim dark jeans and white sneakers"
     },
     "manager": {
+      "ref": "refs/manager_one.png",
       "desc": "Mr. Gong, a balding middle-aged Korean warehouse manager with glasses, a tired face, a reflective orange safety vest over a blue shirt, holding a clipboard"
     },
     "apartment": {
@@ -48,13 +49,22 @@
       "desc": "Han Seo-jun at home, a 27-year-old Korean man with short black hair swept back at the sides, sharp tired dark eyes, a lean strong build, a plain white crew-neck t-shirt, plain black pants, gray house slippers and a black wristwatch"
     },
     "choi": {
+      "ref": "refs/choi_one.png",
       "desc": "Mrs. Choi, a short sharp-eyed Korean woman in her sixties with a tight gray perm, reading glasses on a chain, a padded purple long coat over a flowered blouse, and fur-lined slippers"
     },
     "park": {
-      "desc": "Mr. Park, the building manager, a nervous thin Korean man in his fifties with thinning hair combed over, a navy uniform jacket with a name tag, a ring of keys on his belt"
+      "ref": "refs/park_one.png",
+      "desc": "Mr. Park, the building manager, a thin Korean man in his fifties with an ordinary likable face, nervous and sweaty, short neatly combed black hair, a navy uniform jacket with a small blank badge over a light blue shirt, navy trousers, a ring of keys on his belt"
     },
     "gangboss": {
-      "desc": "Ma Dong-gu, a huge broad-shouldered Korean gang leader about 40 with a shaved head, a thick neck, small hard eyes, a black padded parka over a gray tracksuit, a gold chain and heavy work gloves"
+      "ref": "refs/gangboss_one.png",
+      "desc": "Ma Dong-gu, a huge broad-shouldered Korean gang leader about 40 with a clean-shaven bald head, a thick neck, small hard eyes and a calm cold stare, a black padded parka over a gray tracksuit, one gold chain and heavy work gloves"
+    },
+    "gaeun_wet": {
+      "ref": "refs/gaeun_wet_one.png",
+      "desc": "Seo Ga-eun, a 25-year-old Korean woman, drenched and shivering hard with cold, straight black hair in a low ponytail with wet strands stuck to her cheeks, gentle sad dark eyes, pale blue lips, a long thick navy hooded padded coat zipped all the way up to her chin, bulky, waterlogged and dripping, dark jeans and white sneakers"
     }
-  }
+  },
+  "setting_indoor": "Indoor scene at night: the background is only the walls, floor and furniture of this place, with no street and no skyline. Any window is covered by closed thick curtains or is solid black glass. Each named character appears only once",
+  "setting_outdoor": "Outdoors in the dead of night in a frozen modern Korean city: the sky is solid pitch black with tiny white stars, with no blue glow and no light on the horizon; most buildings are dark black silhouettes, shop signs are unlit and blank, snow and ice cover everything. Each named character appears only once"
 }
