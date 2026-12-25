@@ -1,7 +1,7 @@
 """Join finished Obi song videos into one compilation.
 
 Each finished video ends with the goodbye card (cards/obi_outro.mp4, 7.936 s). This cuts the card off every video
-but the last, joins them with short dissolves (picture and sound), and prints YouTube chapter times.
+but the last, joins them with short dissolves (picture and sound), and prints YouTube chapter times. 8 Mbps keeps a 30-minute 1080p file under the 2 GB GitHub limit.
 
     python obi_shorts/tools/song_compilation.py out.mp4 a.mp4 "Song A" b.mp4 "Song B" ...
 """
@@ -32,7 +32,7 @@ def main():
                   f"[{a}][a{i}]acrossfade=d={X}[ax{i}]")
         v, a, t = f"vx{i}", f"ax{i}", off + lens[i]
     subprocess.run(["ffmpeg", "-v", "error", "-stats", "-y", *inp, "-filter_complex", ";".join(fc),
-                    "-map", f"[{v}]", "-map", f"[{a}]", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+                    "-map", f"[{v}]", "-map", f"[{a}]", "-c:v", "libx264", "-preset", "fast", "-b:v", "8000k", "-maxrate", "11000k", "-bufsize", "16000k",
                     "-g", "60", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], check=True)
     print("\nChapters:")
     for s, n in zip(starts, names):
