@@ -63,6 +63,14 @@
     "gaeun_wet": {
       "ref": "refs/gaeun_wet_one.png",
       "desc": "Seo Ga-eun, a 25-year-old Korean woman, drenched and shivering hard with cold, straight black hair in a low ponytail with wet strands stuck to her cheeks, gentle sad dark eyes, pale blue lips, a long thick navy hooded padded coat zipped all the way up to her chin, bulky, waterlogged and dripping, dark jeans and white sneakers"
+    },
+    "harin": {
+      "ref": "refs/harin_one.png",
+      "desc": "Min Ha-rin, a 28-year-old Korean woman electrician, sharp-tongued and tough, a short choppy red-dyed bob, sharp dark eyes with a stubborn frown, a smudge of grease on one cheek, a headlamp on an elastic band, a dark green padded work jacket over a gray hooded sweatshirt, dark green work trousers, a heavy leather tool belt with wrenches and pliers, and scuffed work boots"
+    },
+    "gaeun_home": {
+      "ref": "refs/gaeun_home_one.png",
+      "desc": "Seo Ga-eun, a 25-year-old Korean woman, quiet and graceful, straight black hair loose and slightly messy over her shoulders, gentle dark eyes, warm healthy pink cheeks, wearing a man's oversized soft gray hoodie with the sleeves covering her hands, loose black sweatpants and thick wool socks"
     }
   },
   "setting_indoor": "Indoor scene at night: the background is only the walls, floor and furniture of this place, with no street and no skyline. Any window is covered by closed thick curtains or is solid black glass. Each named character appears only once",
