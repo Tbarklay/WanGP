@@ -174,9 +174,11 @@ def spell_png(folder, word, drop, icon, lit, scale=0.7):
 
 
 def count_values(value):
-    """'3' -> [3]; '1-4' -> [1, 2, 3, 4]."""
+    """'3' -> [3]; '1-4' -> [1, 2, 3, 4]; '10-1' counts down: [10, 9, ..., 1]."""
     first, _, last = value.partition("-")
-    return list(range(int(first), int(last or first) + 1))
+    first, last = int(first), int(last or first)
+    step = 1 if last >= first else -1
+    return list(range(first, last + step, step))
 MUSIC_VOLUME = 0.6
 
 
