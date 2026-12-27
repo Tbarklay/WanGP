@@ -14,18 +14,18 @@ Han Seo-jun died once, betrayed by his fiancée and stabbed by her lover. He cam
 Original story. New episodes weekly.
 
 0:00 Day nine
-0:45 The door
-2:19 Day four: the lights go out
-3:28 The mop
-4:31 Three hours of light
-5:37 Tae-min finds a job
-6:20 The neighbours
-7:31 The deal with Mr. Park
-8:54 Minus forty-two
-10:54 Plus twenty-five
-11:55 The rules
-13:38 Meanwhile
-14:09 The basement
+0:34 The door
+2:08 Day four: the lights go out
+3:17 The mop
+4:20 Three hours of light
+5:26 Tae-min finds a job
+6:09 The neighbours
+7:20 The deal with Mr. Park
+8:43 Minus forty-two
+10:43 Plus twenty-five
+11:44 The rules
+13:27 Meanwhile
+13:58 The basement
 
 ▶ Episodes 1-2 (the whole beginning): link the compilation here
 
