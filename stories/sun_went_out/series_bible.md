@@ -140,6 +140,9 @@ hotels) and lays them out on her bed to choose from, then leaves her to it.
   lace-trimmed maid bodice, a short white apron, frilly headband and wrist cuffs, fishnet tights, tall black boots,
   her hair in a high ponytail. Make `refs/gaeun_maid_one.png` from the sheet's front view (one full-body figure,
   cropped, white background) before rendering.
+- **Only inside the apartment.** That's the point of it: bare shoulders at +25°C while the city outside is at -44°C
+  shows how warm the fortress is better than any temperature card. Whenever she steps into the hallway or outside,
+  she's in her navy padded coat (`{gaeun}`), and the neighbours never see the uniform, only rumours of it.
 - Framing rules for her in it (to stay within YouTube's guidelines): front or side views at full body or waist up,
   never rear-focused or cleavage close-up angles; she's always doing something (cooking, cleaning, laughing,
   blushing). Thumbnails use her blushing face-and-shoulders, not the full body.
