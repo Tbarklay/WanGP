@@ -21,7 +21,7 @@ the building electrician) and `{gaeun_home}` (Ga-eun wrapped in his spare gray h
 
 ## Cold open
 
-**01** `[image: indoor calm: {gaeun} curled up alone under a pile of thin blankets on a bed in a pitch-dark freezing apartment, frost on her eyelashes and hair, eyes half closed, a dead empty gas heater beside the bed, a single candle burned down to nothing, breath barely steaming]` `[ui: system | Day 9 of the Long Night | Outside -42°C]`
+**01** `[image: indoor: {gaeun} curled in a small ball on the frozen floor of a pitch-dark apartment beside her bed, wrapped in thin blankets, frost on her hair, eyes closed, lips pale blue, an empty orange gas heater beside her, no steam, a flashlight beam falling on her (reuse beat 84's picture)]` `[ui: system | Day 9 of the Long Night | Outside -42°C]`
 Day nine. Minus forty-two. In his first life, this is the night they found her. Frozen. Alone.
 
 **02** `[image: {seojun} gasping awake on a sunlit bedroom floor, clutching his side in shock, sweat on his face, before Darkfall, warm golden daylight through the window]`
