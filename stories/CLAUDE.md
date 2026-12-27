@@ -30,4 +30,9 @@
   over-the-shoulder for conversations, wide shots for scale. build_episode.py adds an acting line to every shot with
   people, and the cast negative prompt rejects blank faces and idle poses. When reviewing, re-render any picture where
   the people are just standing or sitting with blank faces.
+- **A new camera angle, not just a closer zoom** (owner's note, Dec 2026, episode 3). When a scene runs over several
+  beats, don't lean on `[image: same]` or `--cut-every` zooms of one picture: back to back, they read as the same
+  image slightly bigger. Give each beat its own picture of the same moment from a different camera: wide, then a
+  close-up on a face, then over the shoulder, a low angle, a detail (hands, the object), the other person's
+  reaction. Keep `[image: same]` for at most one beat in a row (a System line over the scene it comments on).
 
