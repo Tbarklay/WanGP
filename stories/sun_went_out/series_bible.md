@@ -102,7 +102,11 @@ machetes, stun batons, body armour, pepper spray, a fire axe. Inside it stays **
 2. **The First Knock** (Days 0-3): the city panics; Ji-ah and Tae-min's first visit; Ga-eun's pipes burst.
 3. **The Downstairs Neighbour** (Days 3-9): the power fails; he saves Ga-eun on the night she would have died; the
    first household rules; Ha-rin trapped in the basement electrical room.
-4. **Generators** (Days 9-14): Ha-rin's probation; the gangs "tax" the block; the fortress holds.
+4. **Generators** (Days 10-14): he gets Ha-rin out of the frozen basement (her probation starts); the gangs "tax" the
+   block; Ma Dong-gu's crew comes up the stairs with Ji-ah while Ga-eun is alone behind the steel door, and Ji-ah offers
+   her food and safety to open it. Ga-eun refuses (the exact moment Ji-ah failed in his first life). The fortress
+   holds. **Ending:** he gives Ga-eun a key (her probation is over, she's a permanent member and head of the
+   household), then the outfit scene below.
 5. **The Officer** (Days 14-20): Yu-na; the gang lieutenant is Tae-min.
 6. **The Chef** (Days 20-25): So-yeon; a hot meal for 40 freezing neighbours changes the block.
 7. **Day 31** (Days 26-31): the night he died last time.
@@ -116,3 +120,23 @@ machetes, stun batons, body armour, pepper spray, a fire axe. Inside it stays **
 - **Characters act, they don't pose** (stories/CLAUDE.md): every image names an action and an emotion.
 - Keep numbers consistent: dates (Day -14 ... Day 0 ... Day 31), temperatures, what's in storage.
 - On-screen text only for status windows and the occasional temperature/day card (drawn by the assembler).
+
+## Ga-eun's outfit scene (end of episode 4, owner's idea)
+After he gives her the key, he wants her to be comfortable in the apartment, so he takes a pile of women's clothes out
+of his storage (warehouse stock: loungewear, sweaters, and the hotel housekeeping uniforms Sunwoo Wholesale supplied to
+hotels) and lays them out on her bed to choose from, then leaves her to it.
+- She sees the black-and-white maid uniform on top and thinks: no way, absolutely not. She grabs a baggy shirt and
+  sweatpants instead.
+- Then she does a double take at the uniform. Her inner voice: "Well... it would be practical for cooking and
+  cleaning. Lots of pockets. Warm. And... what if he's into it?"
+- Cut to her stepping out of the bathroom in the maid uniform, blushing hard, in a shy cute pose (hands clasped,
+  one foot turned in).
+- Seo-jun, at the kitchen counter, stops mid-sip. A slow grin; he teases her ("So that's what 'no way' looks like?"
+  or "Should I call you the head of housekeeping now?"), she turns even redder, and then, sincerely, he tells her
+  she looks great. The first time he's flirted with anyone since he died, and both of them notice.
+- It becomes the household's look: each new member chooses it once she's past probation. Mrs. Choi's scandalised
+  reaction in the hallway (next episode) is why Ga-eun keeps wearing it.
+- YouTube-safe and on model: a modest classic housekeeping uniform (long sleeves, a knee-length or longer black
+  dress, white apron, thick black tights, flat shoes), never a costume or anything revealing; comedy and warmth, not
+  fan service, in the script, the pictures and the thumbnail.
+
