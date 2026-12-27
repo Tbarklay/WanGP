@@ -136,7 +136,10 @@ hotels) and lays them out on her bed to choose from, then leaves her to it.
   she looks great. The first time he's flirted with anyone since he died, and both of them notice.
 - It becomes the household's look: each new member chooses it once she's past probation. Mrs. Choi's scandalised
   reaction in the hallway (next episode) is why Ga-eun keeps wearing it.
-- YouTube-safe and on model: a modest classic housekeeping uniform (long sleeves, a knee-length or longer black
-  dress, white apron, thick black tights, flat shoes), never a costume or anything revealing; comedy and warmth, not
-  fan service, in the script, the pictures and the thumbnail.
-
+- **The uniform follows the owner's reference sheet** (`refs/gaeun_maid_sheet.png`, cast key `gaeun_maid`): a black
+  lace-trimmed maid bodice, a short white apron, frilly headband and wrist cuffs, fishnet tights, tall black boots,
+  her hair in a high ponytail. Make `refs/gaeun_maid_one.png` from the sheet's front view (one full-body figure,
+  cropped, white background) before rendering.
+- Framing rules for her in it (to stay within YouTube's guidelines): front or side views at full body or waist up,
+  never rear-focused or cleavage close-up angles; she's always doing something (cooking, cleaning, laughing,
+  blushing). Thumbnails use her blushing face-and-shoulders, not the full body.

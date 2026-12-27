@@ -71,6 +71,10 @@
     "gaeun_home": {
       "ref": "refs/gaeun_home_one.png",
       "desc": "Seo Ga-eun, a 25-year-old Korean woman, quiet and graceful, straight black hair loose and slightly messy over her shoulders, gentle dark eyes, warm healthy pink cheeks, wearing a man's oversized soft gray hoodie with the sleeves covering her hands, loose black sweatpants and thick wool socks"
+    },
+    "gaeun_maid": {
+      "ref": "refs/gaeun_maid_one.png",
+      "desc": "Seo Ga-eun, a 25-year-old Korean woman, graceful and shy, long straight black hair in a high ponytail, a frilly white maid headband, gentle dark eyes, wearing a black maid outfit: a black fitted bodice with white lace trim and black lacing, a short white frilly apron with a small black bow, white frilly wrist cuffs, black fishnet tights and tall black lace-up boots"
     }
   },
   "setting_indoor": "Indoor scene at night: the background is only the walls, floor and furniture of this place, with no street and no skyline. Any window is covered by closed thick curtains or is solid black glass. Each named character appears only once",
