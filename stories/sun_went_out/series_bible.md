@@ -79,7 +79,7 @@ on both sides. Romance is a slow burn, always her choice, intimacy implied and o
   Keeps his generators alive. Argues with him about everything.
 - **Officer Jang Yu-na, 29** (episode 5): a police officer whose station fell; carries her service baton, trains the
   household in self-defence. Suspicious of him at first.
-- **Chef Lee So-yeon, 31** (episode 6): a hotel pastry chef who lost her restaurant to looters; the house's cook.
+- **Chef Lee So-yeon, 31** (episode 5): a hotel pastry chef who lost her restaurant to looters; the house's cook.
 - More later. Each new arrival shifts the balance and the tension between the others.
 
 ## The fortress (his apartment, 24th floor)
@@ -107,10 +107,16 @@ machetes, stun batons, body armour, pepper spray, a fire axe. Inside it stays **
    her food and safety to open it. Ga-eun refuses (the exact moment Ji-ah failed in his first life). The fortress
    holds. **Ending:** he gives Ga-eun a key (her probation is over, she's a permanent member and head of the
    household), then the outfit scene below.
-5. **The Officer** (Days 14-20): Yu-na; the gang lieutenant is Tae-min.
-6. **The Chef** (Days 20-25): So-yeon; a hot meal for 40 freezing neighbours changes the block.
-7. **Day 31** (Days 26-31): the night he died last time.
-8. **The Last Knock** (Day 31+): Ji-ah's desperate act; the season cliffhanger: the moon starts to dim.
+Episodes 5-7 are about 30 minutes each (owner's rule, Dec 2026); The Officer and The Chef were merged into one.
+5. **The Officer** (Days 14-25, 30 min): Tae-min, now Ma Dong-gu's right hand, besieges a police station; Seo-jun
+   gets Officer Yu-na out (her probation starts) and Tae-min sees him do it. Midpoint: So-yeon, the hotel pastry chef,
+   is found in the ruins of her restaurant; she cooks a hot meal for 40 freezing neighbours in the lobby, which turns
+   tower seven against the gang. Mrs. Choi's scandalised reaction to the rumoured maid uniform. Ends: Ha-rin gets her
+   key; Tae-min tells Ma Dong-gu exactly what Seo-jun's power is.
+6. **Day 31** (Days 26-31, 30 min): the gang prepares to take the tower; Yu-na trains the household; Ji-ah is thrown
+   out by the gang and starts freezing. The night he died last time.
+7. **The Last Knock** (Day 31+, 30 min): the attack on the fortress; Ji-ah's desperate act; the season cliffhanger:
+   the moon starts to dim.
 
 ## Rules for every episode
 - **After Darkfall (Day 0, noon) there is never daylight again:** every outdoor shot and every window shows a pitch-black
