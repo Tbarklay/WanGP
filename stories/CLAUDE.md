@@ -35,4 +35,8 @@
   image slightly bigger. Give each beat its own picture of the same moment from a different camera: wide, then a
   close-up on a face, then over the shoulder, a low angle, a detail (hands, the object), the other person's
   reaction. Keep `[image: same]` for at most one beat in a row (a System line over the scene it comments on).
+- **Episode length: about 30 minutes** (owner's rule, Dec 2026, from episode 5 on). That's about 4,800-5,000
+  narrated words and 220-240 beats (the narrator reads about 160 words a minute). Fill it with story, not padding:
+  more scenes and more happening in each one, with a cliffhanger or reveal every 5-7 minutes so the retention graph
+  doesn't sag in the middle. The cold open stays fast (under 40 seconds) and the "Next time" ending stays.
 
