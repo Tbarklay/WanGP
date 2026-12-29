@@ -1,4 +1,4 @@
-# ABC Phonics: First Words: posting kit (Wednesday Dec 30)
+# ABC Phonics: First Words: posting kit (Friday Jan 1)
 
 Release: obi-abc-phonics-first-words (3:23 with the goodbye card).
 

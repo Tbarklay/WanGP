@@ -69,3 +69,50 @@ ball with excited faces, and Obi (a small fluffy black-and-tan puppy with floppy
 between them. Saturated colors, simple background, clear space at the top.
 Text: "2027" in giant chunky multicolored letters at the top, and "BALL DROP!" in white with a red outline below it.
 ```
+
+## 3. Big City Ball Drop 2027 (release obi-city-ball-drop-2027, 5:00 with the goodbye card)
+
+**When:** Tuesday Dec 29 evening US Eastern; at the latest Wednesday Dec 30, 8 am Eastern (13:00 UTC). New Zealand's
+7 pm on Dec 31 is 1 am Eastern on Dec 31. ABC First Words moves to Friday Jan 1.
+
+**Title**
+Early New Year's Eve Countdown 2027 for Kids | Musical Learning for Toddlers | Sing with Obi
+
+**Description**
+Celebrate New Year's Eve early with your kids! A real 60-second countdown and ball drop for 2027, made for little ones who can't stay up until midnight. Pick your own midnight, count down from 10 together, shout "Happy New Year!" and still make bedtime.
+
+HOW TO USE IT
+Press play exactly 1 minute before your family's "midnight". Start at 6:59 and the ball lands at 7:00!
+Tip: open the video a few minutes early, let any ad finish, then pause at 0:00 until you're ready.
+
+Works at any hour, in any time zone: 6 pm, 7 pm, 8 pm, or noon for a Noon Year's Eve party at home, daycare or preschool. After the ball drops, keep the party going with Obi, Octavia, Theo and Grandpa: Auld Lang Syne, fireworks, confetti, a brass band and dancing.
+
+0:00 One-minute countdown
+0:50 Count down from 10!
+1:00 Happy New Year 2027!
+3:04 The brass band
+4:04 Dance party with Obi
+
+More New Year fun: New Year's Countdown Song (link) and the snowy village Ball Drop (link)
+
+#NewYearsEve #KidsCountdown #BallDrop2027 #NoonYearsEve #SingWithObi
+
+**Tags**
+early new years countdown for kids, new years eve countdown for kids, new years countdown 2027, kids new years countdown, fake midnight countdown for kids, ball drop for kids, ball drop 2027, 1 minute countdown new year, early ball drop, noon years eve countdown, new years eve for kids, new years eve for toddlers, countdown to midnight for kids, happy new year 2027 kids, sing with obi
+
+**Settings:** Made for kids (no comments, so no pinned comment); altered or synthetic content: Yes; Education; playlists:
+Top Songs for Kids + Preschool Learning Songs. End screen: the Countdown Song + Subscribe. Never use a real square's or
+broadcaster's name in the title, tags or thumbnail.
+
+**Thumbnail prompt**
+```
+YouTube thumbnail, 16:9, bright 3D Pixar-style cartoon. New Year's Eve night in an imaginary big city, a giant
+glowing glass ball full of colorful star lights on a silver pole at the top center, pink, gold and blue fireworks
+bursting behind it and confetti falling. In the front, big and close to the camera: Octavia (about 5, curly brown
+pigtails with yellow bows, red winter coat, green scarf, red party hat) on the left and Theo (about 3, brown curly
+hair, blue puffer coat, blue party hat) on the right, cheering with arms up and huge smiles, and between them Obi, a
+small fluffy black-and-tan puppy with soft floppy ears and a tiny gold party hat. Dark simple background, no signs,
+no logos, no billboards, saturated colors, clean space for text.
+Text: "2027" in giant glowing gold numbers across the upper part, and "KIDS COUNTDOWN!" in chunky white letters with a
+red outline along the bottom. No other text.
+```
