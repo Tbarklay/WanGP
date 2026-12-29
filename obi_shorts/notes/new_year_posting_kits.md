@@ -58,7 +58,7 @@ Play it any time: at 7 pm so the kids can "do midnight" and still go to bed on t
 new years ball drop for kids, ball drop 2027, new year countdown 2027, kids new years countdown, early new years countdown, new years eve countdown for kids, countdown to midnight for kids, noon years eve, noon years eve countdown, happy new year 2027, new year for toddlers, fireworks for kids, sing with obi, kids countdown
 
 **Settings:** Made for kids; altered or synthetic content: Yes; Education; playlists: Top Songs for Kids + Preschool Learning Songs. End screen: the Countdown Song + Subscribe.
-**Pinned comment:** "Play it any time: perfect for an early bedtime New Year! 🎆 Happy New Year from Obi!"
+(Made for kids, so comments are off: no pinned comment.)
 
 **Thumbnail prompt**
 ```
