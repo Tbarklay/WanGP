@@ -15,7 +15,7 @@ apartment into a fortress. When the sun goes out, he's the warmest man in the ci
 ## The world: the Long Night
 - **Darkfall:** at 12:00 noon on **Day 0** the sun fades to a dim red disk and then goes black in minutes. Nobody
   ever learns why (a mystery for later seasons). The moon and stars still shine.
-- **The cold:** -10°C on day 1, -30°C by day 5, **-60°C by day 14**, and it keeps falling. Pipes burst in the first
+- **The cold:** -10°C on day 1, -30°C by day 5, **-60°C by day 14**, and it holds there until at least day 31. Pipes burst in the first
   week. Cars won't start after day 3.
 - **The grid:** city power fails on **day 4**, comes back for a few hours on day 6, then is gone. Phones work on and
   off until about day 12; then only radios.
@@ -108,12 +108,16 @@ machetes, stun batons, body armour, pepper spray, a fire axe. Inside it stays **
    holds. **Ending:** he gives Ga-eun a key (her probation is over, she's a permanent member and head of the
    household), then the outfit scene below.
 Episodes 5-7 are about 30 minutes each (owner's rule, Dec 2026); The Officer and The Chef were merged into one.
-5. **The Officer** (Days 14-25, 30 min): Tae-min, now Ma Dong-gu's right hand, besieges a police station; Seo-jun
-   gets Officer Yu-na out (her probation starts) and Tae-min sees him do it. Midpoint: So-yeon, the hotel pastry chef,
-   is found in the ruins of her restaurant; she cooks a hot meal for 40 freezing neighbours in the lobby, which turns
-   tower seven against the gang. Mrs. Choi's scandalised reaction to the rumoured maid uniform. Ends: Ha-rin gets her
-   key; Tae-min tells Ma Dong-gu exactly what Seo-jun's power is.
-6. **Day 31** (Days 26-31, 30 min): the gang prepares to take the tower; Yu-na trains the household; Ji-ah is thrown
+5. **The Officer** (Days 15-25, 30 min, written: `ep05_the_officer.md`): Tae-min besieges Riverside Station for its 40
+   rifles. Seo-jun, Ha-rin and a forklift bring out Officer Yu-na and 19 people (7 children) over the frozen river; he
+   stores the rifles in front of Yu-na and Tae-min. Yu-na arrests him for the Sunwoo theft, then moves in "undercover"
+   and finally burns his file. So-yeon, found alive in her walk-in fridge, feeds 59 people in the lobby, and tower seven
+   drives off the tax collectors. Ha-rin saves everyone from a fuel leak and gets her key.
+   **Where it leaves everyone:** household 4 (keys: Ga-eun, Ha-rin; probation: Yu-na, So-yeon); the station's 19 live on
+   the heated fifth floor, among them Joon (7) and Mrs. Choi's husband; four gang men stayed, one about 19. Ma Dong-gu
+   has 17 men, no food, no guns. Tae-min knows the skill needs a bare palm and doesn't work on people: the plan is to
+   lure Seo-jun out and go for his hands. Ji-ah overheard it and is deciding who to sell it to.
+6. **Day Thirty-One** (Days 26-31, 30 min): the gang prepares to take the tower; Yu-na trains the household; Ji-ah is thrown
    out by the gang and starts freezing. The night he died last time.
 7. **The Last Knock** (Day 31+, 30 min): the attack on the fortress; Ji-ah's desperate act; the season cliffhanger:
    the moon starts to dim.

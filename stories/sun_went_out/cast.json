@@ -75,6 +75,30 @@
     "gaeun_maid": {
       "ref": "refs/gaeun_maid_one.png",
       "desc": "Seo Ga-eun, a 25-year-old Korean woman, graceful and shy, long straight black hair in a high ponytail, a frilly white maid headband, gentle dark eyes, wearing a black maid outfit: a black fitted bodice with white lace trim and black lacing, a short white frilly apron with a small black bow, white frilly wrist cuffs, black fishnet tights and tall black lace-up boots"
+    },
+    "harin_home": {
+      "ref": "refs/harin_home_one.png",
+      "desc": "Min Ha-rin at home, a 28-year-old Korean woman, a short choppy red-dyed bob, sharp dark eyes with a stubborn look, a loose gray hooded sweatshirt, dark green work trousers and thick gray socks, no headlamp and no tool belt"
+    },
+    "yuna": {
+      "ref": "refs/yuna_one.png",
+      "desc": "Officer Jang Yu-na, a 29-year-old Korean policewoman, tall and athletic, black hair in a tight low bun with a few loose strands, straight brows, steady intense dark eyes, a dark navy padded police winter jacket with a small plain silver badge and no writing, a black duty belt, dark navy trousers and heavy black boots"
+    },
+    "yuna_home": {
+      "ref": "refs/yuna_home_one.png",
+      "desc": "Jang Yu-na at home, a 29-year-old Korean woman, tall and athletic, black hair in a loose low bun, straight brows, steady intense dark eyes, a plain dark navy sweatshirt with rolled-up sleeves, gray sweatpants and black socks"
+    },
+    "soyeon": {
+      "ref": "refs/soyeon_one.png",
+      "desc": "Chef Lee So-yeon, a 31-year-old Korean woman with a round friendly face, light brown hair in a messy braid over one shoulder, warm hazel-brown eyes, a flour-dusted white double-breasted chef jacket with rolled-up sleeves under an open mustard-yellow quilted coat, black trousers and kitchen clogs"
+    },
+    "joon": {
+      "ref": "refs/joon_one.png",
+      "desc": "Joon, a seven-year-old Korean boy with messy black hair under a red knitted hat, big serious dark eyes, a missing front tooth, an oversized dark navy police jacket hanging to his knees over a striped sweater, and yellow rubber boots"
+    },
+    "gangmin": {
+      "ref": "refs/gangmin_one.png",
+      "desc": "a thin nineteen-year-old Korean young man from the gang, hollow cheeks, uneven black bangs falling over scared tired eyes, a black jacket two sizes too big, a gray scarf and torn gloves"
     }
   },
   "setting_indoor": "Indoor scene at night: the background is only the walls, floor and furniture of this place, with no street and no skyline. Any window is covered by closed thick curtains or is solid black glass. Each named character appears only once",
