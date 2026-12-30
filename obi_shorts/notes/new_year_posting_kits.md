@@ -116,3 +116,25 @@ no logos, no billboards, saturated colors, clean space for text.
 Text: "2027" in giant glowing gold numbers across the upper part, and "KIDS COUNTDOWN!" in chunky white letters with a
 red outline along the bottom. No other text.
 ```
+
+### Facebook version (Big City Ball Drop 2027)
+Upload the video file itself to the Page (not a YouTube link); the YouTube link goes in the first comment. Post Wednesday
+Dec 30, share it again Thursday Dec 31 around noon Eastern.
+
+**Video title:** Early New Year's Eve Countdown 2027 for Kids
+
+**Post**
+Kids want to stay up until midnight? Bring midnight to them. 🎆
+This is a real 60-second countdown and ball drop for 2027, made for little ones. Press play at 6:59, count down from 10 together, and the ball lands at 7:00. Hugs, "Happy New Year!", a little dancing, then bed.
+Works at any hour, anywhere in the world. Save this post so you have it on New Year's Eve, and share it with a parent who'd love an early night. 💛
+What time is "midnight" at your house this year?
+#NewYearsEve #NoonYearsEve #ParentingHacks #KidsCountdown #SingWithObi
+
+**First comment**
+Watching on the TV? It's on YouTube here: [YouTube link]. Open it a few minutes early, let any ad finish, then pause at 0:00 until you're ready.
+
+**Dec 31 reshare**
+Tonight's the night! 🎉 Pick your family's midnight, press play one minute before, and count down with Obi. Happy New Year!
+
+**Parent, daycare and preschool groups** (only where the rules allow sharing your own videos)
+I made a free early New Year's countdown for kids who can't make it to midnight. It's a real 60-second countdown with a ball drop, so if you start it at 6:59 it lands at 7:00 (or 11:59 for a Noon Year's Eve party). Hope it helps someone get an early night! [YouTube link]
