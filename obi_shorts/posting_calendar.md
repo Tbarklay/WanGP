@@ -17,7 +17,7 @@ Posting days: **Monday, Wednesday, Friday and Saturday.**
 | Dec 14 | **Jingle Bells #2**: Santa's sleigh gets stuck, kids help (Santa) | **Jolly Old St. Nicholas**: Octavia's letter to Santa (Santa, Octavia) | **We Wish You a Merry Christmas**: Santa delivers gifts to every house (Santa) | **Christmas Lullabies sleep video** (60 min) |
 | Dec 21 | **Christmas mega-mix** (all Christmas videos, ~35 min) | Last Christmas upload: Christmas Shorts only (cut-downs) | Christmas Day: one "Merry Christmas from Obi" Short, nothing long | Winter & Snow compilation (Snow Day, Sleigh Ride, Barn, ~20 min) |
 | Dec 28 | **L** Numbers 1-10 Counting Song | **R** The Ants Go Marching (no Obi) | **L** New Year's countdown 10 to 1 on the farm (Obi) | **R** Farm Favorites compilation |
-| Jan 4 | **R** She'll Be Coming 'Round the Mountain: Grandma visits (Obi) | **L** Colors Song: crayons color the farm | **R** Skip to My Lou: barn dance (Obi) | **L** ABC Phonics compilation (Foods & Animals, Things That Go & Toys) |
+| Jan 4 | **L** Brush Your Teeth Song with a 2-minute timer (`obi_toothbrush.md`; added after the New Year countdowns took off in search) | **L** Colors Song: crayons color the farm | **R** Skip to My Lou: barn dance (Obi) | **L** ABC Phonics compilation (Foods & Animals, Things That Go & Toys) |
 | Jan 11 | **L** ABC Phonics 3: American Animals (D is for Dog) | **R** Down by the Bay, our own rhymes | **L** Shapes Song: circle, square, triangle... | **R** Goodnight Farm sleep video (60 min) |
 | Jan 18 | **R** Mary Had a Little Lamb: the lamb follows Octavia to school (Obi) | **L** Weather Song: Groundhog Day, sunny / cloudy / snowy (Feb 2) | **R** Happy Birthday: a farm birthday (Obi) | **L** Colors & Shapes compilation |
 | Jan 25 | **L** Five Little Valentines: counting down 5 to 1 | **R** Love Somebody, Yes I Do (Valentine's) | **L** **Morning Routine with Octavia**: wake up, brush teeth, get dressed, breakfast (Obi) | **R** American Kids Songs compilation #1 |
@@ -49,7 +49,7 @@ Saturday long videos alternate a learning compilation with a rhyme or bedtime on
 - Obi appears in learning videos only where he fits (D is for Dog, farm animal sounds, a countdown on the farm).
 
 ### Song bank (for free slots or swaps)
-Nursery rhymes: Pop Goes the Weasel, The Bear Went Over the Mountain, Did You Ever See a Lassie, The More We Get
+Nursery rhymes: She'll Be Coming 'Round the Mountain (Grandma visits, moved from Jan 4: use it first), Pop Goes the Weasel, The Bear Went Over the Mountain, Did You Ever See a Lassie, The More We Get
 Together, The Farmer in the Dell (Obi), Little Bunny Foo Foo, Over in the Meadow, Oats, Peas, Beans and Barley Grow
 (Obi), Five Little Ducks, a rainy-day spring song, The School Bus Morning Routine.
 Learning: ABC Phonics 5 (Ocean), lowercase letters, letter sounds only (A says "a"), Colors with fruit, Count to 10 in
