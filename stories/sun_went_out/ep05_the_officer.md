@@ -13,7 +13,8 @@ from Day 14 to Day 31 (episode 1 already showed -60°C on Day 31).
 `refs/gaeun_maid_sheet.png` (prompts in `ep05_flow_prompts.md`). Leave these beats for the owner's pictures; don't draw
 a different uniform. Inside the apartment only: in the hallway and the lobby she wears her navy coat.
 
-**New reference pictures** (made the same way as the others): `yuna`, `yuna_home`, `soyeon`, `joon`, `gangmin`.
+**New reference pictures** (the owner makes the sheets in Flow, prompts in `ep05_flow_prompts.md`;
+crop each front view to `refs/<name>_one.png`): `yuna`, `yuna_home`, `soyeon`, `joon`, `gangmin`.
 `harin_home` was made on the PC for episode 4: keep that picture.
 
 **The household is a choice:** warmth and food for work, nothing else, and anyone can leave at any time (rule four).
@@ -365,7 +366,7 @@ Yu-na carried that man out of the hospital on her back. She turns away and looks
 **109** `[image: indoor: {yuna} at night stepping through a steel front door into a warm bright apartment and stopping dead, her hair dripping melted frost, dazzled, warm lamp light]` `[ui: system | Day 18 of the Long Night | Outside -60°C | Inside +25°C]`
 Then she walks into apartment twenty-four-oh-one. It's plus twenty-five. There's a bowl of strawberries on the table.
 
-**110** `[image: indoor: {gaeun_maid} at night standing in a warm hallway holding a tray with a teapot and cups, frozen mid-step with wide startled eyes, full body, front view, warm lamp light]`
+**110** `[image: indoor: {gaeun_maid} at night standing in a warm hallway holding a tray with a teapot and cups, frozen mid-step with wide startled eyes, waist up, front view, warm lamp light]`
 And there's a woman in a maid uniform, holding a tea tray. For a moment nobody says anything at all.
 
 **111** `[image: indoor: {yuna} at night with one hand on her baton and the other pointing accusingly to the side, her eyes narrowed to slits, warm lamp light]`
